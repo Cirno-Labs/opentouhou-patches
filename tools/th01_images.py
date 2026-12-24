@@ -21,14 +21,18 @@ ORANGE = (255, 153, 17)
 GREEN = (136, 255, 136)
 CREAM = (255, 255, 221)
 PENCIL = (136, 136, 136)
+MOSS = (119, 187, 119)
 
 # Each sheet is four 320 by 200 frames: (0, 0), (320, 0), (0, 200), (320, 200).
 EARTH = [("fill", (0, 0, 140, 34), BLACK), ("text", (6, 10), "Earth go boom~", 12, YELLOW)]
 COSMOS = [("fill", (0, 0, 118, 30), BLACK), ("text", (6, 10), "Cosmic truth~", 12, YELLOW)]
+# Sound effects keep ZUN's lettering and get a small gloss beside it.
+THOOM = [("fill", (2, 2, 80, 22), CREAM), ("text", (4, 4), "THOOOM", 14, BLACK)]
 TINY = [("fill", (260, 100, 318, 129), GREEN), ("text", (262, 102), "Tiny,\nreally", 10, BLACK)]
 
 SHEETS: dict[str, list[tuple[tuple[int, int], list[tuple]]]] = {
     "ED2A": [
+        ((0, 200), [("text", (8, 168), "KRASH!", 18, RED)]),
         ((320, 200), [
             ("fill", (16, 6, 102, 66), BLACK),
             ("fill", (100, 6, 136, 78), BLACK),
@@ -43,6 +47,10 @@ SHEETS: dict[str, list[tuple[tuple[int, int], list[tuple]]]] = {
         ]),
     ],
     "ED3B": [
+        ((0, 0), [
+            ("fill", (172, 123, 240, 149), MOSS),
+            ("text", (176, 128), "thud...", 10, BLACK),
+        ]),
         ((320, 0), [
             ("fill", (56, 84, 122, 110), LAVENDER),
             ("fill", (80, 106, 102, 119), LAVENDER),
@@ -76,7 +84,13 @@ SHEETS: dict[str, list[tuple[tuple[int, int], list[tuple]]]] = {
             ("text", (238, 86), "...Who said\nI'd grant\nyour wish!!", 10, BLACK),
         ]),
     ],
+    "ENDB_A": [
+        ((0, 0), THOOM),
+        ((320, 0), [("fill", (240, 2, 298, 18), CREAM), ("text", (242, 3), "bzzzt..", 11, PENCIL)]),
+        ((320, 200), [("fill", (2, 4, 72, 20), CREAM), ("text", (4, 6), "Rin! Pyō!", 10, PENCIL)]),
+    ],
     "ENDB_B": [
+        ((0, 0), THOOM),
         ((320, 0), [
             ("fill", (156, 26, 320, 130), CREAM),
             ("text", (158, 30), "As if the likes\nof you could\nunderstand a\nghost's freedom!", 12, PENCIL),

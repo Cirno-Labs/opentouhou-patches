@@ -91,6 +91,9 @@ image images/ED5A.png
 [ED5C.GRP]
 image images/ED5C.png
 
+[ENDB_A.GRP]
+image images/ENDB_A.png
+
 [ENDB_B.GRP]
 image images/ENDB_B.png
 
