@@ -3,78 +3,78 @@ game th01
 language en
 
 [strings]
-MUSIC_ROOM_TRACK_2	Shrine of the Wind\s
-MUSIC_ROOM_TRACK_3	Eternal Shrine Maiden
-MUSIC_ROOM_TRACK_5	Eastern Ghost Stories
-MUSIC_ROOM_TRACK_7	Exorcising Kodachi\s
-MUSIC_ROOM_TRACK_10	\s\s\sAngel Legend\s\s\s\s
-MUSIC_ROOM_TRACK_11	\s\s\sMagic Mirror\s\s\s\s
-MUSIC_ROOM_TRACK_12	Until the Moment I Fall
-MUSIC_ROOM_TRACK_13	If I Die, You're Coming
-MUSIC_ROOM_TRACK_14	Astral Swordsman
-MUSIC_ROOM_TRACK_15	\s\s\s\s\sIris\s\s\s\s\s
-HUD_HURRY	HURRY
-ITEM_POINT	10000
-PAUSE_MENU	\s\sResume  Quit
-PAUSE_QUIT_PROMPT	Really quitting?
-PAUSE_QUIT_MENU	\s\sKidding~      Yes!
-ROUTE_SELECT_MAKAI	To Makai
-ROUTE_SELECT_JIGOKU	To Jigoku
-NAME_ENTRY_TITLE	Reiiden  Hall of Fame
-NAME_ENTRY_DIFFICULTY_EASY	\s\s\s\sEasy\s\s\s\s
-NAME_ENTRY_DIFFICULTY_NORMAL	\s\s\sNormal\s\s\s
-NAME_ENTRY_DIFFICULTY_HARD	\s\s\s\sHard\s\s\s\s
-NAME_ENTRY_DIFFICULTY_LUNATIC	\s\sLunatic\s\s\s
-NAME_ENTRY_HEADER_RANK	\s\s\sRank\s\s\s
-NAME_ENTRY_HEADER_NAME	\s\s\s\s\s\sName\s\s\s\s\s\s
-NAME_ENTRY_HEADER_SCORE	\s\s\s\s\sScore\s\s\s\s\s\s
-NAME_ENTRY_HEADER_STAGE	\s\sStage/Route\s\s\s
-NAME_ENTRY_RANK_1	Spirit God
-NAME_ENTRY_RANK_2	Daigensui\s
-NAME_ENTRY_RANK_3	\sSky Sage\s
-NAME_ENTRY_RANK_4	\sGod Sage\s
-NAME_ENTRY_RANK_5	Earth Sage
-NAME_ENTRY_RANK_6	Human Sage
-NAME_ENTRY_RANK_7	Hermitess\s
-NAME_ENTRY_RANK_8	\sOnmyoji\s\s
-NAME_ENTRY_RANK_9	\s\sMedium\s\s
-NAME_ENTRY_RANK_10	\sTrainee\s\s
-NAME_ENTRY_STAGE_MAKAI	Makai
-NAME_ENTRY_STAGE_JIGOKU	Hell
-NAME_ENTRY_END	OK
-ENDING_GAME_TITLE	Reiiden
-ENDING_RESULT_DIFFICULTY	Difficulty                  %s
-ENDING_RESULT_HIGH_SCORE	High score                  %7u
-ENDING_RESULT_FINAL_SCORE	Final score                 %7u
-ENDING_RESULT_SHRINE	\sShrine        (Stages  1-5)    %3u
-ENDING_RESULT_MAKAI_1	\sGate          (Stages  6-10)   %3u
-ENDING_RESULT_MAKAI_2	\sRuins of Vina (Stages 11-15)   %3u
-ENDING_RESULT_MAKAI_3	\sFallen Temple (Stages 16-20)   %3u
-ENDING_RESULT_JIGOKU_1	\sHokora        (Stages  6-10)   %3u
-ENDING_RESULT_JIGOKU_2	\sBurning Rot   (Stages 11-15)   %3u
-ENDING_RESULT_JIGOKU_3	\sSilent Temple (Stages 16-20)   %3u
-ENDING_RESULT_MAKAI_TOTAL	\sMakai route total            %5u
-ENDING_RESULT_JIGOKU_TOTAL	\sHell route total             %5u
-ENDING_RESULT_CONTINUES	Continues
-ENDING_PLAYER_TITLE_HEADING	★★★ Your Title ★★★
-ENDING_PLAYER_TITLE_1_1	Monkey
-ENDING_PLAYER_TITLE_1_2	Ape
-ENDING_PLAYER_TITLE_1_3	Homo sapiens
-ENDING_PLAYER_TITLE_1_4	Superhuman
-ENDING_PLAYER_TITLE_1_5	Spirit God
-ENDING_PLAYER_TITLE_1_6	Beyond the Gods
-ENDING_PLAYER_TITLE_2_1	Kiddie Gamer
-ENDING_PLAYER_TITLE_2_2	Fake Scorer
-ENDING_PLAYER_TITLE_2_3	Middle Scorer
-ENDING_PLAYER_TITLE_2_4	High Scorer
-ENDING_PLAYER_TITLE_2_5	Super Gamer
-ENDING_PLAYER_TITLE_2_6	Beyond Gamers
-ENDING_PLAYER_TITLE_3_1	Rotten Orange
-ENDING_PLAYER_TITLE_3_2	Zaqqum Fruit
-ENDING_PLAYER_TITLE_3_3	Forbidden Apple
-ENDING_PLAYER_TITLE_3_4	World Tree Leaf
-ENDING_PLAYER_TITLE_3_5	Yellow Emperor's Elixir
-ENDING_PLAYER_TITLE_3_6	Amrita
+MUSIC_ROOM_TRACK_2            = Shrine of the Wind\s
+MUSIC_ROOM_TRACK_3            = Eternal Shrine Maiden
+MUSIC_ROOM_TRACK_5            = Eastern Ghost Stories
+MUSIC_ROOM_TRACK_7            = Exorcising Kodachi\s
+MUSIC_ROOM_TRACK_10           = \s\s\sAngel Legend\s\s\s\s
+MUSIC_ROOM_TRACK_11           = \s\s\sMagic Mirror\s\s\s\s
+MUSIC_ROOM_TRACK_12           = Until the Moment I Fall
+MUSIC_ROOM_TRACK_13           = If I Die, You're Coming
+MUSIC_ROOM_TRACK_14           = Astral Swordsman
+MUSIC_ROOM_TRACK_15           = \s\s\s\s\sIris\s\s\s\s\s
+HUD_HURRY                     = HURRY
+ITEM_POINT                    = 10000
+PAUSE_MENU                    = \s\sResume  Quit
+PAUSE_QUIT_PROMPT             = Really quitting?
+PAUSE_QUIT_MENU               = \s\sKidding~      Yes!
+ROUTE_SELECT_MAKAI            = To Makai
+ROUTE_SELECT_JIGOKU           = To Jigoku
+NAME_ENTRY_TITLE              = Reiiden  Hall of Fame
+NAME_ENTRY_DIFFICULTY_EASY    = \s\s\s\sEasy\s\s\s\s
+NAME_ENTRY_DIFFICULTY_NORMAL  = \s\s\sNormal\s\s\s
+NAME_ENTRY_DIFFICULTY_HARD    = \s\s\s\sHard\s\s\s\s
+NAME_ENTRY_DIFFICULTY_LUNATIC = \s\sLunatic\s\s\s
+NAME_ENTRY_HEADER_RANK        = \s\s\sRank\s\s\s
+NAME_ENTRY_HEADER_NAME        = \s\s\s\s\s\sName\s\s\s\s\s\s
+NAME_ENTRY_HEADER_SCORE       = \s\s\s\s\sScore\s\s\s\s\s\s
+NAME_ENTRY_HEADER_STAGE       = \s\sStage/Route\s\s\s
+NAME_ENTRY_RANK_1             = Spirit God
+NAME_ENTRY_RANK_2             = Daigensui\s
+NAME_ENTRY_RANK_3             = \sSky Sage\s
+NAME_ENTRY_RANK_4             = \sGod Sage\s
+NAME_ENTRY_RANK_5             = Earth Sage
+NAME_ENTRY_RANK_6             = Human Sage
+NAME_ENTRY_RANK_7             = Hermitess\s
+NAME_ENTRY_RANK_8             = \sOnmyoji\s\s
+NAME_ENTRY_RANK_9             = \s\sMedium\s\s
+NAME_ENTRY_RANK_10            = \sTrainee\s\s
+NAME_ENTRY_STAGE_MAKAI        = Makai
+NAME_ENTRY_STAGE_JIGOKU       = Hell
+NAME_ENTRY_END                = OK
+ENDING_GAME_TITLE             = Reiiden
+ENDING_RESULT_DIFFICULTY      = Difficulty                  %s
+ENDING_RESULT_HIGH_SCORE      = High score                  %7u
+ENDING_RESULT_FINAL_SCORE     = Final score                 %7u
+ENDING_RESULT_SHRINE          = \sShrine        (Stages  1-5)    %3u
+ENDING_RESULT_MAKAI_1         = \sGate          (Stages  6-10)   %3u
+ENDING_RESULT_MAKAI_2         = \sRuins of Vina (Stages 11-15)   %3u
+ENDING_RESULT_MAKAI_3         = \sFallen Temple (Stages 16-20)   %3u
+ENDING_RESULT_JIGOKU_1        = \sHokora        (Stages  6-10)   %3u
+ENDING_RESULT_JIGOKU_2        = \sBurning Rot   (Stages 11-15)   %3u
+ENDING_RESULT_JIGOKU_3        = \sSilent Temple (Stages 16-20)   %3u
+ENDING_RESULT_MAKAI_TOTAL     = \sMakai route total            %5u
+ENDING_RESULT_JIGOKU_TOTAL    = \sHell route total             %5u
+ENDING_RESULT_CONTINUES       = Continues
+ENDING_PLAYER_TITLE_HEADING   = ★★★ Your Title ★★★
+ENDING_PLAYER_TITLE_1_1       = Monkey
+ENDING_PLAYER_TITLE_1_2       = Ape
+ENDING_PLAYER_TITLE_1_3       = Homo sapiens
+ENDING_PLAYER_TITLE_1_4       = Superhuman
+ENDING_PLAYER_TITLE_1_5       = Spirit God
+ENDING_PLAYER_TITLE_1_6       = Beyond the Gods
+ENDING_PLAYER_TITLE_2_1       = Kiddie Gamer
+ENDING_PLAYER_TITLE_2_2       = Fake Scorer
+ENDING_PLAYER_TITLE_2_3       = Middle Scorer
+ENDING_PLAYER_TITLE_2_4       = High Scorer
+ENDING_PLAYER_TITLE_2_5       = Super Gamer
+ENDING_PLAYER_TITLE_2_6       = Beyond Gamers
+ENDING_PLAYER_TITLE_3_1       = Rotten Orange
+ENDING_PLAYER_TITLE_3_2       = Zaqqum Fruit
+ENDING_PLAYER_TITLE_3_3       = Forbidden Apple
+ENDING_PLAYER_TITLE_3_4       = World Tree Leaf
+ENDING_PLAYER_TITLE_3_5       = Yellow Emperor's Elixir
+ENDING_PLAYER_TITLE_3_6       = Amrita
 
 [ED2A.GRP]
 image images/ED2A.png
