@@ -75,3 +75,22 @@ ENDING_PLAYER_TITLE_3_3	Forbidden Apple
 ENDING_PLAYER_TITLE_3_4	World Tree Leaf
 ENDING_PLAYER_TITLE_3_5	Yellow Emperor's Elixir
 ENDING_PLAYER_TITLE_3_6	Amrita
+
+[ED2A.GRP]
+image images/ED2A.png
+
+[ED3B.GRP]
+image images/ED3B.png
+
+[ED4A.GRP]
+image images/ED4A.png
+
+[ED5A.GRP]
+image images/ED5A.png
+
+[ED5C.GRP]
+image images/ED5C.png
+
+[ENDB_B.GRP]
+image images/ENDB_B.png
+
