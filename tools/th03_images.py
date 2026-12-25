@@ -394,6 +394,51 @@ def dm3d() -> Image.Image:
     return image
 
 
+# Pen lettering in black, its edge speckled blue, pink and olive the way
+# the pictures' own pen lines are.
+PEN_SPECKLE = [(112, 128, 240), (240, 112, 112), (176, 176, 0)]
+
+
+def pen_paint(image: Image.Image, mask: Image.Image, seed: int, ink: Color = BLACK, speckle: list[Color] = PEN_SPECKLE) -> None:
+    rng = random.Random(seed)
+    edge = ring(mask)
+    pixels, inside = image.load(), edge.load()
+    box = edge.getbbox()
+    if box:
+        for y in range(box[1], box[3]):
+            for x in range(box[0], box[2]):
+                if inside[x, y] and rng.random() < 0.4:
+                    pixels[x, y] = rng.choice(speckle) + (255,)
+    paint(image, mask, ink)
+
+
+def pen_text(image: Image.Image, runs: list[tuple[str, ImageFont.FreeTypeFont, int, int]], seed: int) -> None:
+    pen_paint(image, text_mask(image.size, runs), seed)
+
+
+def tilted_mask(
+    size: tuple[int, int], runs: list[tuple[str, ImageFont.FreeTypeFont, int, int]],
+    angle: float, center: tuple[int, int],
+) -> Image.Image:
+    """Text runs set on a 420x300 sheet, turned by angle degrees
+    anticlockwise and centred on center. The sheet is set four times as
+    large and turned smoothly, so that small letters keep their shape."""
+    k = 4
+    big = Image.new("L", (420 * k, 300 * k))
+    ink = ImageDraw.Draw(big)
+    for text, face, x, baseline in runs:
+        ink.text((x * k, baseline * k), text, font=face.font_variant(size=face.size * k), fill=255, anchor="ls")
+    big = big.rotate(angle, resample=Image.BICUBIC, expand=True)
+    sheet = big.resize((big.width // k, big.height // k), Image.BOX).point(lambda v: 255 if v >= 100 else 0)
+    mask = Image.new("L", size)
+    mask.paste(sheet, (center[0] - sheet.width // 2, center[1] - sheet.height // 2))
+    return mask
+
+
+def fill_polygon(image: Image.Image, shape: list[tuple[float, float]], color: Color) -> None:
+    ImageDraw.Draw(image).polygon(shape, fill=color + (255,))
+
+
 # DM1D and DM3C end on the logo, in the palette's lavender: on DM1D
 # over black and the right one of two ornamental pillars, which are
 # redrawn whole so that they stay alike; on DM3C over a starry sky.
@@ -481,6 +526,7 @@ FLYER_CREAM = (240, 240, 224)
 FLYER_PEACH = (240, 224, 192)
 FLYER_RED = (240, 0, 0)
 HAND = pathlib.Path.home() / ".local/share/fonts/caveat-regular.ttf"
+HAND_BOLD = pathlib.Path.home() / ".local/share/fonts/caveat-bold.ttf"
 FLYER_EDGE = [(1, 280), (11, 284), (33, 302), (50, 320), (64, 338), (78, 356), (91, 374), (110, 399)]
 
 
@@ -520,11 +566,8 @@ def dm1e() -> Image.Image:
         pen.ellipse((x - 2, y - 2, x + 2, y + 2), outline=FLYER_LILAC + (255,))
     for x, y in ((290, 222), (276, 214), (306, 248)):
         pen.ellipse((x - 2, y - 2, x + 2, y + 2), outline=FLYER_LILAC + (255,))
-    writing = Image.new("L", (420, 300))
-    ink = ImageDraw.Draw(writing)
-    ink.fontmode = "1"
     small, big = font(HAND, 22), font(HAND, 36)
-    for text, face, x, baseline in (
+    layer = tilted_mask(image.size, [
         ("Ancient...", small, 62, 44),
         ("The Ruins", big, 60, 80),
         ("of Dreams", big, 100, 116),
@@ -532,11 +575,7 @@ def dm1e() -> Image.Image:
         ("at 10:00!", big, 140, 208),
         ("We'll make", small, 186, 238),
         ("you happy!", small, 200, 258),
-    ):
-        ink.text((x, baseline), text, font=face, fill=255, anchor="ls")
-    writing = writing.rotate(24, resample=Image.NEAREST, expand=True)
-    layer = Image.new("L", image.size)
-    layer.paste(writing, (200 - writing.width // 2, 296 - writing.height // 2))
+    ], 24, (200, 296))
     clip = Image.new("L", image.size)
     clip.paste(255, (0, 200, 319, 400))
     layer = Image.composite(layer, clip.point(lambda v: 0), Image.composite(region, clip.point(lambda v: 0), clip))
@@ -545,31 +584,8 @@ def dm1e() -> Image.Image:
     return image
 
 
-# Pen lettering in black, its edge speckled blue, pink and olive the way
-# the pictures' own pen lines are.
-PEN_SPECKLE = [(112, 128, 240), (240, 112, 112), (176, 176, 0)]
-
-
-def pen_text(image: Image.Image, runs: list[tuple[str, ImageFont.FreeTypeFont, int, int]], seed: int) -> None:
-    mask = text_mask(image.size, runs)
-    rng = random.Random(seed)
-    edge = ring(mask)
-    pixels, inside = image.load(), edge.load()
-    box = edge.getbbox()
-    if box:
-        for y in range(box[1], box[3]):
-            for x in range(box[0], box[2]):
-                if inside[x, y] and rng.random() < 0.4:
-                    pixels[x, y] = rng.choice(PEN_SPECKLE) + (255,)
-    paint(image, mask, BLACK)
-
-
-def fill_polygon(image: Image.Image, shape: list[tuple[float, float]], color: Color) -> None:
-    ImageDraw.Draw(image).polygon(shape, fill=color + (255,))
-
-
-# DM3B: Rikako's science book. Its cover gets our own white cloud and
-# title, and the kid's notes are rewritten on the tan beside her.
+# DM3B: a children's science book. Its cover gets our own white cloud
+# and title, and the kid's notes are rewritten on the tan beside her.
 BOOK_TAN = (240, 224, 192)
 BOOK_CREAM = (240, 240, 224)
 BOOK_WHITE = (240, 240, 240)
@@ -604,6 +620,144 @@ def dm3b() -> Image.Image:
     return image
 
 
+# DM3K: the sign of Ellen's shop, close up and then behind Reimu, whose
+# hair the small one's tan stops short of.
+def dm3k() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    fill_polygon(image, [
+        (46, 94), (60, 82), (80, 78), (100, 70), (120, 68), (140, 72), (160, 62), (200, 58), (230, 52),
+        (319, 52), (319, 191), (296, 193), (288, 199), (58, 199), (58, 190), (51, 150), (46, 100),
+    ], BOOK_TAN)
+    pen_text(image, [
+        ("Fluffy Ellen's", font(HAND, 52), 72, 128),
+        ("Magic Shop", font(HAND, 52), 100, 182),
+    ], 8)
+    fill_polygon(image, [
+        (111, 262), (206, 262), (206, 287), (216, 289), (216, 305), (209, 311), (118, 311), (111, 305),
+    ], BOOK_TAN)
+    pen_text(image, [
+        ("Fluffy Ellen's", font(HAND, 20), 116, 279),
+        ("Magic Shop", font(HAND, 20), 124, 302),
+    ], 9)
+    return image
+
+
+# DM3N: the sign on Rikako's lab door, and the smoke when it goes off.
+DOOR_LILAC = (208, 208, 240)
+SMOKE = [(240, 224, 192), (240, 224, 192), (240, 224, 192), (208, 208, 240), (208, 208, 240), (208, 192, 192)]
+
+
+def dm3n() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    fill_polygon(image, [(91, 191), (219, 136), (221, 136), (255, 190), (260, 199), (91, 199)], DOOR_LILAC)
+    card = Image.new("L", image.size)
+    ImageDraw.Draw(card).polygon([(93, 193), (219, 139), (253, 191), (258, 199), (93, 199)], fill=255)
+    # Set level with the card's top edge, whose right end is (310, 100)
+    # on the sheet and lands on the card's corner.
+    sign = tilted_mask(image.size, [
+        ("Experimenting", font(HAND_BOLD, 20), 207, 118),
+        ("keep out!", font(HAND, 15), 259, 137),
+    ], 23, (147, 224))
+    heart = Image.new("L", image.size)
+    pen = ImageDraw.Draw(heart)
+    pen.polygon([(176, 184), (179, 182), (182, 184), (182, 188), (178, 193), (175, 194), (173, 189), (173, 186)], outline=255)
+    sign = Image.composite(sign, card.point(lambda v: 0), card)
+    pen_paint(image, sign, 10)
+    paint(image, Image.composite(heart, card.point(lambda v: 0), card), BLACK)
+    rng = random.Random(11)
+    pixels = image.load()
+    blot = [(148, 330), (214, 330), (214, 342), (238, 342), (238, 386), (148, 386)]
+    region = Image.new("L", image.size)
+    ImageDraw.Draw(region).polygon(blot, fill=255)
+    inside = region.load()
+    for y in range(330, 387):
+        tint = min(0.6, max(0.0, (y - 374) / 20))
+        for x in range(148, 239):
+            if inside[x, y]:
+                pixels[x, y] = (rng.choice(SMOKE) if rng.random() < tint else BOOK_WHITE) + (255,)
+    poof = text_mask(image.size, [("Poof", font(HAND_BOLD, 40), 156, 372)])
+    pen_paint(image, poof, 12, FLYER_RED, [DM_SALMON])
+    return image
+
+
+# DM3P: a spit, over the sky that greens towards the ground, and the
+# academy's sign, its letters stacked down the strip.
+SKY_WHITE = (240, 240, 240)
+SKY_CREAM = (240, 240, 224)
+SKY_GREEN = (0, 240, 0)
+SKY_OLIVE = (112, 160, 0)
+SIGN_MAUVE = (208, 192, 192)
+
+
+def dm3p() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    region = Image.new("L", image.size)
+    ImageDraw.Draw(region).polygon([(108, 8), (182, 8), (182, 47), (124, 47), (116, 42), (108, 38)], fill=255)
+    rng = random.Random(13)
+    pixels, inside = image.load(), region.load()
+    for y in range(8, 48):
+        green, cream = 0.0028 * y, min(0.45, 0.04 + 0.012 * y)
+        olive = 0.01 if y > 10 else 0.0
+        for x in range(108, 183):
+            if inside[x, y]:
+                r = rng.random()
+                color = SKY_GREEN if r < green else SKY_OLIVE if r < green + olive else SKY_CREAM if r < green + olive + cream else SKY_WHITE
+                pixels[x, y] = color + (255,)
+    pen_text(image, [("Pthooey!", font(HAND_BOLD, 22), 112, 34)], 14)
+    ImageDraw.Draw(image).rectangle((248, 34, 318, 161), fill=SIGN_MAUVE + (255,))
+    face = font(HAND_BOLD, 22)
+    runs = [(c, face, 283 - round(face.getlength(c)) // 2, 56 + 17 * i) for i, c in enumerate("ACADEMY")]
+    pen_text(image, runs, 15)
+    return image
+
+
+# DM2A: a fizzle between two wisps of smoke, over a sky that steps
+# from white through cream and mauve to pink in a four-level ordered
+# dither, each level 12.5 rows deep.
+DUSK_RAMP = [(240, 240, 240), (240, 224, 192), (208, 192, 192), (240, 96, 96)]
+
+
+def dusk(x: int, y: int) -> Color:
+    level = math.floor((y - 37.5) / 12.5)
+    base, step = DUSK_RAMP[1 + level // 4], level % 4
+    after = DUSK_RAMP[2 + level // 4]
+    if step == 1:
+        return after if y % 2 == 0 and x % 2 == 0 else base
+    if step == 2:
+        return after if (x + y) % 2 == 0 else base
+    if step == 3:
+        return base if y % 2 == 0 and x % 2 == 1 else after
+    return base
+
+
+def dm2a() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    region = Image.new("L", image.size)
+    ImageDraw.Draw(region).polygon([(386, 40), (402, 40), (402, 87), (390, 87), (390, 70), (386, 64)], fill=255)
+    pixels, inside = image.load(), region.load()
+    for y in range(40, 88):
+        for x in range(386, 403):
+            if inside[x, y]:
+                pixels[x, y] = dusk(x, y) + (255,)
+    face = font(HAND_BOLD, 16)
+    pen_text(image, [("fzz", face, 388, 54), ("fzz", face, 391, 80)], 16)
+    return image
+
+
+# DM3F: a note on the maid, over the cream that thins out to
+# white towards the right.
+def dm3f() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    rng = random.Random(17)
+    pixels = image.load()
+    for y in range(4, 31):
+        for x in range(514, 581):
+            cream = 0.66 - 0.0083 * (x - 490)
+            pixels[x, y] = (BOOK_TAN if rng.random() < cream else BOOK_WHITE) + (255,)
+    pen_text(image, [("Looks happy", font(HAND, 17), 516, 22)], 18)
+    return image
+
+
 def endings() -> dict[str, Image.Image]:
     return {
         "DM1F": dm_bonk((0, 200, 320, 400), (166, 297), DM_RED, 1),
@@ -613,6 +767,11 @@ def endings() -> dict[str, Image.Image]:
         "DM3C": dm3c(),
         "DM1E": dm1e(),
         "DM3B": dm3b(),
+        "DM3K": dm3k(),
+        "DM3N": dm3n(),
+        "DM3P": dm3p(),
+        "DM2A": dm2a(),
+        "DM3F": dm3f(),
     }
 
 

@@ -2109,3 +2109,18 @@ image images/DM3B.png
 
 [DM3C.PI]
 image images/DM3C.png
+
+[DM2A.PI]
+image images/DM2A.png
+
+[DM3F.PI]
+image images/DM3F.png
+
+[DM3K.PI]
+image images/DM3K.png
+
+[DM3N.PI]
+image images/DM3N.png
+
+[DM3P.PI]
+image images/DM3P.png
