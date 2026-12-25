@@ -1,0 +1,52 @@
+[lines]
+"0.0"  = "Reimu: Come out."
+"0.1"  = "       I know you're in there."
+"1.0"  = "??: Who is it? At this hour..."
+"2.0"  = "Reimu: Is it you?\n       The one behind"
+"2.1"  = "       all this trouble..."
+"3.0"  = "??: Ugh, so noisy..."
+"3.1"  = "    Who is it..."
+"4.0"  = "Reimu: I'm Reimu, the shrine"
+"4.1"  = "       maiden, here to seal"
+"4.2"  = "       you, mansion and all!"
+"5.0"  = "Reimu: You're the root of all"
+"5.1"  = "       this, aren't you?"
+"6.0"  = "??: Hey, don't treat people"
+"6.1"  = "    like they're youkai..."
+"7.0"  = "Reimu: Says the non-person..."
+"8.0"  = "??: And?"
+"9.0"  = "Reimu: Meaning, I'm here"
+"9.1"  = "       to beat you up!!"
+"10.0" = "??: Oh dear, that's awful."
+"10.1" = "    So you're an enemy..."
+"11.0" = "Reimu: Are you even awake?"
+"12.0" = "??: How rude."
+"12.1" = "    I am NOT asleep."
+"13.0" = "Reimu: ..."
+"14.0" = "??: I haven't introduced\n    myself yet."
+"15.0" = "Yuuka: I'm Yuuka, mistress\n       of this mansion."
+"15.1" = "       Pleased to meet you."
+"16.0" = "Reimu: And goodbye,\n       while we're at it."
+"17.0" = "Yuuka: Don't underestimate\n       me just because"
+"17.1" = "       I just woke up."
+"18.0" = "Yuuka: That is, if you want"
+"18.1" = "       to live a bit longer!!"
+"19.0" = "Reimu: Of course. No mercy."
+"20.0" = "Yuuka: Hmmm..."
+"22.0" = "Yuuka: Uh-oh, I'm the one who"
+"22.1" = "       underestimated YOU!"
+"23.0" = "Yuuka: Retreat for now!!"
+"25.0" = "Reimu: Like I'd let\n       you get away!!"
+"26.0" = "Reimu: I'll chase you to the"
+"26.1" = "       depths of Hell!!"
+"27.0" = "Yuuka: I don't even live in"
+"27.1" = "       Hell!!"
+"28.0" = "Reimu: W-whatever, you're not\n       getting away!!"
+
+[after]
+"12.0" = [{gaiji = 5}]
+"13.0" = [{gaiji = 9}, {gaiji = 9}]
+"15.1" = [{gaiji = 6}]
+"17.1" = [{gaiji = 6}]
+"19.0" = [{gaiji = 6}]
+"20.0" = [{gaiji = 9}, {gaiji = 9}]

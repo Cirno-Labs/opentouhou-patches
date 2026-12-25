@@ -1,0 +1,25 @@
+[lines]
+0  = "Shinki: Heh heh heh..."
+1  = "        Did you really think that was enough to beat me?"
+2  = "Reimu:  D-darn it..."
+3  = "Shinki: Long way to go yet. Come back when you're ready!!"
+4  = "        ......And after that"
+5  = "Reimu:  Aww, there are so many monsters here～"
+6  = "        And this is supposed to be a shrine～"
+7  = "Reimu:  I'll have to go to Makai again someday..."
+8  = "Reimu:  Hmmm."
+9  = "Reimu:  But still..."
+10 = "Reimu:  Training is such a pain..."
+11 = "Reimu:  ......Hmmm."
+12 = "Reimu:  Oh well, let's just go to Makai one more time."
+13 = "        So, barely trained, she headed for Makai again."
+14 = "        ---------------------------------------------"
+15 = "        BAD END 1"
+16 = "        Aim for a no-continue clear!"
+17 = "        ---------------------------------------------"
+
+[after]
+2 = [{gaiji = 9}]
+5 = [{gaiji = 9}]
+6 = [{gaiji = 9}, {gaiji = 9}]
+7 = [{gaiji = 9}, {gaiji = 9}]

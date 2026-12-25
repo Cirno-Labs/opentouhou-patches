@@ -1,0 +1,30 @@
+[lines]
+"0.0"  = "Marisa: Hm, what's this? I"
+"0.1"  = "        can't get any further."
+"1.0"  = "??: And where are you off to,"
+"1.1"  = "    flying around like that"
+"1.2"  = "    at this hour of the night?"
+"2.0"  = "Marisa: Just a little job."
+"3.0"  = "??: Oh, come on, as if."
+"3.1"  = false
+"4.0"  = "Marisa: It's exactly\n        that, so move."
+"4.1"  = "        You're in my way."
+"5.0"  = "??: Hmph. On a night"
+"5.1"  = "    like this, I can't\n    let you through."
+"6.0"  = "Marisa: I'll say it one more"
+"6.1"  = "        time. You're in\n        my way. Move it."
+"7.0"  = "??: I-if you want\n    through, you'll have"
+"7.1"  = "    to beat me first!"
+"8.0"  = "Marisa: Don't mind if I do"
+"9.0"  = "??: Eeek!"
+"11.0" = "Marisa: Bye now. Just"
+"11.1" = "        a Stage 1 boss\n        after all."
+"12.0" = "??: So frustrating!"
+"13.0" = "Marisa: Now then,\n        what's next..."
+
+[after]
+"3.0" = [{gaiji = 4}]
+"6.1" = [{gaiji = 5}]
+"7.1" = [{gaiji = 4}]
+"8.0" = [{gaiji = 6}]
+"9.0" = [{gaiji = 4}]

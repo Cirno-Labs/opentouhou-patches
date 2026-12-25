@@ -1,0 +1,99 @@
+[lines]
+0  = "Reimu:  All bark and no bite!"
+1  = "Shinki: Why are you so strong～"
+2  = "Reimu:  I'm normal. Totally normal."
+3  = "Shinki: Anyway, what was it you came to Makai for again?"
+4  = "Reimu:  Like I said～!"
+5  = "        Monsters keep pouring into the human world lately!"
+6  = "Reimu:  You're Makai's god, so do something about it!!"
+7  = "Shinki: Fine. In honor of your strength, I'll see to it..."
+8  = "Reimu:  Please do."
+9  = "Shinki: Yes, yes."
+10 = "Reimu:  Well then, I'll be off."
+11 = "Shinki: *sniff sniff*..."
+12 = "        (She just trashes the place and goes home...)"
+13 = "        ...And so, before anyone knew it,"
+14 = "Reimu:  Finally, peace is restored."
+15 = "        (It felt peaceful here all along, though."
+16 = "Reimu:  Now, what should I do next?"
+17 = "Reimu:  ...."
+18 = "Reimu:  For now, I guess I'll sweep the shrine grounds..."
+19 = "Reimu:  ......"
+20 = "Reimu:  Haaah, I ended up bored after all..."
+21 = "Reimu:  Nothing's as boring as peace～"
+22 = "Reimu:  ...Hmmm."
+23 = "Reimu:  ...Huh?"
+24 = "Reimu:  What's that? Something's shining over there..."
+25 = "Reimu:  ...?"
+26 = "Reimu:  Ah!?"
+27 = "Reimu:  It's getting closer..."
+28 = "Reimu:  Oh, it looks like a monster..."
+29 = "Reimu:  Left behind in this world after all that mess?"
+30 = "Reimu:  Well, I could exterminate it, but..."
+31 = "Reimu:  It's partly my fault, too, so I'll let it be."
+32 = "Reimu:  Hmmm."
+33 = "Reimu:  Bored. Maybe I'll catch it and keep it as a pet."
+34 = "Reimu:  Wait, what kind of shrine is this, anyway?"
+35 = "Reimu:  Hm?"
+36 = "Reimu:  Ah!?"
+37 = "Reimu:  Hey, wait!"
+38 = "Reimu:  What's going on?"
+39 = "        Suddenly there are more and more monsters!"
+40 = "Reimu:  That woman (Shinki) better keep her promise～!"
+41 = "Shinki: You called?"
+42 = "Reimu:  Yes, I called!"
+43 = "Shinki: ..."
+44 = "Reimu:  ..."
+45 = "Reimu:  So why are YOU here～"
+46 = "Shinki: Sorry, they just won't listen to me."
+47 = "Shinki: Well, um, Makai folk learned to open holes here"
+48 = "Shinki: on their own. They come without my say-so."
+49 = "Reimu:  So you mean..."
+50 = "Shinki: Yes, it seems now anyone can come from anywhere."
+51 = "Reimu:  \"It seems\"...? Hey!"
+52 = "Shinki: Sorry～ Nothing I can do about it anymore."
+53 = "Reimu:  And you call yourself a god?"
+54 = "Shinki: Well, um..."
+55 = "Shinki: So, I'll leave the rest to you."
+56 = "Reimu:  Hey, you!"
+57 = "Shinki: Bye!"
+58 = "Reimu:  Get back here～!"
+59 = "Reimu:  What am I supposed to do?"
+60 = "Reimu:  ......"
+61 = "Reimu:  I'll get you back for this, I swear～!!"
+62 = "Reimu:  You'd better be ready～!!"
+63 = "Shinki: ..."
+64 = "        In the end, monsters or not, with Reimu around"
+65 = "        the Hakurei Shrine never knows quiet. Well, um."
+66 = "        ---------------------------------------------"
+67 = "        GOOD END 1"
+68 = "        Well done!!"
+69 = "        ---------------------------------------------"
+
+[after]
+1  = [{gaiji = 9}]
+2  = [{gaiji = 6}]
+9  = [{gaiji = 9}]
+10 = [{gaiji = 6}]
+14 = [{gaiji = 6}]
+15 = [{gaiji = 9}, ")", ")"]
+31 = [{gaiji = 9}]
+33 = [{gaiji = 9}]
+34 = [{gaiji = 9}, {gaiji = 9}]
+37 = [{gaiji = 9}, {gaiji = 9}]
+39 = [{gaiji = 9}, {gaiji = 9}]
+40 = [{gaiji = 20}]
+42 = [{gaiji = 20}]
+45 = [{gaiji = 9}]
+46 = [{gaiji = 9}]
+47 = [{gaiji = 9}]
+48 = [{gaiji = 9}]
+51 = [{gaiji = 9}]
+52 = [{gaiji = 9}]
+53 = [{gaiji = 9}]
+54 = [{gaiji = 9}]
+56 = [{gaiji = 9}]
+57 = [{gaiji = 9}]
+58 = [{gaiji = 20}]
+59 = [{gaiji = 9}]
+63 = [{gaiji = 9}, {gaiji = 9}]

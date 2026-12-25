@@ -1,0 +1,26 @@
+[lines]
+"0.0"  = "Reimu: Oh, it's you."
+"0.1"  = "       From earlier..."
+"1.0"  = "??: Nice to meet you."
+"1.1"  = "    I'm Kurumi."
+"1.2"  = "    I guard this lake."
+"2.0"  = "Kurumi: I take down every last"
+"2.1"  = "        pest who comes here."
+"3.0"  = "Reimu: Well, that's clear\n       enough."
+"4.0"  = "Reimu: But didn't we just"
+"4.1"  = "       fight a minute ago?"
+"5.0"  = "Kurumi: Thaaat was just me"
+"5.1"  = "        checking you out."
+"6.0"  = "Kurumi: Anyway, whoever tries"
+"6.1"  = "        to pass, shrine maiden"
+"6.2"  = "        or not, no mercy!!"
+"7.0"  = "Reimu: Yeah, yeah, got it."
+"9.0"  = "Reimu: Run along home\n       now, you too."
+"10.0" = "Kurumi: How did I lose?!"
+"11.0" = "Reimu: It's a shrine\n       maiden's job."
+
+[after]
+"2.1" = [{gaiji = 6}]
+"3.0" = [{gaiji = 4}]
+"5.1" = [{gaiji = 9}]
+"7.0" = [{gaiji = 4}]

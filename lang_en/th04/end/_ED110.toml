@@ -1,0 +1,65 @@
+[lines]
+0  = "        And then........"
+1  = "        Ahh, that was fun"
+2  = "        Nothing beats cutting loose with magic～"
+3  = "        Phew"
+4  = "        But what was this whole ruckus about, anyway..."
+5  = "        Those guys (the evil spirits), why did they come"
+6  = "        here (to the human world)..."
+7  = "        ...Could it be..."
+8  = "        Called up by a shady ritual of shady people,"
+9  = "        or they came to spread some shady religion,"
+10 = "        or to drive humans crazy with some shady virus,"
+11 = "        or something shady, shady, um..."
+12 = "        (...They were just bored, though...)"
+13 = "        ........."
+14 = "        Anyway, I'm bored again, so I'll drag Reimu out"
+15 = "        to have some fun."
+16 = "Marisa: Yooo"
+17 = "        Reimu, you home?"
+18 = "        ......"
+19 = "Marisa: Huh, nobody home～?"
+20 = "        ......"
+21 = "Marisa: Nobody home. I see～ Nobody home, huh."
+22 = "Marisa: Hmmm."
+23 = "Marisa: Guess I'll leave a bomb as a souvenir～"
+24 = "Reimu:  Hey, hey, hold it"
+25 = "Marisa: So you ARE here."
+26 = "Reimu:  I'm busy right now."
+27 = "Marisa: With what?"
+28 = "Reimu:  Work, work (sweeping the shrine grounds and such)."
+29 = "Marisa: Huh, work (exterminating evil spirits)..."
+30 = "Marisa: ..."
+31 = "Reimu:  ...What?"
+32 = "Marisa: Want me to help you out?"
+33 = "Reimu:  Eh?"
+34 = "Marisa: 'Cause it's fun～"
+35 = "Reimu:  R-really? All right."
+36 = "        Then go tidy up the archives"
+37 = "Marisa: Huh?"
+38 = "Marisa: Hmmm."
+39 = "Marisa: Oh well. I'm curious about the shrine's records."
+40 = "Marisa: I might pick up some Taoist power, too."
+41 = "Marisa: Huh..."
+42 = "Marisa: I see."
+43 = "        So she seals spirits instead of destroying them..."
+44 = "Reimu:  Marisaaa. Are you doing it properly?"
+45 = "Marisa: Yup."
+46 = "        Anyway, peaceful-world folks are sort of at peace."
+47 = "        Well, y'know......"
+48 = "        ---------------------------------------------"
+49 = "        GOOD END 4"
+50 = "        Congratulations!!"
+51 = "        ---------------------------------------------"
+
+[after]
+1  = [{gaiji = 6}]
+3  = [{gaiji = 19}]
+16 = [{gaiji = 19}]
+23 = [{gaiji = 19}]
+24 = [{gaiji = 9}]
+30 = [{gaiji = 6}]
+32 = [{gaiji = 6}]
+33 = [{gaiji = 6}, " Why?"]
+36 = [{gaiji = 6}]
+37 = [{gaiji = 9}]

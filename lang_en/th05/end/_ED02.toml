@@ -1,0 +1,33 @@
+[lines]
+0  = "Shinki: Heh heh heh..."
+1  = "        Did you really think that was enough to beat me?"
+2  = "Mima:   ......"
+3  = "Shinki: Long way to go yet. Come back when you're ready!!"
+4  = "        ......And after that"
+5  = "Mima:   Aah, I lost..."
+6  = "Mima:   I've still got a long way to go too..."
+7  = "Mima:   ......"
+8  = "Mima:   Well, I mean, she WAS a god～"
+9  = "        Hmmm."
+10 = "Mima:   Oh well. (Is that really okay?)"
+11 = "Mima:   For now, I guess I'll go pick on Reimu."
+12 = "Reimu:  What are you here for this time～"
+13 = "Mima:   Bored～ So I'll wreck this place (the shrine)."
+14 = "Reimu:  What crazy talk, in the middle of the night～"
+15 = "        Go home, go home."
+16 = "Mima:   I told you, I'm bored."
+17 = "Reimu:  What is with you～"
+18 = "        Mima (supposedly) won't rest till Shinki falls."
+19 = "        ---------------------------------------------"
+20 = "        BAD END 3"
+21 = "        Aim for a no-continue clear!"
+22 = "        ---------------------------------------------"
+
+[after]
+8  = [{gaiji = 9}, {gaiji = 9}]
+10 = [{gaiji = 9}]
+11 = [{gaiji = 6}]
+12 = [{gaiji = 9}, {gaiji = 9}]
+14 = [{gaiji = 9}, {gaiji = 9}]
+16 = [{gaiji = 6}]
+17 = [{gaiji = 9}]

@@ -1,0 +1,45 @@
+[lines]
+"0.0"  = "Reimu: I know you're there."
+"0.1"  = "       Miss Not-Quite-Human?"
+"0.2"  = "       Come on out now."
+"1.0"  = "Reimu: ...Huh?"
+"1.1"  = "       Did I guess wrong?"
+"2.0"  = "Reimu: Shooting in the dark"
+"2.1"  = "       doesn't work, huh."
+"2.2"  = "       On to the next one～"
+"3.0"  = "??: Yoo-hoo～"
+"3.1"  = "    Shooting in the dark"
+"3.2"  = "    for what, exactly?"
+"4.0"  = "Reimu: Ah, there you\n       are! A youkai!"
+"5.0"  = "??: Who're you calling\n    a youkai?"
+"6.0"  = "Reimu: I'm out hunting\n       youkai right now."
+"7.0"  = "??: And then?"
+"8.0"  = "Reimu: Extermination."
+"9.0"  = "??: Hmm, good luck, then～"
+"9.1"  = "    Anyway, I'll be on my way"
+"9.2"  = "    now."
+"10.0" = "Reimu: Obviously I mean you."
+"11.0" = "??: Ooh, you figured it out."
+"11.1" = "    Sure, I'm not human."
+"11.2" = "    But still..."
+"12.0" = "Reimu: No shrine maiden ever"
+"12.1" = "       spares a youkai."
+"12.2" = "       Prepare yourself!!"
+"13.0" = "??: Ahaha, don't underestimate"
+"13.1" = "    me just 'cause I'm the\n    Stage 1 boss!"
+"14.0" = "??: I'll go pew-pew-pew and"
+"14.1" = "    you'll go poof!"
+"16.0" = "Reimu: Okaaay"
+"17.0" = "??: I don't wanna die yet～"
+"18.0" = "Reimu: Oh well, give it up."
+"18.1" = "       This was your destiny."
+
+[after]
+"2.1"  = [{gaiji = 9}]
+"3.0"  = [{gaiji = 3}]
+"4.0"  = [{gaiji = 6}]
+"5.0"  = [{gaiji = 5}]
+"9.0"  = [{gaiji = 9}]
+"9.2"  = [{gaiji = 9}, {gaiji = 9}]
+"16.0" = [{gaiji = 6}, " Sealing time."]
+"17.0" = [{gaiji = 4}]

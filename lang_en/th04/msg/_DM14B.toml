@@ -1,0 +1,21 @@
+[lines]
+"1.0"  = "Yuuka: Uh-oh, I'm the one who"
+"1.1"  = "       underestimated YOU!"
+"2.0"  = "Yuuka: Retreat for now!!"
+"4.0"  = "Marisa: What?!"
+"5.0"  = "Marisa: Where'd she go?!"
+"6.0"  = "Yuuka: Ufufufufu"
+"7.0"  = "Yuuka: Bye-byeee～"
+"8.0"  = "Marisa: .........."
+"9.0"  = "Marisa: Hmm, it stinks,\n        but I can't"
+"9.1"  = "        sense her at all."
+"9.2"  = false
+"10.0" = "Marisa: Guess this is as\n        far as I go..."
+"11.0" = "Yuuka: Come back after\n       you've gotten"
+"11.1" = "       a little stronger～"
+"12.0" = "Marisa: Hmph..."
+
+[after]
+"6.0"  = [{gaiji = 6}]
+"7.0"  = [{gaiji = 3}]
+"11.1" = [{gaiji = 6}]

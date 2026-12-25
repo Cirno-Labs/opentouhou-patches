@@ -1,0 +1,37 @@
+[lines]
+0  = "Shinki: Heh heh heh..."
+1  = "        Did you really think that was enough to beat me?"
+2  = "Marisa: Ugh..."
+3  = "Shinki: Long way to go yet. Come back when you're ready!!"
+4  = "        ......And after that"
+5  = "Marisa: Ugh, that's so frustrating～"
+6  = "Marisa: ......"
+7  = "Marisa: Oh well, I'm not going back to Makai anyway."
+8  = "        I don't want to fight her again～"
+9  = "        Maybe I'll just live in peace again."
+10 = "Marisa: ......"
+11 = "Marisa: Grr, as if I could do that!"
+12 = "Marisa: Training! It's time for training!"
+13 = "        I can't lose to her!!"
+14 = "Marisa: Let's go, Reimu! Training time!!"
+15 = "Reimu:  Wait, why me too～"
+16 = "Marisa: Quit complaining and just follow me!"
+17 = "Reimu:  I told you, I hate training～"
+18 = "Marisa: Hush, hush!"
+19 = "        We're training until I can beat her!!"
+20 = "Reimu:  ...Wait, \"her\"? Who's \"her\"??"
+21 = "        So, somehow, Reimu got roped into training too."
+22 = "        ---------------------------------------------"
+23 = "        BAD END 2"
+24 = "        Aim for a no-continue clear!"
+25 = "        ---------------------------------------------"
+
+[after]
+2  = [{gaiji = 9}]
+5  = [{gaiji = 9}]
+7  = [{gaiji = 6}]
+9  = [{gaiji = 6}, {gaiji = 6}]
+11 = [{gaiji = 20}, {gaiji = 20}]
+15 = [{gaiji = 9}]
+16 = [{gaiji = 20}]
+17 = [{gaiji = 9}, {gaiji = 9}]

@@ -1,0 +1,37 @@
+[lines]
+"0.0"  = "Reimu: Here I am!"
+"0.1"  = "       Give it up!!"
+"1.0"  = "Yuuka: Ahahahahaha"
+"2.0"  = "Reimu: What?"
+"3.0"  = "Yuuka: Humans really shouldn't"
+"3.1"  = "       come to a place\n       like this～"
+"4.0"  = "Reimu: Huh..."
+"5.0"  = "Reimu: W-what,\n       is something here?"
+"6.0"  = "Yuuka: In a few hours, this"
+"6.1"  = "       place turns into\n       an atomic mist"
+"7.0"  = "Reimu: Whaaat?!"
+"8.0"  = "Yuuka: ...is what"
+"9.0"  = "Reimu: Is what?"
+"10.0" = "Yuuka: I wish would happen"
+"10.1" = "       Just a thought."
+"11.0" = "Reimu: Hey!!"
+"12.0" = "Yuuka: Jokes aside..."
+"13.0" = "Yuuka: You did well\n       to make it here."
+"14.0" = "Reimu: Honestly? It\n       was a breeze."
+"15.0" = "Yuuka: Then I'll get serious"
+"16.0" = "Reimu: Obviously."
+"16.1" = "       Otherwise it's no fun."
+"17.0" = "Yuuka: But don't underestimate"
+"17.1" = "       me..."
+"18.0" = "Reimu: Here I come!!"
+"19.0" = "Yuuka: Let's begin!!"
+"20.0" = "Yuuka: Let's begin!!"
+
+[after]
+"1.0"  = [{gaiji = 6}]
+"2.0"  = [{gaiji = 9}]
+"3.1"  = [{gaiji = 6}]
+"6.1"  = [{gaiji = 6}]
+"10.0" = [{gaiji = 6}]
+"15.0" = [{gaiji = 6}]
+"17.1" = [{gaiji = 6}]

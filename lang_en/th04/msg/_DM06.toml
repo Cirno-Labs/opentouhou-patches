@@ -1,0 +1,68 @@
+[lines]
+"0.0"  = "Reimu: Who'd ever live in"
+"0.1"  = "       a dump like this?"
+"0.2"  = "       Hmmm..."
+"1.0"  = "??: Who are you\n    calling a dump?!"
+"2.0"  = "Reimu: Oh, who's there?"
+"3.0"  = "??: Well, how do you do?"
+"4.0"  = "Mugetsu: I'm Mugetsu."
+"4.1"  = "         And this is my world."
+"5.0"  = "Mugetsu: Looks like you barged"
+"5.1"  = "         in here without"
+"5.2"  = "         asking, though..."
+"6.0"  = "Reimu: W-well, you see."
+"7.0"  = "Reimu: I can't just leave evil"
+"7.1"  = "       this strong alone."
+"7.2"  = "       I'm a shrine maiden..."
+"8.0"  = "Mugetsu: Evil?"
+"9.0"  = "Reimu: Must be rough"
+"9.1"  = "       for you～ All alone\n       in a dump like this."
+"10.0" = "Mugetsu: You called it\n         a dump again～"
+"11.0" = "Mugetsu: Besides, I'm not"
+"11.1" = "         alone. My twin\n         sister's here too."
+"12.0" = "Reimu: ...I've got\n       a bad feeling."
+"13.0" = "Reimu: A-anyway, I'm going to"
+"13.1" = "       beat you up!"
+"14.0" = "Mugetsu: What an odd human."
+"14.1" = "         Of all people,\n         you pick me?"
+"15.0" = "Reimu: Enough talk!!"
+"17.0" = "Reimu: You're not as\n       tough as you say."
+"18.0" = "Mugetsu: Ugh..."
+"19.0" = "Mugetsu: So, yeah,\n         I'll leave the rest"
+"19.1" = "         to my sister."
+"21.0" = "??: Hey, why'd you\n    go and lose?!"
+"22.0" = "Reimu: There's more of you?"
+"23.0" = "??: What a way\n    to greet someone!"
+"24.0" = "Gengetsu: Well, I'm Gengetsu.\n          Mugetsu's"
+"24.1" = "          big sister."
+"25.0" = "Gengetsu: Dunno, but Mugetsu"
+"25.1" = "          left you to me, so"
+"25.2" = "          I beat you, right?"
+"26.0" = "Reimu: What kind of logic\n       is that?"
+"27.0" = "Gengetsu: Don't sell us short."
+"27.1" = "          Together, we make"
+"27.2" = "          one grown-up, see?"
+"28.0" = "Reimu: Not worth bragging."
+"28.1" = "       Not worth bragging."
+"29.0" = "Gengetsu: Well then,\n          here I come."
+"31.0" = "Gengetsu: Waaah"
+"32.0" = "Reimu: Ehehe"
+"32.1" = "       I really am\n       the strongest."
+"33.0" = "Gengetsu: So what did you come"
+"33.1" = "          here for, anyway?"
+"34.0" = "Reimu: Well, um, you see..."
+
+[after]
+"0.1"  = [{gaiji = 9}]
+"3.0"  = [{gaiji = 6}]
+"12.0" = [{gaiji = 9}]
+"19.1" = [{gaiji = 9}]
+"21.0" = [{gaiji = 5}]
+"23.0" = [{gaiji = 5}]
+"26.0" = [{gaiji = 9}]
+"28.0" = [{gaiji = 9}]
+"28.1" = [{gaiji = 9}]
+"31.0" = [{gaiji = 9}, " Too strong."]
+"32.0" = [{gaiji = 6}]
+"32.1" = [{gaiji = 19}]
+"34.0" = [{gaiji = 9}]

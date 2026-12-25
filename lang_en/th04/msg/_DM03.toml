@@ -1,0 +1,26 @@
+[lines]
+"0.0"  = "Reimu: Is nobody home...?"
+"1.0"  = "Marisa: Yikes! Reimu!!"
+"2.0"  = "Reimu: Marisa?!"
+"2.1"  = "       What are you doing in a"
+"2.2"  = "       place like this?!"
+"3.0"  = "Marisa: Well, y'know, um..."
+"4.0"  = "Reimu: Up to no good again,"
+"4.1"  = "       I bet."
+"5.0"  = "Marisa: I wouldn't call it"
+"5.1"  = "        \"no good\"..."
+"6.0"  = "Reimu: Anyway, I'll take\n       care of everything"
+"6.1"  = "       from here!!"
+"7.0"  = "Marisa: There's something"
+"7.1"  = "        I wanna do before\n        you take care of it!!"
+"8.0"  = "Reimu: Not happening."
+"8.1"  = "       I'm in a hurry."
+"9.0"  = "Marisa: Guess it's a\n        duel, then!"
+"10.0" = "Reimu: Bring it!"
+"12.0" = "Reimu: Now, off home\n       with you!!"
+"13.0" = "Marisa: Y-you'll pay\n        for this."
+"14.0" = "Reimu: Almost there..."
+
+[after]
+"8.0"  = [{gaiji = 5}]
+"13.0" = [{gaiji = 9}]

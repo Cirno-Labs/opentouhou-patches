@@ -1,0 +1,77 @@
+[lines]
+0  = "Shinki: I lost..."
+1  = "Marisa: That was nothing special."
+2  = "Shinki: Anyway, what did you even come to Makai for～"
+3  = "Marisa: Huh? Didn't I say at the start?"
+4  = "Shinki: ?"
+5  = "Marisa: I'll beat Makai's god and become a god myself!"
+6  = "Shinki: Wha-?"
+7  = "Marisa: ...Not that I ever said that, though..."
+8  = "Shinki: Hey!"
+9  = "Shinki: A-anyway, beating me won't make you a god!"
+10 = "Marisa: Really?"
+11 = "Shinki: Really, really!"
+12 = "Marisa: Well, I wasn't planning to anyway."
+13 = "Shinki: Phew."
+14 = "Marisa: I came to Makai to sightsee."
+15 = "Shinki: What's that supposed to mean?"
+16 = "Marisa: Well, I just came to have fun."
+17 = "Marisa: I'm tired of playing now, so I'll head home."
+18 = "Shinki: Please do..."
+19 = "Marisa: Later."
+20 = "Shinki: Phew..."
+21 = "        ...And so, before anyone knew it,"
+22 = "Marisa: I've gotten pretty strong, haven't I?"
+23 = "Marisa: And I learned all kinds of magic in Makai."
+24 = "Marisa: ......"
+25 = "Marisa: Where should I go play next?"
+26 = "Marisa: Hmmm..."
+27 = "Marisa: Maybe the spirit world next?"
+28 = "Marisa: What should I do～"
+29 = "Marisa: ...is what I'm thinking. What do you say, Reimu?"
+30 = "Reimu:  You called me over just to ask that?"
+31 = "Marisa: Well, um..."
+32 = "Reimu:  Want the spirit world? I can send you there!"
+33 = "Marisa: ...I think I'll pass."
+34 = "Reimu:  Still, so you actually live in a proper house～"
+35 = "        Took you for a mosquito larva, the way you pop up."
+36 = "Marisa: Hey, you!"
+37 = "Reimu:  Bored? Then get rid of the monsters at my shrine."
+38 = "Marisa: Hmm, they're all small fry anyway, right?"
+39 = "Reimu:  They are, but... you're bored, right?"
+40 = "Marisa: I'm bored, so I'll do a little."
+41 = "Reimu:  Thanks."
+42 = "        ...A little while later"
+43 = "Reimu:  Looks like the monsters run off on their own..."
+44 = "Reimu:  Are you famous for something in Makai?"
+45 = "Marisa: Ahaha."
+46 = "Reimu:  Well, it's handy, anyway."
+47 = "        (She'd never believe I beat Makai's god～)"
+48 = "Reimu:  Marisa～ Over here too, please～"
+49 = "Marisa: Coming～"
+50 = "        In the end, monsters still fill the shrine, but"
+51 = "        exterminating them got a bit easier. Well, um..."
+52 = "        ---------------------------------------------"
+53 = "        GOOD END 2"
+54 = "        Well done!!"
+55 = "        ---------------------------------------------"
+
+[after]
+2  = [{gaiji = 9}]
+5  = [{gaiji = 6}]
+6  = [{gaiji = 9}]
+8  = [{gaiji = 20}]
+9  = [{gaiji = 9}]
+11 = [{gaiji = 9}]
+12 = [{gaiji = 6}]
+13 = [{gaiji = 9}]
+14 = [{gaiji = 6}]
+15 = [{gaiji = 9}]
+17 = [{gaiji = 6}]
+27 = [{gaiji = 6}]
+30 = [{gaiji = 9}]
+31 = [{gaiji = 9}]
+33 = [{gaiji = 9}]
+36 = [{gaiji = 20}]
+41 = [{gaiji = 6}]
+45 = [{gaiji = 9}]

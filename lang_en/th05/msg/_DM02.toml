@@ -1,0 +1,86 @@
+[lines]
+"0.0.0"  = "Reimu: Where on earth am I"
+"0.0.1"  = "       supposed to go?"
+"0.1.0"  = "??: That's far enough!"
+"0.2.0"  = "Alice: You're overdoing it a"
+"0.2.1"  = "       bit. Can't you behave a"
+"0.2.2"  = "       little more?"
+"0.3.0"  = "Reimu: I'm the one getting"
+"0.3.1"  = "       attacked here! (Not"
+"0.3.2"  = "       really)"
+"0.4.0"  = "Alice: A human coming here"
+"0.4.1"  = "       must be ready for the"
+"0.4.2"  = "       worst!!"
+"0.5.0"  = "Reimu: Well, I guess I'm\n       ready."
+"0.6.0"  = "Alice: What kind of"
+"0.6.1"  = "       half-hearted answer is\n       that?"
+"0.7.0"  = "Reimu: I mean I'm not ready to"
+"0.7.1"  = "       lose."
+"0.8.0"  = "Alice: Where does all that"
+"0.8.1"  = "       confidence come from?"
+"0.9.0"  = "Alice: Anyway, here I come!!"
+"0.10.0" = "Alice: Who... who are you..."
+"0.11.0" = "Reimu: Now, where to next?"
+"1.0.0"  = "Marisa: These Makai folks"
+"1.0.1"  = "        aren't so tough after\n        all～..."
+"1.1.0"  = "??: That's far enough!"
+"1.2.0"  = "Alice: You're overdoing it a"
+"1.2.1"  = "       bit. Can't you behave a"
+"1.2.2"  = "       little more?"
+"1.3.0"  = "Marisa: What? Don't get cheeky\n        with me."
+"1.4.0"  = "Alice: Don't act tough when"
+"1.4.1"  = "       you can't even use any"
+"1.4.2"  = "       real magic!!"
+"1.5.0"  = "Marisa: Wanna try me?"
+"1.6.0"  = "Alice: Unforgivable!!"
+"1.7.0"  = "Alice: *sniff sniff sniff*"
+"1.8.0"  = "Marisa: Practice harder."
+"2.0.0"  = "Mima: Isn't there anyone\n      stronger?"
+"2.1.0"  = "??: That's far enough!"
+"2.2.0"  = "Alice: So you're the one who's"
+"2.2.1"  = "       been causing trouble\n       around here!"
+"2.3.0"  = "Mima: What a defiant attitude."
+"2.3.1"  = "      Want to fight?"
+"2.4.0"  = "Alice: Of course I do! I want"
+"2.4.1"  = "       you to keep it down!!"
+"2.4.2"  = false
+"2.5.0"  = "Mima: Then let's begin."
+"2.6.0"  = "Alice: Unforgivable!!"
+"2.7.0"  = "Alice: *sniff sniff sniff*"
+"2.8.0"  = "Mima: What did you even come\n      here for..."
+"3.0.0"  = "Yuuka: This might be rather\n       refreshing."
+"3.1.0"  = "??: That's far enough!"
+"3.2.0"  = "Alice: So you're the one who's"
+"3.2.1"  = "       been causing trouble\n       around here!"
+"3.3.0"  = "Yuuka: Indeed I am."
+"3.4.0"  = "Alice: What did you come here"
+"3.4.1"  = "       for? I want you to keep"
+"3.4.2"  = "       it down!!"
+"3.5.0"  = "Yuuka: To play, obviously."
+"3.5.1"  = false
+"3.6.0"  = "Alice: When you play here, it"
+"3.6.1"  = "       bothers everyone. Go"
+"3.6.2"  = "       play somewhere else..."
+"3.7.0"  = "Yuuka: No way. Right?"
+"3.8.0"  = "Alice: Fine... It's a shame,"
+"3.8.1"  = "       sort of, but this is"
+"3.8.2"  = "       goodbye!"
+"3.9.0"  = "Yuuka: Oh, you'll play with"
+"3.9.1"  = "       me? How lovely."
+"3.10.0" = "Alice: *sniff sniff sniff*"
+"3.11.0" = "Yuuka: Okay, onward～"
+
+[after]
+"0.0.1"  = [{gaiji = 9}]
+"0.5.0"  = [{gaiji = 9}]
+"0.6.1"  = [{gaiji = 9}]
+"0.7.1"  = [{gaiji = 6}]
+"0.11.0" = [{gaiji = 6}]
+"1.3.0"  = [{gaiji = 5}]
+"1.7.0"  = [{gaiji = 9}]
+"2.3.1"  = [{gaiji = 6}]
+"2.7.0"  = [{gaiji = 9}]
+"3.3.0"  = [{gaiji = 6}]
+"3.9.1"  = [{gaiji = 6}]
+"3.10.0" = [{gaiji = 9}]
+"3.11.0" = [{gaiji = 6}]

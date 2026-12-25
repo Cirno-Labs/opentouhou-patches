@@ -1,0 +1,145 @@
+[0]
+title  = "No.1 <Gensokyo ～ Lotus Land Story>"
+rows.4 = " Touhou Gensoukyou - Title theme"
+
+[1]
+title  = "No.2 <Witching Dream>"
+rows.4 = " Touhou Gensoukyou -"
+rows.5 = " Reimu's Stage 1 theme"
+
+[2]
+title  = "No.3 <Selene's light>"
+rows.4 = " Touhou Gensoukyou -"
+rows.5 = " Marisa's Stage 1 theme"
+
+[3]
+title  = "No.4 <Decoration Battle>"
+rows.4 = " Touhou Gensoukyou -"
+rows.5 = " Stage 1 boss theme"
+
+[4]
+title  = "No.5 <Break the Sabbath>"
+rows.4 = " Touhou Gensoukyou - Stage 2 theme"
+
+[5]
+title  = "No.6 <Scarlet Phoneme>"
+rows.4 = " Touhou Gensoukyou - Kurumi's theme"
+
+[6]
+title  = "No.7 <Bad Apple!!>"
+rows.4 = " Touhou Gensoukyou - Stage 3 theme"
+
+[7]
+title  = "No.8 <Perdition crisis>"
+rows.4 = " Touhou Gensoukyou - Elly's theme"
+
+[8]
+title  = "No.9 <Alice Maestera>"
+rows.4 = " Touhou Gensoukyou - Stage 4 theme"
+
+[9]
+title  = "No.10 <Maiden's Capriccio>"
+rows.4 = " Touhou Gensoukyou - Reimu's theme"
+
+[10]
+title  = "No.11 <Casket of Star>"
+rows.4 = " Touhou Gensoukyou - Marisa's theme"
+
+[11]
+title  = "No.12 <Lotus Love>"
+rows.4 = " Touhou Gensoukyou - Stage 5 theme"
+
+[12]
+title  = "No.13 <Sleeping Terror>"
+rows.4 = " Touhou Gensoukyou - Yuuka's theme 1"
+
+[13]
+title  = "No.14 <Dream Land>"
+rows.4 = " Touhou Gensoukyou - Final stage theme"
+rows.5 = false
+
+[14]
+title  = "No.15 <Inanimate Dream>"
+rows.4 = " Touhou Gensoukyou - Yuuka's theme 2"
+
+[15]
+title  = "No.16 <Inevitably Forbidden Game>"
+rows.3 = " Touhou Gensoukyou - Extra Stage theme"
+rows.4 = false
+
+[16]
+title  = "No.17 <Icemilk Magic>"
+rows.4 = " Touhou Gensoukyou - Mugetsu's theme"
+
+[17]
+title  = "No.18 <Innocence>"
+rows.4 = " Touhou Gensoukyou - Gengetsu's theme"
+
+[18]
+title  = "No.19 <Days>"
+rows.4 = " Touhou Gensoukyou - Bad ending theme"
+
+[19]
+title  = "No.20 <Peaceful>"
+rows.4 = " Touhou Gensoukyou - Good ending theme"
+rows.5 = false
+
+[20]
+title  = "No.21 <Arcadian Dream>"
+rows.4 = " Touhou Gensoukyou - Staff roll theme"
+
+[21]
+title  = "No.22 <Dwellers in Fantasy>"
+rows.4 = " Touhou Gensoukyou -"
+rows.5 = " Name registration theme"
+
+[22]
+title  = "No.23 <Lotus Road>"
+rows.2 = " Touhou Gensoukyou - Unused tune 1"
+rows.3 = " I meant it for Stage 1. But I thought"
+rows.4 = " it might be a bit too light, so"
+rows.5 = " I couldn't use it..."
+rows.6 = false
+
+[23]
+title  = "No.24 <Dreamy pilot>"
+rows.2 = " Touhou Gensoukyou - Unused tune 2"
+rows.3 = " I meant it for Stage 4. It felt kind"
+rows.4 = " of hazy, so it was scrapped. Still,"
+rows.5 = " it's not bad, is it?"
+rows.6 = false
+rows.7 = false
+
+[24]
+title  = "No.25 <Incomplete Plot>"
+rows.2 = " Touhou Gensoukyou - Unused tune 3"
+rows.3 = " I meant it for Stage 5. It got"
+rows.4 = " scrapped for no real reason (lol)"
+rows.5 = " Even though it sounds nice～"
+rows.6 = false
+
+[25]
+title  = "No.26 <Border Land>"
+rows.2 = " Touhou Gensoukyou - Unused tune 4"
+rows.3 = " I meant it for Stage 6. I thought the"
+rows.4 = " final stage should feel more subdued,"
+rows.5 = " so I scrapped it."
+rows.6 = false
+
+[26]
+title  = "No.27 <Magic Shop of Raspberry>"
+rows.2 = " Touhou Gensoukyou - Unused tune 5"
+rows.3 = " I meant it for the Extra Stage. I"
+rows.4 = " thought the Extra should be livelier,"
+rows.5 = " so I scrapped it in tears."
+rows.6 = false
+rows.7 = false
+
+[27]
+title  = "No.28 <Crescent Dream>"
+rows.2 = " Touhou Gensoukyou - Unused tune 6"
+rows.3 = " I meant it for the staff roll. It"
+rows.4 = " didn't sound like a shooter, so I"
+rows.5 = " scrapped it."
+rows.6 = false
+rows.7 = false

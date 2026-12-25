@@ -1,0 +1,123 @@
+[0]
+title  = "No.1 <Eastern Wonderland～Pure Land>"
+rows.4 = " Touhou Fuumaroku - Title theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[1]
+title  = "No.2 <Hakurei ～ Eastern Wind>"
+rows.4 = " Touhou Fuumaroku - Stage 1 theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[2]
+title  = "No.3 <She's in a temper!!>"
+rows.4 = " Touhou Fuumaroku - Rika's theme 1"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[3]
+title  = "No.4 <End of Daylight>"
+rows.4 = " Touhou Fuumaroku - Stage 2 theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[4]
+title  = "No.5 <Power of Darkness>"
+rows.4 = " Touhou Fuumaroku - Meira's theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[5]
+title  = "No.6 <Illusory Dreamland>"
+rows.4 = " Touhou Fuumaroku - Stage 3 theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[6]
+title  = "No.7 <Staking Your Life>"
+rows.4 = " Touhou Fuumaroku - Stage 3 boss theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+rows.7 = false
+
+[7]
+title  = "No.8 <Himorogi, Burning Violet>"
+rows.4 = " Touhou Fuumaroku - Stage 4 theme"
+rows.5 = "( Remix )"
+rows.6 = " *For 86-compatible sound only"
+
+[8]
+title  = "No.9 <Love-Colored Magic>"
+rows.4 = " Touhou Fuumaroku - Marisa's theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[9]
+title  = "No.10<Eastern Wonderland～Wild Dance>"
+rows.4 = " Touhou Fuumaroku - Final stage theme"
+rows.5 = "( Remix )"
+rows.6 = " *For 86-compatible sound only"
+
+[10]
+title  = "No.11 <Complete Darkness>"
+rows.4 = " Touhou Fuumaroku - Mima's theme"
+rows.5 = "( Remix )"
+rows.6 = " *For 86-compatible sound only"
+
+[11]
+title  = "No.12 <Extra Love>"
+rows.3 = " Touhou Fuumaroku - Extra Stage theme"
+rows.4 = false
+rows.5 = " *For 86-compatible sound only"
+rows.6 = false
+
+[12]
+title  = "No.13 <The Tank Girl's Dream>"
+rows.4 = " Touhou Fuumaroku - Rika's theme 2"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[13]
+title  = "No.14 <Forest of Tohno>"
+rows.4 = " Touhou Fuumaroku - Ending theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[14]
+title  = "No.15 <Folk Tale Wonderland>"
+rows.4 = " Touhou Fuumaroku - Staff roll theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[15]
+title  = "No.16 <Hakurei Shrine Grounds>"
+rows.2 = " Touhou Fuumaroku - Unused tune 1"
+rows.3 = false
+rows.4 = " I meant it for Stage 1... Reiiden's"
+rows.5 = " tunes were dark, so this time I"
+rows.6 = " wanted something bright, and it came"
+rows.7 = " out like this. But in the end,"
+rows.8 = " scrapped (^^;;;;"
+rows.9 = " *For 86-compatible sound only"
+
+[16]
+title  = "No.17 <As the Sun Sets>"
+rows.2 = " Touhou Fuumaroku - Unused tune 2"
+rows.3 = false
+rows.4 = " I meant it for Stage 2. It's not"
+rows.5 = " bad... but it felt halfway, so"
+rows.6 = " scrapped."
+rows.7 = " *For 86-compatible sound only"
+rows.9 = false
+
+[17]
+title  = "No.18 <Sealing Finale>"
+rows.2 = " Touhou Fuumaroku - Unused tune 3"
+rows.3 = " It was planned for the staff roll..."
+rows.4 = " Such a breezy groove, unthinkable"
+rows.5 = " now～ (^^;;; I kind of like this"
+rows.6 = " style, but for the balance of the"
+rows.7 = " whole game, scrapped."
+rows.8 = " *For 86-compatible sound only"
+rows.9 = false
