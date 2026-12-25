@@ -2017,3 +2017,620 @@ line 10  \s\s\s\s\s\s\s\s---------------------------------------------
 line 11  \s\s\s\s\s\s\s\sEXTRA END 4
 line 12  \s\s\s\s\s\s\s\sCongratulations!!
 line 13  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[music/_music0.txt]
+line 0.0    No.1 <A Sacred Lot>
+line 0.2    \sTouhou Reiiden, PMD arrange ver.
+line 0.3    \sTitle theme
+delete 0.4
+line 0.5    \sI think it's been reborn pretty
+line 0.6    \scool, don't you? Still, how
+line 0.7    \snostalgic...
+line 1.0    No.2 <Eternal Shrine Maiden>
+line 1.2    \sTouhou Reiiden, slight arrange ver.
+line 1.3    \sStages 1-4, Hell 16-19 theme
+delete 1.4
+line 1.5    \sThis melody hit me hard. Even now it
+line 1.6    \sslips out of my fingers whenever I
+line 1.7    \scompose.
+line 2.0    No.3 <The Positive and Negative>
+line 2.2    \sTouhou Reiiden, brisk arrange ver.
+line 2.3    \sStage 5 theme
+delete 2.4
+line 2.5    \sSomething about the melody feels a
+line 2.6    \sbit different from today's tunes...
+line 2.7    \swhat is it... (The chords haven't
+line 2.8    \schanged much (^^;
+line 3.0    No.4 <Highly Responsive to Prayers>
+line 3.2    \sTouhou Reiiden, faint arrange ver.
+line 3.3    \sMakai 6-9 theme
+delete 3.4
+line 3.5    \sArranging my old tunes, I find
+line 3.6    \sthey're pretty gloomy~ For this
+line 3.7    \sgame, this one is unusually calm, I
+line 3.8    \sthink.
+line 4.0    No.5 <Eastern Strange Discourse>
+line 4.1    \sTouhou Reiiden, fresh arrange ver.
+line 4.2    \sHell 6-9 theme
+delete 4.3
+line 4.4    \sThe very first piece I ever wrote
+line 4.5    \sfor a game, so I'm very attached to
+line 4.6    \sit. The "Touhou something" game
+line 4.7    \stitles come from this tune, too.
+delete 4.8
+line 5.0    No.6 <Angel's Legend>
+line 5.1    \sTouhou Reiiden, rich arrange ver.
+line 5.2    \sStage 10 theme
+delete 5.3
+line 5.4    \sThe prototype of my current boss
+line 5.5    \stunes. Not much has changed, but
+line 5.6    \ssomehow the old one feels heavier~
+line 5.7    \s(^^;; Or are the new ones lighter?
+line 5.8    \s(Not really, I think...)
+line 6.0    No.7 <Oriental Magician>
+line 6.2    \sTouhou Reiiden, groovy arrange ver.
+line 6.3    \sMakai 11-14 theme
+delete 6.4
+line 6.5    \sMaybe I arranged it a bit groovier.
+line 6.6    \sThe original was so dark~ Every tune
+line 6.7    \sis quietly Japanese-style~ So
+line 6.8    \sdifferent from now~ (;_;)
+line 7.0    No.8 <Blade of Banishment>
+line 7.2    \sTouhou Reiiden, happy arrange ver.
+line 7.3    \sHell 11-14 theme
+delete 7.4
+line 7.5    \sProbably the brightest tune in this
+line 7.6    \sgame, so I made an arrangement that
+line 7.7    \splays that up.
+line 8.0    No.9 <Magic Mirror>
+line 8.2    \sTouhou Reiiden, dream arrange ver.
+line 8.3    \sStage 15 theme
+delete 8.4
+line 8.5    \sThis one feels pretty good. A
+line 8.6    \smidgame can't do without a tune like
+line 8.7    \sthis (a bit of a mystery). And well,
+line 8.8    \stoday's tunes aren't much different,
+line 9.0    No.10 <The Legend of KAGE>
+line 9.2    \sTouhou Reiiden, dark arrange ver.
+line 9.3    \sMakai 16-19 theme
+delete 9.4
+line 9.5    \sI wrote this one right after
+line 9.6    \s"Eastern Strange Discourse", so it's
+line 9.7    \smy second tune ever. The original
+line 9.8    \stempo was way too wild, so I slowed
+line 9.9    \sit a bit.
+line 10.0    No.11 <Until the Moment I Fall>
+line 10.2    \sTouhou Reiiden, mellow arrange ver.
+line 10.3    \sMakai final stage theme 1
+delete 10.4
+line 10.5    \sThis one feels nicely final. Here,
+line 10.6    \sfor the first time, it doesn't sound
+line 10.7    \sJapanese-style~ Much easier to
+line 10.8    \slisten to than the original, I hope.
+line 11.0    No.12 <Civilization of Magic>
+line 11.1    \sTouhou Reiiden, relaxed arrange ver.
+line 11.2    \sMakai final stage theme 2
+delete 11.3
+line 11.4    \sAlmost unused; the game plays it
+line 11.5    \sonly briefly. I actually wrote it
+line 11.6    \sfor the title, but couldn't use it
+line 11.7    \sthere... So the arrangement makes it
+line 11.8    \stitle-like. (A favorite of mine)
+delete 11.9
+line 12.0    No.13 <Astral Angel>
+line 12.2    \sTouhou Reiiden, leisurely arrange
+line 12.3    \sver.
+line 12.4    \sHell final stage theme
+delete 12.5
+line 12.6    \sA tune that moves so fast you go
+line 12.7    \s"seriously?!" It's a patchwork of
+line 12.8    \sshort phrases. Did the arrangement
+line 12.9    \simprove it a lot?
+line 13.0    No.14 <Iris>
+line 13.2    \sTouhou Reiiden, June arrange ver.
+line 13.3    \s(?)
+line 13.4    \sEnding theme
+delete 13.5
+line 13.6    \sShort and nice. Picture an iris
+line 13.7    \sflower. You might even glimpse
+line 13.8    \sparadise. (Mostly a mystery)
+
+[music/_music1.txt]
+line 0.0    No.1 <Eastern Wonderland ~ Pure Land>
+line 0.4    \sTouhou Fuumaroku - Title theme
+delete 0.5
+line 0.6    \s*For 86-compatible sound only
+line 1.0    No.2 <Hakurei ~ Eastern Wind>
+line 1.4    \sTouhou Fuumaroku - Stage 1 theme
+delete 1.5
+line 1.6    \s*For 86-compatible sound only
+line 2.0    No.3 <She's in a temper!!>
+line 2.4    \sTouhou Fuumaroku - Rika's theme 1
+delete 2.5
+line 2.6    \s*For 86-compatible sound only
+line 3.0    No.4 <End of Daylight>
+line 3.4    \sTouhou Fuumaroku - Stage 2 theme
+delete 3.5
+line 3.6    \s*For 86-compatible sound only
+line 4.0    No.5 <Power of Darkness>
+line 4.4    \sTouhou Fuumaroku - Meira's theme
+delete 4.5
+line 4.6    \s*For 86-compatible sound only
+line 5.0    No.6 <Illusory Dreamland>
+line 5.4    \sTouhou Fuumaroku - Stage 3 theme
+delete 5.5
+line 5.6    \s*For 86-compatible sound only
+line 6.0    No.7 <Staking Your Life>
+line 6.4    \sTouhou Fuumaroku - Stage 3 boss
+line 6.5    \stheme
+delete 6.6
+line 6.7    \s*For 86-compatible sound only
+line 7.0    No.8 <Himorogi, Burning Violet>
+line 7.4    \sTouhou Fuumaroku - Stage 4 theme
+line 7.5    ( Remix )
+line 7.6    \s*For 86-compatible sound only
+line 8.0    No.9 <Love-Colored Magic>
+line 8.4    \sTouhou Fuumaroku - Marisa's theme
+delete 8.5
+line 8.6    \s*For 86-compatible sound only
+line 9.0    No.10 <Eastern Wonderland~Wild Dance>
+line 9.4    \sTouhou Fuumaroku - Final stage theme
+line 9.5    ( Remix )
+line 9.6    \s*For 86-compatible sound only
+line 10.0    No.11 <Complete Darkness>
+line 10.4    \sTouhou Fuumaroku - Mima's theme
+line 10.5    ( Remix )
+line 10.6    \s*For 86-compatible sound only
+line 11.0    No.12 <Extra Love>
+line 11.3    \sTouhou Fuumaroku - Extra Stage theme
+delete 11.4
+line 11.5    \s*For 86-compatible sound only
+delete 11.6
+line 12.0    No.13 <The Tank Girl's Dream>
+line 12.4    \sTouhou Fuumaroku - Rika's theme 2
+delete 12.5
+line 12.6    \s*For 86-compatible sound only
+line 13.0    No.14 <Forest of Tohno>
+line 13.4    \sTouhou Fuumaroku - Ending theme
+delete 13.5
+line 13.6    \s*For 86-compatible sound only
+line 14.0    No.15 <Folk Tale Wonderland>
+line 14.4    \sTouhou Fuumaroku - Staff roll theme
+delete 14.5
+line 14.6    \s*For 86-compatible sound only
+line 15.0    No.16 <Hakurei Shrine Grounds>
+line 15.2    \sTouhou Fuumaroku - Unused tune 1
+delete 15.3
+line 15.4    \sI meant it for Stage 1... Reiiden's
+line 15.5    \stunes were dark, so this time I
+line 15.6    \swanted something bright, and it came
+line 15.7    \sout like this. But in the end,
+line 15.8    \sscrapped (^^;;;;
+line 15.9    \s*For 86-compatible sound only
+line 16.0    No.17 <As the Sun Sets>
+line 16.2    \sTouhou Fuumaroku - Unused tune 2
+delete 16.3
+line 16.4    \sI meant it for Stage 2. It's not
+line 16.5    \sbad... but it felt halfway, so
+line 16.6    \sscrapped.
+line 16.7    \s*For 86-compatible sound only
+delete 16.9
+line 17.0    No.18 <Sealing Finale>
+line 17.2    \sTouhou Fuumaroku - Unused tune 3
+line 17.3    \sIt was planned for the staff roll...
+line 17.4    \sSuch a breezy groove, unthinkable
+line 17.5    \snow~ (^^;;; I kind of like this
+line 17.6    \sstyle, but for the balance of the
+line 17.7    \swhole game, scrapped.
+line 17.8    \s*For 86-compatible sound only
+delete 17.9
+
+[music/_music2.txt]
+line 0.0    No.1 <Dreams Beyond Space-Time>
+line 0.4    \sTouhou Yumejikuu - Title theme
+delete 0.5
+line 0.6    \s*For 86-compatible sound only
+line 1.0    No.2 <Selection>
+line 1.4    \sTouhou Yumejikuu -
+line 1.5    \sCharacter select theme
+line 1.6    \s*For 86-compatible sound only
+line 2.0    No.3 <Eastern Youkai Romance>
+line 2.4    \sTouhou Yumejikuu -
+line 2.5    \sReimu Hakurei's theme
+line 2.6    \s*For 86-compatible sound only
+line 3.0    No.4 <Reincarnation>
+line 3.4    \sTouhou Yumejikuu - Mima's theme
+delete 3.5
+line 3.6    \s*For 86-compatible sound only
+line 4.0    No.5 <Dim. Dream>
+line 4.4    \sTouhou Yumejikuu -
+line 4.5    \sMarisa Kirisame's theme
+line 4.6    \s*For 86-compatible sound only
+line 5.0    No.6 <Tabula rasa ~ Empty Girl>
+line 5.4    \sTouhou Yumejikuu - Ellen's theme
+delete 5.5
+line 5.6    \s*For 86-compatible sound only
+line 6.0    No.7 <Maniacal Princess>
+line 6.4    \sTouhou Yumejikuu - Kotohime's theme
+delete 6.5
+line 6.6    \s*For 86-compatible sound only
+line 7.0    No.8 <Vanishing Dream ~ Lost Dream>
+line 7.3    \sTouhou Yumejikuu -
+line 7.4    \sKana Anaberal's theme
+line 7.5    \s*For 86-compatible sound only
+delete 7.6
+line 8.0    No.9 <Dream Game ~ Dream War>
+line 8.4    \sTouhou Yumejikuu -
+line 8.5    \sRikako Asakura's theme
+line 8.6    \s*For 86-compatible sound only
+line 9.0    No.10 <Showdown! ~ Fight it out!>
+line 9.4    \sTouhou Yumejikuu -
+line 9.5    \s7th CPU opponent's theme
+line 9.6    \s*For 86-compatible sound only
+line 10.0    No.11 <Sailor of Time>
+line 10.4    \sTouhou Yumejikuu -
+line 10.5    \sChiyuri Kitashirakawa's theme
+line 10.6    \s*For 86-compatible sound only
+line 11.0    No.12 <Strawberry Crisis!!>
+line 11.4    \sTouhou Yumejikuu -
+line 11.5    \sYumemi Okazaki's theme
+line 11.6    \s*For 86-compatible sound only
+line 12.0    No.13 <Non-Unified Magic Worlds>
+line 12.4    \sTouhou Yumejikuu - Midboss demo
+line 12.5    \stheme
+delete 12.6
+line 12.7    \s*For 86-compatible sound only
+line 13.0    No.14 <Beloved Magic>
+line 13.4    \sTouhou Yumejikuu - Yumemi demo theme
+delete 13.5
+line 13.6    \s*For 86-compatible sound only
+line 14.0    No.15 <Eternal Dream>
+line 14.4    \sTouhou Yumejikuu - Common ending
+delete 14.5
+line 14.6    \s*For 86-compatible sound only
+line 15.0    No.16 <Blue Sky of the East>
+line 15.4    \sTouhou Yumejikuu - Daytime ending
+delete 15.5
+line 15.6    \s*For 86-compatible sound only
+line 16.0    No.17 <Eternal Full Moon>
+line 16.4    \sTouhou Yumejikuu - Night ending
+delete 16.5
+line 16.6    \s*For 86-compatible sound only
+line 17.0    No.18 <Maple Dream...>
+line 17.4    \sTouhou Yumejikuu - Staff roll
+delete 17.5
+line 17.6    \s*For 86-compatible sound only
+line 18.0    No.19 <The Spirits' Holiday>
+line 18.4    \sTouhou Yumejikuu - Name registration
+delete 18.5
+line 18.6    \s*For 86-compatible sound only
+line 19.0    No.20 <Victory Demo>
+line 19.4    \sTouhou Yumejikuu - Victory demo
+delete 19.5
+line 19.6    \s*For 86-compatible sound only
+line 20.0    No.21 <Game Over>
+line 20.4    \sTouhou Yumejikuu - Game over
+delete 20.5
+line 20.6    \s*For 86-compatible sound only
+line 21.0    No.22 <Wind of Time>
+line 21.2    \sTouhou Yumejikuu - Unused tune 1
+delete 21.3
+line 21.4    \sI used it while building the system,
+line 21.5    \sbefore making the characters. In the
+line 21.6    \send no character fit this tune, so
+line 21.7    \sit was scrapped.
+line 21.8    \s*For 86-compatible sound only
+delete 21.9
+line 22.0    No.23 <Starbow Dream>
+line 22.2    \sTouhou Yumejikuu - Unused tune 2
+line 22.3    \sA spacey? tune, very rare for me.
+line 22.4    \sIt's the only one that seemed to
+line 22.5    \ssuit a shooter, yet (or because of
+line 22.6    \sthat?) it was scrapped. (No
+line 22.7    \scharacter fit it, okay?)
+line 22.8    \s*For 86-compatible sound only
+delete 22.9
+line 23.0    No.24 <Phantasmagoria>
+line 23.2    \sTouhou Yumejikuu - Unused tune 3
+delete 23.3
+line 23.4    \sFor some reason this tune smells
+line 23.5    \sfaintly of pyramids, and it got
+line 23.6    \sscrapped too. What kind of character
+line 23.7    \swould fit it?
+line 23.8    \s*For 86-compatible sound only
+delete 23.9
+
+[music/_music3.txt]
+line 0.0    No.1 <Gensokyo ~ Lotus Land Story>
+line 0.4    \sTouhou Gensoukyou - Title theme
+line 1.0    No.2 <Witching Dream>
+line 1.4    \sTouhou Gensoukyou -
+line 1.5    \sReimu's Stage 1 theme
+line 2.0    No.3 <Selene's light>
+line 2.4    \sTouhou Gensoukyou -
+line 2.5    \sMarisa's Stage 1 theme
+line 3.0    No.4 <Decoration Battle>
+line 3.4    \sTouhou Gensoukyou -
+line 3.5    \sStage 1 boss theme
+line 4.0    No.5 <Break the Sabbath>
+line 4.4    \sTouhou Gensoukyou - Stage 2 theme
+line 5.0    No.6 <Scarlet Phoneme>
+line 5.4    \sTouhou Gensoukyou - Kurumi's theme
+line 6.0    No.7 <Bad Apple!!>
+line 6.4    \sTouhou Gensoukyou - Stage 3 theme
+line 7.0    No.8 <Perdition crisis>
+line 7.4    \sTouhou Gensoukyou - Elly's theme
+line 8.0    No.9 <Alice Maestera>
+line 8.4    \sTouhou Gensoukyou - Stage 4 theme
+line 9.0    No.10 <Maiden's Capriccio>
+line 9.4    \sTouhou Gensoukyou - Reimu's theme
+line 10.0    No.11 <Casket of Star>
+line 10.4    \sTouhou Gensoukyou - Marisa's theme
+line 11.0    No.12 <Lotus Love>
+line 11.4    \sTouhou Gensoukyou - Stage 5 theme
+line 12.0    No.13 <Sleeping Terror>
+line 12.4    \sTouhou Gensoukyou - Yuuka's theme 1
+line 13.0    No.14 <Dream Land>
+line 13.4    \sTouhou Gensoukyou - Final stage
+line 13.5    \stheme
+line 14.0    No.15 <Inanimate Dream>
+line 14.4    \sTouhou Gensoukyou - Yuuka's theme 2
+line 15.0    No.16 <Inevitably Forbidden Game>
+line 15.3    \sTouhou Gensoukyou - Extra Stage
+line 15.4    \stheme
+line 16.0    No.17 <Icemilk Magic>
+line 16.4    \sTouhou Gensoukyou - Mugetsu's theme
+line 17.0    No.18 <Innocence>
+line 17.4    \sTouhou Gensoukyou - Gengetsu's theme
+line 18.0    No.19 <Days>
+line 18.4    \sTouhou Gensoukyou - Bad ending theme
+line 19.0    No.20 <Peaceful>
+line 19.4    \sTouhou Gensoukyou - Good ending
+line 19.5    \stheme
+line 20.0    No.21 <Arcadian Dream>
+line 20.4    \sTouhou Gensoukyou - Staff roll theme
+line 21.0    No.22 <Dwellers in Fantasy>
+line 21.4    \sTouhou Gensoukyou -
+line 21.5    \sName registration theme
+line 22.0    No.23 <Lotus Road>
+line 22.2    \sTouhou Gensoukyou - Unused tune 1
+line 22.3    \sI meant it for Stage 1. But I
+line 22.4    \sthought it might be a bit too light,
+line 22.5    \sso I couldn't use it...
+delete 22.6
+line 23.0    No.24 <Dreamy pilot>
+line 23.2    \sTouhou Gensoukyou - Unused tune 2
+line 23.3    \sI meant it for Stage 4. It felt kind
+line 23.4    \sof hazy, so it was scrapped. Still,
+line 23.5    \sit's not bad, is it?
+delete 23.6
+delete 23.7
+line 24.0    No.25 <Incomplete Plot>
+line 24.2    \sTouhou Gensoukyou - Unused tune 3
+line 24.3    \sI meant it for Stage 5. It got
+line 24.4    \sscrapped for no real reason (lol)
+line 24.5    \sEven though it sounds nice~
+delete 24.6
+line 25.0    No.26 <Border Land>
+line 25.2    \sTouhou Gensoukyou - Unused tune 4
+line 25.3    \sI meant it for Stage 6. I thought
+line 25.4    \sthe final stage should feel more
+line 25.5    \ssubdued, so I scrapped it.
+delete 25.6
+line 26.0    No.27 <Magic Shop of Raspberry>
+line 26.2    \sTouhou Gensoukyou - Unused tune 5
+line 26.3    \sI meant it for the Extra Stage. I
+line 26.4    \sthought the Extra should be
+line 26.5    \slivelier, so I scrapped it in tears.
+delete 26.6
+delete 26.7
+line 27.0    No.28 <Crescent Dream>
+line 27.2    \sTouhou Gensoukyou - Unused tune 6
+line 27.3    \sI meant it for the staff roll. It
+line 27.4    \sdidn't sound like a shooter, so I
+line 27.5    \sscrapped it.
+delete 27.6
+delete 27.7
+
+[music/_music4.txt]
+line 0.0    No.1 <Mystic Square>
+line 0.3    \sTitle theme, as usual
+line 0.4    \sThis is the tune that set the
+line 0.5    \sdirection for this game's music. Not
+line 0.6    \sbad, I think (^^;;;
+line 1.0    No.2 <Dream Express>
+line 1.2    \sStage 1 theme
+line 1.3    \sA slightly brisk tune this time. For
+line 1.4    \sonce (^^;; I wrote it with "Touhou"
+line 1.5    \sin mind. "Dream Express", so enjoy
+line 1.6    \sthe rush of the chorus.
+delete 1.7
+line 2.0    No.3 <Magic Square>
+line 2.1    \sSara's theme
+line 2.2    \sThis tune pretty much decided the
+line 2.3    \simage of all the music this time. A
+line 2.4    \stouch of austerity (^^; plus
+line 2.5    \scuteness. (I hope) The melody feels
+line 2.6    \sa bit Gensokyo-colored, though...
+delete 2.7
+delete 2.8
+line 3.0    No.4 <Dream Space-Time>
+line 3.2    \sStage 2 theme
+line 3.3    \sI meant it to be all groove, but...
+line 3.4    \slisten closely and the melody might
+line 3.5    \sbe cool. Brisk enough to rival Stage
+line 3.6    \s1? I wanted speed in Stage 2, so,
+line 3.7    \swell, here it is.
+line 4.0    No.5 <Spiritual Heaven>
+line 4.2    \sLuize's theme
+line 4.3    \sThe theme of a boss whose reason for
+line 4.4    \sexisting is a mystery (^^;; This
+line 4.5    \sone's way too austere (lol) I
+line 4.6    \scould've done more...
+delete 4.7
+line 5.0    No.6 <Romantic Children>
+line 5.2    \sStage 3 theme
+line 5.3    \sCame out nicely Makai-ish, I think?
+line 5.4    \sStages 1, 2 and 3 all have pretty
+line 5.5    \sfast tunes. Makai-ish meaning
+line 5.6    \sWestern-style, I guess. Hmm.
+delete 5.7
+delete 5.8
+line 6.0    No.7 <Plastic Mind>
+line 6.1    \sAlice's theme
+line 6.2    \sHeard seriously(?), maybe it's a
+line 6.3    \sdark tune (^^; A shooter's Stage 3
+line 6.4    \sboss is a turning point, so I put in
+line 6.5    \sextra effort. (Not that I slacked on
+line 6.6    \sthe others...(^^;;; )
+delete 6.7
+delete 6.8
+line 7.0    No.8 <Maple Wise>
+line 7.2    \sStage 4 theme
+line 7.3    \sSuddenly a calm tune. (Is it?) This
+line 7.4    \sone was a real struggle. It paid
+line 7.5    \soff, and it came out cool. (Right?)
+delete 7.6
+delete 7.7
+line 8.0    No.9 <Forbidden Magic>
+line 8.2    \sYuki & Mai's theme
+line 8.3    \sI aimed for a very easy-to-grasp
+line 8.4    \scoolness. Probably the closest to my
+line 8.5    \searlier games. Way easier than
+line 8.6    \s"Maple Wise" (^^;;
+delete 8.7
+line 9.0    No.10 <Crimson Dead!!>
+line 9.3    \sYuki's theme
+line 9.4    \sSomehow the melody sounds like
+line 9.5    \sFuumaroku. All I remember is it was
+line 9.6    \sdone in no time. Maybe it's like
+line 9.7    \smusic from old games.
+line 10.0    No.11 <Judas Kiss>
+line 10.3    \sMai's theme
+line 10.4    \sIt's a pair with "Crimson Dead!!".
+line 10.5    \sThis one is a bit more song-like.
+line 10.6    \sIt's Stage 4, so I wanted a tough
+line 10.7    \sfoe, and the tune went that way.
+line 10.8    \s(What way?)
+line 11.0    No.12 <the Last Judgement>
+line 11.3    \sStage 5 theme
+line 11.4    \sI think it came out feeling very
+line 11.5    \snear the end. Hmm, it's pretty cool.
+line 11.6    \sI quite like it (^^)
+delete 11.7
+line 12.0    No.13 <Doll of Misery>
+line 12.1    \sYumeko's theme
+line 12.2    \sThis was hard work. I made the
+line 12.3    \schords more complex than ever. Maybe
+line 12.4    \smy first tune to take more than a
+line 12.5    \sday. I meant it to be darkish. I
+line 12.6    \slike it a lot, so give it a listen.
+delete 12.7
+delete 12.8
+line 13.0    No.14 <World's End>
+line 13.2    \sFinal stage theme
+line 13.3    \sThat stage is just for collecting
+line 13.4    \sitems before the final boss, so it's
+line 13.5    \sshort. I'd love to try only a
+line 13.6    \sheartbeat, or silence, but it's not
+line 13.7    \sthat kind of game (lol)
+line 14.0    No.15 <Infinite Being>
+line 14.1    \sShinki's theme
+line 14.2    \sThe final boss theme. Of course, I
+line 14.3    \sput a lot into it. I aimed to blend
+line 14.4    \scool and cute. The main melody is
+line 14.5    \svery catchy, so I think it works. I
+line 14.6    \smostly like it.
+delete 14.7
+delete 14.8
+line 15.0    No.16 <Alice in Wonderland>
+line 15.2    \sExtra Stage theme
+line 15.3    \sI aimed for a fairy-tale feel that's
+line 15.4    \salso cool. It isn't very fairy-tale
+line 15.5    \sin the end, but it's cool~ In game
+line 15.6    \syou're busy dodging, so you may not
+line 15.7    \sget to listen (lol)
+delete 15.8
+line 16.0    No.17 <the Grimoire of Alice>
+line 16.2    \sAlice's theme 2
+line 16.3    \sMore groove-focused than my past
+line 16.4    \sExtra boss themes. Her attacks look
+line 16.5    \slike total cheating, but beat her in
+line 16.6    \sgood rhythm (^^;;
+delete 16.7
+line 17.0    No.18 <Shrine>
+line 17.3    \sBad ending theme
+line 17.4    \sSounds like my past good ending
+line 17.5    \stunes, but it's the bad end (lol)
+line 17.6    \sWell, my past good ending tunes were
+line 17.7    \sjust dark.
+line 18.0    No.19 <Endless>
+line 18.3    \sGood ending theme 1
+line 18.4    \sAn oddly intense ending theme (lol)
+line 18.5    \sBut it feels like a shrine, right?
+line 18.6    \s(^^;;
+delete 18.7
+line 19.0    No.20 <Eternal Paradise>
+line 19.3    \sGood ending theme 2
+line 19.4    \sI tried making it like a piano solo,
+line 19.5    \sbut hmm (lol) The tune ends
+line 19.6    \scompletely halfway through...
+delete 19.7
+line 20.0    No.21 <Mystic Dream>
+line 20.2    \sStaff roll theme
+line 20.3    \sPretty short. That's because I
+line 20.4    \swanted to time the tune to the
+line 20.5    \sscreen. In other words, there's
+line 20.6    \slittle staff (the staff roll is
+line 20.7    \sshort) (lol)
+line 21.0    No.22 <Peaceful Romancer>
+line 21.2    \sExtra ending theme
+line 21.3    \sI meant to write a light
+line 21.4    \sJapanese-style tune as rehab. Rehab
+line 21.5    \sfailed (lol) But I love the tune
+line 21.6    \s(^^) Seems I like this kind of tune.
+line 21.7    \s(It's all I can write)
+delete 21.8
+line 22.0    No.23 <Resting Place of Souls>
+line 22.3    \sName registration theme
+line 22.4    \sI made it very Japanese-style.
+line 22.5    \sHonestly, this game could've had
+line 22.6    \smany more Japanese-style tunes...
+line 22.7    \s(lol)
+
+[op/_UDE.TXT]
+line 0   \s\s\sLucifer-Class Shooter
+line 1   \s\s\s\s\s\s\s\s\s\sDemigod
+line 2   \s\s\s\s\s\s\sLiving Legend
+line 3   \s\s\s\s\s\sUltimate Master
+line 4   \sShooter Mastery Licensed!!
+line 5   \s\s\sSuper-A-Class Shooter
+line 6   \s\s\s\s\s\sA-Class Shooter
+line 7   \s\s\s\s\sTop-Grade Shooter
+line 8   \s\s\s\s\sCertified Shooter
+line 9   \s\s\s\s\s\sGood at Shooters
+line 10  \s\s\s\s\s\s\s\sPretty Good
+line 11  \s\s\s\s\s\s\sA Little Good
+line 12  \s\s\s\s\s\s\s\sSo-So Player
+line 13  \s\s\s\s\s\sNot Quite There
+line 14  \s\s\s\sTry a Little Harder
+line 15  \s\s\s\s\s\s\sMight Be Rough
+line 16  \s\s\s\s\s\s\s\s\s\sNot Yet
+line 17  \s\s\s\s\s\s\s\sPretty Rough
+line 18  \s\s\s\s\s\sKinda Washed Up
+line 19  \s\s\s\s\s\s\s\s\sWashed Up
+line 20  \s\s\s\s\s\s\s\s\s\sToo Bad
+line 21  \sPlease Take This Seriously
+line 22  \s\s\s\s\s\sBeyond Recovery
+line 23  \s\s\sBetter Off Dead, Maybe
+line 24  \s\s\s\s\s\s\s\s\sUnratable
+line 25  \s\s\s\s\s\sNo Longer Human
+line 26  Goal: Aim for \#1 (lol)
+line 27  Goal: Score even more
+line 28  Goal: Clear on one credit
+line 29  Goal: Clear the game
+line 30  Goal: Try Normal
+line 31  Goal: Bomb to survive
+line 32  Goal: Collect point items
+line 33  Goal: Miss less
+line 34  Goal: Save your bombs
