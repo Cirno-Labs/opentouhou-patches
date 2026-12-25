@@ -59,7 +59,7 @@ original has them.
 
 Pictures with Japanese drawn into them (logos, select portraits, staff
 cards, HUD gaiji, handwriting in endings) get English patches: PNGs
-drawn by a script in tools/ (tools/th02_images.py,
+drawn by a script in tools/ (tools/th01_images.py, tools/th02_images.py,
 tools/th04_images.py, tools/th05_images.py), applied with `image` edits. Not one pixel of a
 patch may come from an original picture, not even cropped or recoloured:
 draw the lettering and the background under it ourselves.

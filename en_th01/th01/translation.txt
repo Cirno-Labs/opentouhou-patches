@@ -150,23 +150,48 @@ ENDING_PLAYER_TITLE_3_5       = Huangdi's Elixir
 ENDING_PLAYER_TITLE_3_6       = Amrita
 
 [ED2A.GRP]
-image images/ED2A.png
+image images/ED2A_BOOM.png 20 200
+image images/ED2A_BOOM_2.png 55 282
+image images/ED2A_KIDDING.png 320 200
+image images/ED2A_KIDDING_2.png 320 242
+image images/ED2A_KIDDING_3.png 320 256
+image images/ED2A_KIDDING_4.png 526 242
+image images/ED2A_KIDDING_5.png 578 262
 
 [ED3B.GRP]
-image images/ED3B.png
+image images/ED3B_THUD.png 170 125
+image images/ED3B_SMASHING.png 376 84
+image images/ED3B_FUN.png 498 50
+image images/ED3B_WHAT.png 356 224
+image images/ED3B_WHAT_2.png 604 268
 
 [ED4A.GRP]
-image images/ED4A.png
+image images/ED4A_KIDDING.png 336 200
+image images/ED4A_KIDDING_2.png 336 244
+image images/ED4A_KIDDING_3.png 480 244
+image images/ED4A_KIDDING_4.png 528 244
+image images/ED4A_KIDDING_5.png 596 276
 
 [ED5A.GRP]
-image images/ED5A.png
+image images/ED5A_TINY.png 584 100
+image images/ED5A_TINY_2.png 264 300
 
 [ED5C.GRP]
-image images/ED5C.png
+image images/ED5C_TRUTH.png 6 0
+image images/ED5C_DOOMED.png 326 0
+image images/ED5C_DOOMED_B.png 326 16
+image images/ED5C_DOOMED_C.png 396 16
+image images/ED5C_DOOMED_D.png 350 16
+image images/ED5C_DOOMED_E.png 438 14
+image images/ED5C_DOOMED_2.png 6 200
+image images/ED5C_DOOMED_2_B.png 6 216
+image images/ED5C_DOOMED_2_C.png 76 216
+image images/ED5C_DOOMED_2_D.png 30 216
+image images/ED5C_DOOMED_2_E.png 118 214
+image images/ED5C_WISHES.png 228 284
 
-[ENDB_A.GRP]
-image images/ENDB_A.png
+[REIIDEN2.GRP]
+image images/REIIDEN2.png 112 94
 
-[ENDB_B.GRP]
-image images/ENDB_B.png
-
+[REIIDEN3.GRP]
+image images/REIIDEN3.png 112 94
