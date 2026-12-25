@@ -8,7 +8,9 @@
     th04_text.py check TRANSLATION GAME_DIR STRINGS_H
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H, and
-        dialogue rows wider than a box or boxes with too many rows.
+        dialogue rows wider than a box or boxes with too many rows, a ~
+        (the font draws an overline), and a % or a character other than
+        ASCII and \uff5e outside [strings].
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -384,6 +386,15 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             section = line.strip("[]").replace("\\", "/").lower()
             row_key = None
             continue
+        if "~" in line:
+            print(f"{where}: ~ draws as an overline: write \uff5e")
+            problems += 1
+        if section != "strings" and "%" in line:
+            print(f"{where}: % outside [strings]")
+            problems += 1
+        if section != "strings" and not line.replace("\uff5e", "").isascii():
+            print(f"{where}: not printable ASCII")
+            problems += 1
         if line[0] in " \t":
             if row_key is not None:
                 command, _, text = line.strip().partition(" ")
