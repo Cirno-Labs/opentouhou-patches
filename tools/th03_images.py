@@ -450,15 +450,13 @@ SKY_SHADOW = (48, 32, 64)
 
 
 def end_logo(image: Image.Image, origin: tuple[int, int], fill: Color, edge: Color, shadow: Color) -> None:
-    """Touhou Yumejikuu with its subtitle, in a 248x76 box at origin."""
+    """Touhou Yumejikuu on one thin row over its subtitle, in a 248x76
+    box at origin, kept low and dim like the original's single row of
+    kanji: story text runs across it."""
     x, y = origin
-    title = text_mask(image.size, [
-        ("Touhou", font(SERIF_BOLD_ITALIC, 24), x + 2, y + 22),
-        ("Yumejikuu", font(SERIF_BOLD_ITALIC, 46), x + 40, y + 56),
-    ])
-    subtitle = text_mask(image.size, [("~ " + SUBTITLE, font(SERIF_BOLD_ITALIC, 12), x + 36, y + 71)])
-    paint(image, shifted(title, -2, 3), shadow)
-    paint(image, ring(subtitle), BLACK)
+    title = text_mask(image.size, [(TITLE, font(SERIF_ITALIC, 32), x + 4, y + 52)])
+    subtitle = text_mask(image.size, [("~ " + SUBTITLE, font(SERIF_ITALIC, 12), x + 44, y + 70)])
+    paint(image, shifted(title, -2, 2), shadow)
     paint(image, ring(title), edge)
     paint(image, title, fill)
     paint(image, subtitle, fill)
