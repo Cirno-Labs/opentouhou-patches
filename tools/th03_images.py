@@ -6,6 +6,7 @@ alpha plane), a transparent pixel keeps the original's, so those patches
 are opaque boxes; on a BFT font it clears the pixel.
 """
 
+import itertools
 import math
 import pathlib
 import random
@@ -393,11 +394,225 @@ def dm3d() -> Image.Image:
     return image
 
 
+# DM1D and DM3C end on the logo, in the palette's lavender: on DM1D
+# over black and the right one of two ornamental pillars, which are
+# redrawn whole so that they stay alike; on DM3C over a starry sky.
+DM_SHADE = (48, 48, 80)
+DM_DUSK = (64, 64, 112)
+DM_LAVENDER = (80, 80, 144)
+SKY_BLUE = (64, 64, 128)
+SKY_SHADOW = (48, 32, 64)
+
+
+def end_logo(image: Image.Image, origin: tuple[int, int], fill: Color, edge: Color, shadow: Color) -> None:
+    """Touhou Yumejikuu with its subtitle, in a 248x76 box at origin."""
+    x, y = origin
+    title = text_mask(image.size, [
+        ("Touhou", font(SERIF_BOLD_ITALIC, 24), x + 2, y + 22),
+        ("Yumejikuu", font(SERIF_BOLD_ITALIC, 46), x + 40, y + 56),
+    ])
+    subtitle = text_mask(image.size, [("~ " + SUBTITLE, font(SERIF_BOLD_ITALIC, 12), x + 36, y + 71)])
+    paint(image, shifted(title, -2, 3), shadow)
+    paint(image, ring(subtitle), BLACK)
+    paint(image, ring(title), edge)
+    paint(image, title, fill)
+    paint(image, subtitle, fill)
+
+
+def pillar(image: Image.Image, left: int, top: int, bottom: int, color: Color) -> None:
+    """A 58 pixel wide pillar: framing lines either side and two vines
+    winding round each other down the middle, a ring in every loop."""
+    pen = ImageDraw.Draw(image)
+    ink = color + (255,)
+    right = left + 57
+    for dx in (0, 2, 6):
+        pen.line((left + dx, top, left + dx, bottom), fill=ink)
+        pen.line((right - dx, top, right - dx, bottom), fill=ink)
+    for y in range(top, bottom + 1, 2):
+        pen.point((left + 4, y), fill=ink)
+        pen.point((right - 4, y), fill=ink)
+    pen.line((left, top, right, top), fill=ink)
+    middle = left + 28.5
+    period = 40
+    for phase in (0, math.pi):
+        points = [
+            (middle + 15 * math.sin(2 * math.pi * (y - top) / period + phase), y)
+            for y in range(top + 2, bottom + 1)
+        ]
+        pen.line(points, fill=ink)
+    for y in range(top + 2 + period // 4, bottom - 4, period // 2):
+        pen.ellipse((middle - 4, y - 4, middle + 4, y + 4), outline=ink)
+    for y in range(top + 2, bottom - 2, period // 2):
+        side = 1 if (y - top - 2) // (period // 2) % 2 else -1
+        pen.point((middle + side * 17, y + period // 4), fill=ink)
+        pen.point((middle - side * 9, y), fill=ink)
+
+
+def dm1d() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    pen = ImageDraw.Draw(image)
+    pen.rectangle((376, 298, 627, 377), fill=BLACK + (255,))
+    for left in (66, 516):
+        pen.rectangle((left - 2, 5, left + 59, 399), fill=BLACK + (255,))
+        pillar(image, left, 7, 399, DM_LAVENDER)
+    end_logo(image, (378, 300), DM_LAVENDER, DM_DUSK, DM_SHADE)
+    return image
+
+
+def dm3c() -> Image.Image:
+    """The logo over the sky, which thins out to the lower right."""
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    box = (386, 310, 640, 394)
+    rng = random.Random(4)
+    pixels = image.load()
+    for y in range(box[1], box[3]):
+        for x in range(box[0], box[2]):
+            stars = 2.026 - 0.00159 * x - 0.00254 * y
+            pixels[x, y] = (SKY_BLUE if rng.random() < stars else BLACK) + (255,)
+    end_logo(image, (390, 314), SKY_BLUE, SKY_SHADOW, SKY_SHADOW)
+    return image
+
+
+# DM1E: the flyer that brought everyone to the ruins, handwritten in red
+# on cream paper dotted with peach, over lilac. The panel is redrawn
+# whole: paper, the wavy red border along its edges and the writing.
+FLYER_LILAC = (208, 208, 240)
+FLYER_CREAM = (240, 240, 224)
+FLYER_PEACH = (240, 224, 192)
+FLYER_RED = (240, 0, 0)
+HAND = pathlib.Path.home() / ".local/share/fonts/caveat-regular.ttf"
+FLYER_EDGE = [(1, 280), (11, 284), (33, 302), (50, 320), (64, 338), (78, 356), (91, 374), (110, 399)]
+
+
+def wavy(pen: ImageDraw.ImageDraw, edge: list[tuple[int, int]], inset: float, waves: float, color: Color) -> None:
+    """A wavy line along a polyline, inset to its left-hand side."""
+    points = []
+    for (x0, y0), (x1, y1) in itertools.pairwise(edge):
+        length = math.hypot(x1 - x0, y1 - y0)
+        nx, ny = -(y1 - y0) / length, (x1 - x0) / length
+        for i in range(int(length)):
+            t = i / length
+            along = len(points)
+            wobble = inset + 4 * math.sin(along * 2 * math.pi / waves)
+            points.append((x0 + (x1 - x0) * t + nx * wobble, y0 + (y1 - y0) * t + ny * wobble))
+    pen.line(points, fill=color + (255,), width=1)
+
+
+def dm1e() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    pen = ImageDraw.Draw(image)
+    pen.rectangle((0, 200, 318, 399), fill=FLYER_LILAC + (255,))
+    paper = [(79, 200), (272, 200), (318, 256), (318, 399)] + FLYER_EDGE[::-1] + [(1, 242)]
+    region = Image.new("L", image.size)
+    ImageDraw.Draw(region).polygon(paper, fill=255)
+    pixels, inside = image.load(), region.load()
+    for y in range(200, 400):
+        for x in range(319):
+            if inside[x, y]:
+                peach = x % 2 == 0 and y % 2 == 0
+                pixels[x, y] = (FLYER_PEACH if peach else FLYER_CREAM) + (255,)
+    wavy(pen, FLYER_EDGE[::-1], 10, 22, DM_SALMON)
+    wavy(pen, [(318, 282), (300, 258), (272, 224), (256, 203)], 0, 22, DM_SALMON)
+    rng = random.Random(5)
+    for (x0, y0), (x1, y1) in itertools.pairwise(FLYER_EDGE):
+        t = rng.uniform(0.2, 0.8)
+        x, y = x0 + (x1 - x0) * t + 24, y0 + (y1 - y0) * t - 6
+        pen.ellipse((x - 2, y - 2, x + 2, y + 2), outline=FLYER_LILAC + (255,))
+    for x, y in ((290, 222), (276, 214), (306, 248)):
+        pen.ellipse((x - 2, y - 2, x + 2, y + 2), outline=FLYER_LILAC + (255,))
+    writing = Image.new("L", (420, 300))
+    ink = ImageDraw.Draw(writing)
+    ink.fontmode = "1"
+    small, big = font(HAND, 22), font(HAND, 36)
+    for text, face, x, baseline in (
+        ("Ancient...", small, 62, 44),
+        ("The Ruins", big, 60, 80),
+        ("of Dreams", big, 100, 116),
+        ("Open today", big, 80, 172),
+        ("at 10:00!", big, 140, 208),
+        ("We'll make", small, 186, 238),
+        ("you happy!", small, 200, 258),
+    ):
+        ink.text((x, baseline), text, font=face, fill=255, anchor="ls")
+    writing = writing.rotate(24, resample=Image.NEAREST, expand=True)
+    layer = Image.new("L", image.size)
+    layer.paste(writing, (200 - writing.width // 2, 296 - writing.height // 2))
+    clip = Image.new("L", image.size)
+    clip.paste(255, (0, 200, 319, 400))
+    layer = Image.composite(layer, clip.point(lambda v: 0), Image.composite(region, clip.point(lambda v: 0), clip))
+    paint(image, ring(layer), DM_SALMON)
+    paint(image, layer, FLYER_RED)
+    return image
+
+
+# Pen lettering in black, its edge speckled blue, pink and olive the way
+# the pictures' own pen lines are.
+PEN_SPECKLE = [(112, 128, 240), (240, 112, 112), (176, 176, 0)]
+
+
+def pen_text(image: Image.Image, runs: list[tuple[str, ImageFont.FreeTypeFont, int, int]], seed: int) -> None:
+    mask = text_mask(image.size, runs)
+    rng = random.Random(seed)
+    edge = ring(mask)
+    pixels, inside = image.load(), edge.load()
+    box = edge.getbbox()
+    if box:
+        for y in range(box[1], box[3]):
+            for x in range(box[0], box[2]):
+                if inside[x, y] and rng.random() < 0.4:
+                    pixels[x, y] = rng.choice(PEN_SPECKLE) + (255,)
+    paint(image, mask, BLACK)
+
+
+def fill_polygon(image: Image.Image, shape: list[tuple[float, float]], color: Color) -> None:
+    ImageDraw.Draw(image).polygon(shape, fill=color + (255,))
+
+
+# DM3B: Rikako's science book. Its cover gets our own white cloud and
+# title, and the kid's notes are rewritten on the tan beside her.
+BOOK_TAN = (240, 224, 192)
+BOOK_CREAM = (240, 240, 224)
+BOOK_WHITE = (240, 240, 240)
+
+
+def dm3b() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    face = [(86, 259), (219, 217), (244, 262), (256, 300), (258, 318), (148, 318), (141, 322), (136, 336), (86, 336)]
+    fill_polygon(image, face, BOOK_TAN)
+    cloud = Image.new("L", image.size)
+    blot = ImageDraw.Draw(cloud)
+    for box in ((92, 262, 172, 322), (130, 248, 210, 300), (180, 240, 236, 292), (150, 270, 240, 312)):
+        blot.ellipse(box, fill=255)
+    clip = Image.new("L", image.size)
+    ImageDraw.Draw(clip).polygon(face, fill=255)
+    cloud = Image.composite(cloud, clip.point(lambda v: 0), clip.filter(ImageFilter.MinFilter(7)))
+    paint(image, cloud.filter(ImageFilter.MaxFilter(3)), BOOK_CREAM)
+    paint(image, cloud, BOOK_WHITE)
+    pen_text(image, [
+        ("Gakken", font(HAND, 18), 160, 243),
+        ("5th Grade", font(HAND, 30), 104, 282),
+        ("Science", font(HAND, 38), 120, 312),
+    ], 6)
+    fill_polygon(image, [(194, 321), (266, 321), (274, 356), (214, 356), (214, 345), (194, 345)], BOOK_TAN)
+    fill_polygon(image, [(207, 358), (274, 358), (265, 378), (265, 395), (212, 395), (212, 378), (207, 378)], BOOK_TAN)
+    pen_text(image, [
+        ("Yay!", font(HAND, 17), 198, 336),
+        ("Science!", font(HAND, 17), 220, 352),
+        ("Why is this", font(HAND, 14), 214, 371),
+        ("the cover...", font(HAND, 14), 214, 388),
+    ], 7)
+    return image
+
+
 def endings() -> dict[str, Image.Image]:
     return {
         "DM1F": dm_bonk((0, 200, 320, 400), (166, 297), DM_RED, 1),
         "DM3A": dm_bonk((320, 0, 640, 200), (481, 98), DM_SALMON, 2),
         "DM3D": dm3d(),
+        "DM1D": dm1d(),
+        "DM3C": dm3c(),
+        "DM1E": dm1e(),
+        "DM3B": dm3b(),
     }
 
 

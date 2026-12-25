@@ -2097,3 +2097,15 @@ image images/DM3A.png
 
 [DM3D.PI]
 image images/DM3D.png
+
+[DM1D.PI]
+image images/DM1D.png
+
+[DM1E.PI]
+image images/DM1E.png
+
+[DM3B.PI]
+image images/DM3B.png
+
+[DM3C.PI]
+image images/DM3C.png
