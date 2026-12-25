@@ -140,6 +140,8 @@ line 60  Yumemi: ...Well, since it's written here, I suppose I have\n\s\s\s\s\s\
 line 61  \s\s\s\s\s\s\s\sI want to study your power. I'll research magic\n\s\s\s\s\s\s\s\sthoroughly and get my revenge on the academic\n\s\s\s\s\s\s\s\ssociety!
 line 62  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
 line 63  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
+before 64
+  color 4
 line 64  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
 line 65  Chiyuri: And they laughed their heads off.
 line 66  Yumemi: ...Anyway, if your magic really is strong, I'll\n\s\s\s\s\s\s\s\sgrant you a wish, within my means.
@@ -317,6 +319,8 @@ line 50  \s\s\s\s\s\s\s\sI want to study your power. I'll research magic\n\s\s\s
 line 51  Mima:   The academic society?
 line 52  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
 line 53  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
+before 54
+  color 4
 line 54  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
 line 55  Chiyuri: And they laughed their heads off.
 line 56  Mima:   Heh, is that so.
@@ -778,6 +782,8 @@ line 46  Kotohime: You could say that.
 line 47  Yumemi: Honestly～. ...Anyway, I want to study your power.\n\s\s\s\s\s\s\s\sI want to research magic thoroughly.
 line 48  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
 line 49  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
+before 50
+  color 4
 line 50  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
 line 51  Chiyuri: And they laughed their heads off.
 line 52  Yumemi: ...Anyway, if your magic really is strong, I'll\n\s\s\s\s\s\s\s\sgrant you a wish, within my means.
