@@ -333,8 +333,34 @@ def row_widths(text: str) -> list[int]:
     return [len(row.encode("cp932", "replace")) for row in plain.split("\n")]
 
 
-def conversions(text: str) -> list[str]:
-    return re.findall(r"%[-+ #0]*\d*(?:\.\d+)?[hlLzjt]*[diouxXeEfgGcspn%]", text)
+CONVERSION = re.compile(
+    r"%(?:%|[-+ #0']*(\*|\d*)(?:\.(\*|\d*))?([hlLqjzt]*)([diouxXeEfFgGaAcspn]))"
+)
+
+
+def conversions(text: str) -> list[tuple[int, str, str]] | None:
+    """The printf conversions of text, or None for a malformed one
+    (Str_TakesSameArguments in src/core/base/string.c)."""
+    found = []
+    at = text.find("%")
+    while at >= 0:
+        match = CONVERSION.match(text, at)
+        if match is None:
+            return None
+        if match.group(4):
+            stars = (match.group(1) == "*") + (match.group(2) == "*")
+            found.append((stars, match.group(3), match.group(4)))
+        at = text.find("%", match.end())
+    return found
+
+
+def same_conversions(text: str, default: str) -> bool:
+    """Whether the port takes text in place of default: a malformed
+    conversion in either passes only as the default itself."""
+    ours, theirs = conversions(text), conversions(default)
+    if ours is None or theirs is None:
+        return text == default
+    return ours == theirs
 
 
 def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -> int:
@@ -380,7 +406,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             elif key in seen_strings:
                 print(f"{where}: string {key} given twice")
                 problems += 1
-            elif conversions(text) != conversions(strings[key]):
+            elif not same_conversions(text.strip(), strings[key]):
                 print(f"{where}: {key} changes its conversions")
                 problems += 1
             elif key in VERDICT_ART_STRINGS:
