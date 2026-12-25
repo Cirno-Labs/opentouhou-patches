@@ -1,4 +1,7 @@
 {
     "id": "oth",
-    "title": "opentouhou translations"
+    "title": "opentouhou translations",
+    "neighbors": [
+        "https://srv.thpatch.net/"
+    ]
 }
