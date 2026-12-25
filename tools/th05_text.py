@@ -445,6 +445,7 @@ PICTURES = {
     *(f"op/sl{n:02}.cdg" for n in range(5)),
     *(f"op/stf{n:02}.cdg" for n in (0, 4, 7, 8)),
     *(f"op/{kind}{n:02}.pi" for kind in ("ed", "exed") for n in range(1, 17)),
+    *(f"op/edbk{n}.pi" for n in range(3)),
 } - {"op/exed02.pi"}
 
 

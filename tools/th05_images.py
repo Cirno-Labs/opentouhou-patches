@@ -4,6 +4,7 @@ On a PI picture a transparent pixel keeps the original's; on a CDG
 sprite it clears the pixel.
 """
 import dataclasses
+import math
 import pathlib
 import random
 import sys
@@ -525,6 +526,65 @@ def ending_patches() -> dict[str, Image.Image]:
     return images
 
 
+# The ending backgrounds EDBK0-2 sign their bottom right corner with the
+# kanji logo, x 365-614, rows 284-351. Each patch is a box of our own
+# background there, drawn by palette index, with the English logo over it.
+# EDBK0 is black with a blue ring passing down at x 583; EDBK1 and EDBK2
+# are a dither of two colors above a dark text box (rows 314-385, x 24-615)
+# that is hatched on every fourth diagonal.
+BACKDROP = [
+    (0, 0, 0), (0, 0, 0), (112, 0, 112), (192, 80, 192), (0, 96, 0), (32, 160, 32),
+    (128, 0, 0), (240, 64, 64), (0, 0, 240), (160, 160, 240), (160, 160, 64),
+    (240, 240, 80), (224, 176, 160), (240, 224, 192), (224, 160, 176), (240, 240, 240),
+]
+BACKDROP_BOX = (362, 280, 618, 352)
+# Per picture: (key color 0, its share; ink, background) above the box,
+# then the hatch's ink and how often it is set; None for EDBK0's ring.
+BACKDROPS = {
+    "EDBK0": (None, None),
+    "EDBK1": ((5, 0, 0.71), (5, 0, 0.89)),
+    "EDBK2": ((2, 1, 0.88), (2, 1, 0.52)),
+}
+
+
+def backdrop(name: str) -> Image.Image:
+    """The English corner logo of one ending background."""
+    rng = random.Random(name)
+    x0, y0, x1, y1 = BACKDROP_BOX
+    image = Image.new("L", (x1 - x0, y1 - y0), 1)
+    dither, hatch = BACKDROPS[name]
+    for y in range(y0, y1):
+        for x in range(x0, x1):
+            if dither is None:
+                peak = 0.75 if y < 300 else 0.75 - 0.012 * (y - 300)
+                share = peak * math.exp(-(((x - 583) / 14) ** 2))
+                index = 8 if rng.random() < share else 1
+            elif y >= 314 and x <= 615:
+                ink, other, share = hatch
+                index = 1 if (x + y) % 4 != 1 else ink if rng.random() < share else other
+            else:
+                ink, other, share = dither
+                index = ink if rng.random() < share else other
+            image.putpixel((x - x0, y - y0), index)
+    pen = ImageDraw.Draw(image)
+    pen.fontmode = "1"
+    face = font(SERIF_BOLD, 31)
+    text = "Touhou Kaikidan"
+    width = int(pen.textlength(text, font=face))
+    left = 614 - width - x0
+    pen.text((left + 1, 301 - y0), text, font=face, fill=15)
+    pen.text((left, 300 - y0), text, font=face, fill=8)
+    palette = list(BACKDROP)
+    palette[0] = (96, 160, 96) if name == "EDBK0" else (48, 160, 144)
+    paletted = image.convert("P")
+    paletted.putpalette([c for rgb in palette for c in rgb])
+    return paletted.convert("RGB")
+
+
+def backdrops() -> dict[str, Image.Image]:
+    return {name: backdrop(name) for name in BACKDROPS}
+
+
 # Groups of PNGs, by the name given on the command line.
 PICTURES = {
     "OP1": lambda: {"OP1": op1()},
@@ -534,6 +594,7 @@ PICTURES = {
     "STF": staff_cards,
     "GAIJI": gaiji,
     "ED": ending_patches,
+    "EDBK": backdrops,
 }
 
 
