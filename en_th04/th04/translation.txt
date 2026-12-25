@@ -1100,9 +1100,9 @@ after 68
   gaiji 9
 line 69 \s\s\s\s\s\s\s\sThe next morning...
 line 70 Reimu:  Hmm, where did I put that bottle?
-line 71 Reimu:  This is bad～ I sealed up the spirits I couldn't finish off there
-line 72 \s\s\s\s\s\s\s\sand brought them home to deal with them
-line 73 \s\s\s\s\s\s\s\slater...
+line 71 Reimu:  Uh-oh～ The spirits I couldn't finish off there,
+line 72 \s\s\s\s\s\s\s\sI sealed them up and brought them home,
+line 73 \s\s\s\s\s\s\s\smeaning to deal with them later...
 line 74 Reimu:  If the lid ever came off, that'd be trouble～
 line 75 Marisa: Ahahahahahaha
 after 75
