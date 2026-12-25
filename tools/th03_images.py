@@ -6,6 +6,7 @@ alpha plane), a transparent pixel keeps the original's, so those patches
 are opaque boxes; on a BFT font it clears the pixel.
 """
 
+import math
 import pathlib
 import random
 import sys
@@ -311,6 +312,95 @@ def gaiji() -> dict[str, Image.Image]:
     return {f"MIKOFT_{cell}": pixel_word(text, 32) for cell, text in GAIJI.items()}
 
 
+# The ending pictures. Each is a 640x400 PI of four 320x200 panels.
+DM_YELLOW = (240, 240, 0)
+DM_RED = (240, 96, 96)
+DM_SALMON = (240, 112, 112)
+DM_INK = (64, 64, 128)
+IMPACT = FONTS / "TTF/Impact.TTF"
+SANS = FONTS / "TTF/DejaVuSans.ttf"
+
+
+def starburst(
+    image: Image.Image, panel: tuple[int, int, int, int], center: tuple[int, int],
+    radii: tuple[int, int], spikes: int, seed: int,
+) -> None:
+    """A yellow burst of spikes around an ellipse, clipped to its panel."""
+    rng = random.Random(seed)
+    points = []
+    for i in range(spikes * 2):
+        angle = math.pi * i / spikes
+        scale = rng.uniform(1.25, 1.5) if i % 2 else 1.0
+        points.append((
+            center[0] + radii[0] * scale * math.cos(angle),
+            center[1] + radii[1] * scale * math.sin(angle),
+        ))
+    layer = Image.new("RGBA", image.size, CLEAR)
+    ImageDraw.Draw(layer).polygon(points, fill=DM_YELLOW + (255,))
+    clip = Image.new("L", image.size)
+    clip.paste(255, panel)
+    image.paste(layer, (0, 0), Image.composite(layer.getchannel("A"), clip.point(lambda v: 0), clip))
+
+
+def bonk(image: Image.Image, center: tuple[int, int], color: Color) -> None:
+    """BONK! in fat red capitals, tilted up a little."""
+    face = font(IMPACT, 84)
+    mask = Image.new("L", (300, 140))
+    ink = ImageDraw.Draw(mask)
+    ink.fontmode = "1"
+    ink.text((150, 70), "BONK!", font=face, fill=255, anchor="mm")
+    mask = mask.rotate(8, resample=Image.NEAREST)
+    image.paste(color + (255,), (center[0] - 150, center[1] - 70), mask)
+
+
+def dm_bonk(panel: tuple[int, int, int, int], center: tuple[int, int], color: Color, seed: int) -> Image.Image:
+    """A panel's ボカッ: our own burst over the old one, BONK! on it."""
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    starburst(image, panel, center, (160, 86), 9, seed)
+    bonk(image, center, color)
+    return image
+
+
+def caption(
+    image: Image.Image, box: tuple[int, int, int, int], edge: tuple[tuple[int, int], tuple[int, int]],
+    yellow_above: bool, text: str, baseline: int,
+) -> None:
+    """A handwritten note on a panel split diagonally into red and yellow:
+    the box is redrawn red with yellow on one side of the edge, then the
+    note."""
+    pen = ImageDraw.Draw(image)
+    pen.rectangle((box[0], box[1], box[2] - 1, box[3] - 1), fill=DM_SALMON + (255,))
+    (x0, y0), (x1, y1) = edge
+    slope = (y1 - y0) / (x1 - x0)
+    def at(x: int) -> float:
+        return y0 + slope * (x - x0)
+    far = box[1] - 400 if yellow_above else box[3] + 400
+    yellow = [(box[0], far), (box[2], far), (box[2], at(box[2])), (box[0], at(box[0]))]
+    clip = Image.new("L", image.size)
+    ImageDraw.Draw(clip).polygon(yellow, fill=255)
+    rect = Image.new("L", image.size)
+    rect.paste(255, box)
+    image.paste(DM_YELLOW + (255,), (0, 0), Image.composite(clip, rect.point(lambda v: 0), rect))
+    pen.fontmode = "1"
+    pen.text((box[0] + 2, baseline), text, font=font(SANS, 10), fill=DM_INK + (255,), anchor="ls")
+
+
+def dm3d() -> Image.Image:
+    """Chiyuri's (ここね～" caption, in both frames."""
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    caption(image, (226, 140, 316, 172), ((215, 128), (318, 171)), True, "(Right here~)", 162)
+    caption(image, (546, 140, 634, 172), ((527, 124), (640, 170)), False, "(Right here~)", 164)
+    return image
+
+
+def endings() -> dict[str, Image.Image]:
+    return {
+        "DM1F": dm_bonk((0, 200, 320, 400), (166, 297), DM_RED, 1),
+        "DM3A": dm_bonk((320, 0, 640, 200), (481, 98), DM_SALMON, 2),
+        "DM3D": dm3d(),
+    }
+
+
 # Groups of PNGs, by the name given on the command line.
 PICTURES = {
     "TL": lambda: {"TL01": tl01(), "TL02": tl02()},
@@ -318,6 +408,7 @@ PICTURES = {
     "CHNAME": lambda: {"CHNAME": chname()},
     "STF": staff_cards,
     "MIKOFT": gaiji,
+    "DM": endings,
 }
 
 

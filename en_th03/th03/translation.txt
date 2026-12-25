@@ -2088,3 +2088,12 @@ image images/STF10.png 0 116
 image images/MIKOFT_199.png 3184 0
 image images/MIKOFT_201.png 3216 0
 image images/MIKOFT_204.png 3264 0
+
+[DM1F.PI]
+image images/DM1F.png
+
+[DM3A.PI]
+image images/DM3A.png
+
+[DM3D.PI]
+image images/DM3D.png
