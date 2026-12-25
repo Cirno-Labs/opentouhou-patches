@@ -4,11 +4,12 @@
 
 REPOS is a thpatch mirror: a directory of patch repositories (thpatch/,
 nmlgc/). OUT receives two patches. "latin" holds what the nmlgc patches
-of the stack give: their game files and fonts, and a translation.txt
-that lays the text out for Latin letters. "en", which needs latin, holds
-the game files and fonts of the other patches and the translation.txt
-of the whole stack. Each has patch.ini, credits.txt, fonts/ and per game
-thNN/translation.txt and the game files, pictures included. Executable
+of the stack give: their game files and fonts, and a layout.toml that
+lays the text out for Latin letters. "en", which needs latin, holds the
+game files and fonts of the other patches and the translation of the
+whole stack. Each has patch.ini, credits.txt, fonts/ and per game, in
+thNN/, the TOML files of its translation and the game files, pictures
+included. Executable
 patches (binhacks) are never imported.
 """
 
@@ -93,16 +94,17 @@ class Output:
     patches: list[str] = dataclasses.field(default_factory=list)
     fonts: dict[str, pathlib.Path] = dataclasses.field(default_factory=dict)
 
-    def add(self, game: Game, patches: list[Patch], text: str | None) -> None:
-        """Adds the files of game that patches give, and text as its
-        translation.txt."""
-        if not patches and text is None:
+    def add(self, game: Game, patches: list[Patch], translation: dict[str, str] | None) -> None:
+        """Adds the files of game that patches give, and the TOML files of
+        translation, by their path in the game's folder."""
+        if not patches and translation is None:
             return
         game_out = self.dir / game.id
         game_out.mkdir(parents=True, exist_ok=True)
         copy_game_files(game, patches, game_out)
-        if text is not None:
-            (game_out / "translation.txt").write_text(text, encoding="utf-8")
+        for path, text in (translation or {}).items():
+            (game_out / path).parent.mkdir(parents=True, exist_ok=True)
+            (game_out / path).write_text(text, encoding="utf-8")
         self.games.append(game.id)
         self.patches.extend(p.id for p in patches if p.id not in self.patches)
         self.fonts.update(fonts_of(patches))
