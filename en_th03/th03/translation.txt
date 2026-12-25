@@ -92,7 +92,7 @@ line 12  ??:     It's small, but it's a deadly weapon.
 line 13  \s\s\s\s\s\s\s\sYou'd better not resist, for your own good.
 line 14  Reimu:  !
 line 15  Reimu:  ...What are these ruins, anyway?
-line 16  \s\s\s\s\s\s\s\s...Wait, are you, like, an ancient person or a mummy\n\s\s\s\s\s\s\s\sor something?
+line 16  \s\s\s\s\s\s\s\s...Wait, are you, like, an ancient person or a\n\s\s\s\s\s\s\s\smummy or something?
 line 17  ??:     As if!!
 line 18  ??:     Besides, how do you even look at this place and\n\s\s\s\s\s\s\s\sthink "ruins"?
 line 19  Reimu:  Well, uh...
@@ -112,9 +112,9 @@ line 32  Chiyuri: And I'm the crew, Chiyuri. Chiyuri Kitashirakawa.
 line 33  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 34  Reimu:  Hold on. Did you just say "ship"?
 line 35  \s\s\s\s\s\s\s\sWait, this thing is a ship?
-line 36  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or swarming\n\s\s\s\s\s\s\s\sthrough outer space.
+line 36  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
 line 37  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that doesn't\n\s\s\s\s\s\s\s\sfit the Grand Unified Theory.
+line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
 line 39  Yumemi: And I've found one already～ That power of yours...
 line 40  Yumemi: Ahh, to see magic with my own eyes～
 line 41  Reimu:  It's not magic.
@@ -154,7 +154,7 @@ line 74  Chiyuri: Aaagh, I knew it～～～
 line 75  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 76  Yumemi: Stop grumbling and go fight her already!!
 line 77  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
-line 78  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 78  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare\n\s\s\s\s\s\s\s\slose quickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
 line 79  Chiyuri: Oh, fine...
 line 80  Chiyuri: Let's go!!
 line 81  Reimu:  It's not magic, it's Taoist arts, though...
@@ -167,10 +167,10 @@ line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
 line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
 line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
 line 6  Reimu:  What did you say?!
-line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 7  Yumemi: That's right. I found a wonderful power called\n\s\s\s\s\s\s\s\smagic in this world
 line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
 line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
-line 10  Reimu:  I knew that "grant a wish" story sounded too good to\n\s\s\s\s\s\s\s\sbe true.
+line 10  Reimu:  I knew that "grant a wish" story sounded too good\n\s\s\s\s\s\s\s\sto be true.
 line 11  Reimu:  But I beat the science magic you built.
 line 12  \s\s\s\s\s\s\s\sJust how do you plan to beat me?
 line 13  Yumemi: My science magic is only fake magic after all... It\n\s\s\s\s\s\s\s\scan't beat the real thing...
@@ -195,7 +195,7 @@ line 30  Reimu:  It's not magic, it's Taoist arts, though.
 [@00ED.TXT]
 line 0  Yumemi: So I really can't beat a true magician, can I?
 line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
-line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 2  Yumemi: ...In that case, I'll show you all the true power\n\s\s\s\s\s\s\s\sof science!
 line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb～～～!!
 line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 5  Chiyuri: Knock it off already!
@@ -212,7 +212,7 @@ line 15  Yumemi: ...Just so you know, I'm only human too, so nothing\n\s\s\s\s\s
 line 16  Reimu:  OK then. Let's see...
 line 17  Reimu:  ...What CAN you do?
 line 18  Yumemi: Well, um, you know.
-line 19  Reimu:  Oh well. Cleaning the big shrine every day is a real\n\s\s\s\s\s\s\s\spain. So can't you make it so the cleaning gets\n\s\s\s\s\s\s\s\sdone, swish swish swish?
+line 19  Reimu:  Oh well. Cleaning the big shrine every day is a\n\s\s\s\s\s\s\s\sreal pain. So can't you make it so the cleaning\n\s\s\s\s\s\s\s\sgets done, swish swish swish?
 line 20  Yumemi: Hmm! OK!
 line 21  \s\s\s\s\s\s\s\sLet's see... I'll give you a housework android.
 line 22  Reimu:  Ooh～!
@@ -224,8 +224,8 @@ line 27  Yumemi: She does our housework, but I'll give her to you.
 line 28  Reimu:  Yes, yes, that's the idea! But are you sure?
 line 29  Yumemi: A promise is a promise. Besides, I'll have Chiyuri\n\s\s\s\s\s\s\s\sdo the cleaning, so it's fine.
 line 30  Chiyuri: Whaaat～.
-line 31  Yumemi: You've been whacking me on the head all day, haven't\n\s\s\s\s\s\s\s\syou?
-line 32  Yumemi: Now, her name is Ruukoto. She runs semi-permanently,\n\s\s\s\s\s\s\s\sand besides cleaning she does cooking, laundry and\n\s\s\s\s\s\s\s\smore. An all-purpose android.
+line 31  Yumemi: You've been whacking me on the head all day,\n\s\s\s\s\s\s\s\shaven't you?
+line 32  Yumemi: Now, her name is Ruukoto. She runs\n\s\s\s\s\s\s\s\ssemi-permanently, and besides cleaning she does\n\s\s\s\s\s\s\s\scooking, laundry and more. An all-purpose android.
 line 33  Reimu:  Thank you, Dora*mon!
 line 34  Yumemi: Who are you calling that?!
 line 35  Yumemi: Well, we'll be going home. Take care～!
@@ -235,7 +235,7 @@ line 38  \s\s\s\s\s\s\s\sHow's the cleaning robot working out?
 line 39  Marisa: ............
 line 40  Reimu:  Oh, Marisa. I'm just having some tea.
 line 41  \s\s\s\s\s\s\s\sWait, what are you doing, Marisa?
-line 42  Marisa: Well, I walked into the shrine and got hit with this\n\s\s\s\s\s\s\s\sright away.
+line 42  Marisa: Well, I walked into the shrine and got hit with\n\s\s\s\s\s\s\s\sthis right away.
 line 43  Reimu:  What's wrong?
 line 44  Marisa: It felt so much like a real shrine that I got a\n\s\s\s\s\s\s\s\slittle dizzy.
 line 45  Reimu:  Marisa, "dizzy"? You fell flat on your face...
@@ -254,7 +254,7 @@ line 57  Marisa: A-Anyway, what does Ruukoto run on?
 line 58  Reimu:  That's the mystery.
 line 59  \s\s\s\s\s\s\s\sShe doesn't seem to eat anything, and she has no\n\s\s\s\s\s\s\s\sfuel cap anywhere,
 line 60  \s\s\s\s\s\s\s\sbut they said she runs semi-permanently.
-line 61  Marisa: Doesn't "semi-permanently" just mean longer than her\n\s\s\s\s\s\s\s\sowner will live? Otherwise it'd break the law of\n\s\s\s\s\s\s\s\sconservation of energy.
+line 61  Marisa: Doesn't "semi-permanently" just mean longer than\n\s\s\s\s\s\s\s\sher owner will live? Otherwise it'd break the law\n\s\s\s\s\s\s\s\sof conservation of energy.
 line 62  Reimu:  True. Then maybe she has some kind of battery that\n\s\s\s\s\s\s\s\scan't be replaced.
 line 63  Marisa: Who knows～. Maybe she sucks out your life force\n\s\s\s\s\s\s\s\snight after night, Reimu～.
 line 64  Reimu:  Eww, don't scare me～. Jeez.
@@ -299,9 +299,9 @@ line 32  Chiyuri: And I'm the crew, Chiyuri. Chiyuri Kitashirakawa.
 line 33  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 34  Mima:   Hold on. Did you just say "ship"?
 line 35  \s\s\s\s\s\s\s\sWait, is this place a ship?
-line 36  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or swarming\n\s\s\s\s\s\s\s\sthrough outer space.
+line 36  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
 line 37  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that doesn't\n\s\s\s\s\s\s\s\sfit the Grand Unified Theory.
+line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
 line 39  Yumemi: And I've found one already～ That power of yours...
 line 40  Yumemi: Ahh, to see magic with my own eyes～
 line 41  Mima:   While we're at it, I'm not human, you know.
@@ -337,7 +337,7 @@ line 70  Chiyuri: Aaagh, I knew it～～～
 line 71  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 72  Yumemi: Stop grumbling and go fight her already!!
 line 73  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
-line 74  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 74  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare\n\s\s\s\s\s\s\s\slose quickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
 line 75  Chiyuri: Oh, fine...
 line 76  Chiyuri: Let's go!!
 line 77  Mima:   Put your back into it～
@@ -350,7 +350,7 @@ line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
 line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
 line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
 line 6  Mima:   What was that?!
-line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 7  Yumemi: That's right. I found a wonderful power called\n\s\s\s\s\s\s\s\smagic in this world
 line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
 line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
 line 10  Mima:   Don't talk nonsense. Just how do you plan to beat\n\s\s\s\s\s\s\s\sme?
@@ -359,7 +359,7 @@ line 12  \s\s\s\s\s\s\s\sIt used no magic power. It was just made from\n\s\s\s\s
 line 13  Yumemi: I have no magic power, but I do have science.
 line 14  \s\s\s\s\s\s\s\sAnd while I'm at it, I'm well versed in the occult\n\s\s\s\s\s\s\s\stoo.
 line 15  Mima:   Heh heh heh, so now it's your turn. You look weaker\n\s\s\s\s\s\s\s\sthan the last one, though.
-line 16  Yumemi: Do I? Well, fine. Let's have a match. If you win,\n\s\s\s\s\s\s\s\sI'll grant your wish. But if I win, you're coming to\n\s\s\s\s\s\s\s\smy world. Agreed?
+line 16  Yumemi: Do I? Well, fine. Let's have a match. If you win,\n\s\s\s\s\s\s\s\sI'll grant your wish. But if I win, you're coming\n\s\s\s\s\s\s\s\sto my world. Agreed?
 line 17  Mima:   No～～
 line 18  Yumemi: Not that saying no would do you any good.
 line 19  Mima:   I won't lose anyway! Come on, let's do this!
@@ -376,7 +376,7 @@ line 28  Mima:   You're the one who'll be going for good.
 [@01ED.TXT]
 line 0  Yumemi: So I really can't beat a true magician, can I?
 line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
-line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 2  Yumemi: ...In that case, I'll show you all the true power\n\s\s\s\s\s\s\s\sof science!
 line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb～～～!!
 line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 5  Chiyuri: Knock it off already!
@@ -399,7 +399,7 @@ line 21  Yumemi: Excuse me?
 line 22  Mima:   My power wells up when the moon is out. So I want\n\s\s\s\s\s\s\s\sthe moon to be out all the time.
 line 23  Yumemi: Well, I think I can manage that much.
 line 24  Chiyuri: Seriously?
-line 25  Yumemi: ...By my calculations, if the moon moves four times\n\s\s\s\s\s\s\s\sfarther from the earth, its orbit will sync with the\n\s\s\s\s\s\s\s\searth's rotation, and the moon should stand still.
+line 25  Yumemi: ...By my calculations, if the moon moves four times\n\s\s\s\s\s\s\s\sfarther from the earth, its orbit will sync with\n\s\s\s\s\s\s\s\sthe earth's rotation, and the moon should stand\n\s\s\s\s\s\s\s\sstill.
 line 26  Mima:   Then I'm counting on you.
 line 27  Yumemi: Got it. I'll stop the moon for you, I promise.
 line 28  Yumemi: Well, once that's done we'll head home. Take care.
@@ -452,15 +452,15 @@ line 28  Chiyuri: And I'm the crew, Chiyuri. Chiyuri Kitashirakawa.
 line 29  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 30  Marisa: A ship?
 line 31  \s\s\s\s\s\s\s\sThis is a ship～?
-line 32  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or swarming\n\s\s\s\s\s\s\s\sthrough outer space.
+line 32  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
 line 33  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 34  \s\s\s\s\s\s\s\sI came here with it to look for a power that doesn't\n\s\s\s\s\s\s\s\sfit the Grand Unified Theory.
+line 34  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
 line 35  Marisa: So it wasn't a mansion with a funny interior,
 line 36  \s\s\s\s\s\s\s\sit was a ship with a crazy interior.
 line 37  Yumemi: !? Anyway, I've found it～ That power of yours...
 line 38  Yumemi: Ahh, to see magic with my own eyes～
 line 39  Marisa: You've never seen magic?
-line 40  Yumemi: In our world, they say every power can be explained\n\s\s\s\s\s\s\s\sby the Grand Unified Theory. But I called the powers\n\s\s\s\s\s\s\s\soutside it magic, and published a theory that it\n\s\s\s\s\s\s\s\sexists:
+line 40  Yumemi: In our world, they say every power can be explained\n\s\s\s\s\s\s\s\sby the Grand Unified Theory. But I called the\n\s\s\s\s\s\s\s\spowers outside it magic, and published a theory\n\s\s\s\s\s\s\s\sthat it exists:
 line 41  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
 line 42  \s\s\s\s\s\s\s\sThat's what I presented.
 line 43  Yumemi: And those academy types laughed at me and wouldn't\n\s\s\s\s\s\s\s\seven try to believe it.
@@ -493,7 +493,7 @@ line 69  Chiyuri: Aaagh, I knew it～～～
 line 70  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 71  Yumemi: Stop grumbling and go fight her already!!
 line 72  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
-line 73  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 73  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare\n\s\s\s\s\s\s\s\slose quickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
 line 74  Chiyuri: Oh, fine...
 line 75  Chiyuri: Let's go!!
 line 76  Marisa: What should I wish for～
@@ -506,15 +506,15 @@ line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
 line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
 line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
 line 6  Marisa: What did you say?!
-line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 7  Yumemi: That's right. I found a wonderful power called\n\s\s\s\s\s\s\s\smagic in this world
 line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
 line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
 line 10  Marisa: Maybe I got a little too greedy.
 line 11  Yumemi: My science magic is only fake magic after all... It\n\s\s\s\s\s\s\s\scan't beat the real thing...
 line 12  \s\s\s\s\s\s\s\sIt used no magic power. It was just made from\n\s\s\s\s\s\s\s\spositive photons and light waves.
-line 13  Yumemi: In that case, I'll beat you with my science and take\n\s\s\s\s\s\s\s\syou home with me.
+line 13  Yumemi: In that case, I'll beat you with my science and\n\s\s\s\s\s\s\s\stake you home with me.
 line 14  Marisa: I'm not some thing, you know.
-line 15  Yumemi: Let's have a match. If you win, I'll grant your wish\n\s\s\s\s\s\s\s\sas promised. But if I win, you're coming to my\n\s\s\s\s\s\s\s\sworld. Agreed?
+line 15  Yumemi: Let's have a match. If you win, I'll grant your\n\s\s\s\s\s\s\s\swish as promised. But if I win, you're coming to my\n\s\s\s\s\s\s\s\sworld. Agreed?
 line 16  Yumemi: Not that saying no would do you any good.
 line 17  Marisa: Easy. I'll win anyway.
 line 18  Yumemi: Will you, now?
@@ -532,7 +532,7 @@ line 28  Marisa: Ahaha～
 [@02ED.TXT]
 line 0  Yumemi: So I really can't beat a true magician, can I?
 line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
-line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 2  Yumemi: ...In that case, I'll show you all the true power\n\s\s\s\s\s\s\s\sof science!
 line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb～～～!!
 line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 5  Chiyuri: Knock it off already!
@@ -579,7 +579,7 @@ line 44  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 # Marisa's story.
 [@03DM0.TXT]
 line 0  Ellen:  Finally, I can get into the ruins～.
-line 1  \s\s\s\s\s\s\s\sWhy are the people around here so strong, I wonder～.
+line 1  \s\s\s\s\s\s\s\sWhy are the people around here so strong, I\n\s\s\s\s\s\s\s\swonder～.
 line 2  Ellen:  Hup!
 line 3  Ellen:  Oh my.
 line 4  \s\s\s\s\s\s\s\sWhat? What on earth...
@@ -629,7 +629,7 @@ line 47  Ellen:  What are they?
 line 48  Yumemi: First, you help me with my research.
 line 49  Yumemi: I've been searching for magic with this Possibility\n\s\s\s\s\s\s\s\sSpace Traveler. I want to prove magic power exists,\n\s\s\s\s\s\s\s\sso I want to see your power. And second,
 line 50  Yumemi: your magic power must be truly great.
-line 51  Yumemi: So, if you meet those two conditions, I'll grant you\n\s\s\s\s\s\s\s\sa wish, as long as it's within my means.
+line 51  Yumemi: So, if you meet those two conditions, I'll grant\n\s\s\s\s\s\s\s\syou a wish, as long as it's within my means.
 line 52  Ellen:  You'll grant my wish～? Yaaay!
 line 53  Yumemi: Then it's agreed.
 line 54  Ellen:  So you want to test my power, right?
@@ -643,7 +643,7 @@ line 61  Chiyuri: Aaagh, I knew it～～～
 line 62  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 63  Yumemi: Stop grumbling and go fight her already!!
 line 64  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
-line 65  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 65  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare\n\s\s\s\s\s\s\s\slose quickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
 line 66  Chiyuri: Oh, fine...
 line 67  Chiyuri: Let's go!!
 line 68  Ellen:  Go, go!
@@ -656,7 +656,7 @@ line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
 line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
 line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
 line 6  Ellen:  What was that?!
-line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 7  Yumemi: That's right. I found a wonderful power called\n\s\s\s\s\s\s\s\smagic in this world
 line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
 line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
 line 10  Ellen:  My, my, what a troublesome person.
@@ -675,14 +675,14 @@ line 22  Ellen:  Oh, one last thing.
 line 23  Yumemi: What?
 line 24  Ellen:  What is science?
 line 25  Yumemi: A means for humans to excuse being lazy.
-line 26  Ellen:  No～ You're supposed to say "reason, logic and law".
+line 26  Ellen:  No～ You're supposed to say "reason, logic and\n\s\s\s\s\s\s\s\slaw".
 line 27  Yumemi: ......
 line 28  (If anyone gets the reference, let's be friends. (Just\nkidding))
 
 [@03ED.TXT]
 line 0  Yumemi: So I really can't beat a true magician, can I?
 line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
-line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 2  Yumemi: ...In that case, I'll show you all the true power\n\s\s\s\s\s\s\s\sof science!
 line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb～～～!!
 line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 5  Chiyuri: Knock it off already!
@@ -759,9 +759,9 @@ line 27  \s\s\s\s\s\s\s\sA pleasure to meet you.
 line 28  Chiyuri: And I'm the crew, Chiyuri. Chiyuri Kitashirakawa.
 line 29  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 30  Kotohime: A ship?
-line 31  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or swarming\n\s\s\s\s\s\s\s\sthrough outer space.
+line 31  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
 line 32  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 33  \s\s\s\s\s\s\s\sI came here with it to look for a power that doesn't\n\s\s\s\s\s\s\s\sfit the Grand Unified Theory.
+line 33  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
 line 34  Kotohime: I see, so these are the ruins of a ship. (They\n\s\s\s\s\s\s\s\s\s\saren't.)
 line 35  Yumemi: Ahh, I'm so happy～
 line 36  \s\s\s\s\s\s\s\sTo see real magic with my own eyes～
@@ -775,7 +775,7 @@ line 43  \s\s\s\s\s\s\s\sIf it isn't powerful, it's no use to my research.
 line 44  Kotohime: I'm not confident.
 line 45  Yumemi: Come on, if you made it in here, you're the\n\s\s\s\s\s\s\s\sstrongest around, aren't you?
 line 46  Kotohime: You could say that.
-line 47  Yumemi: Honestly～. ...Anyway, I want to study your power. I\n\s\s\s\s\s\s\s\swant to research magic thoroughly.
+line 47  Yumemi: Honestly～. ...Anyway, I want to study your power.\n\s\s\s\s\s\s\s\sI want to research magic thoroughly.
 line 48  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
 line 49  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
 line 50  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
@@ -793,7 +793,7 @@ line 61  Chiyuri: Aaagh, I knew it～～～
 line 62  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 63  Yumemi: Stop grumbling and go fight her already!!
 line 64  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
-line 65  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 65  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare\n\s\s\s\s\s\s\s\slose quickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
 line 66  Chiyuri: Oh, fine...
 line 67  Chiyuri: Let's go!!
 line 68  Kotohime: I am strong, though...
@@ -806,7 +806,7 @@ line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
 line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
 line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
 line 6  Kotohime: Huh～?
-line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 7  Yumemi: That's right. I found a wonderful power called\n\s\s\s\s\s\s\s\smagic in this world
 line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
 line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
 line 10  Kotohime: Hmm～. So what are you going to do?
@@ -829,7 +829,7 @@ line 25  Kotohime: You look weak, though.
 [@04ED.TXT]
 line 0  Yumemi: So I really can't beat a true magician, can I?
 line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
-line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 2  Yumemi: ...In that case, I'll show you all the true power\n\s\s\s\s\s\s\s\sof science!
 line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb～～～!!
 line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 5  Chiyuri: Knock it off already!
@@ -914,9 +914,9 @@ line 35  Chiyuri: And I'm the crew, Chiyuri. Chiyuri Kitashirakawa.
 line 36  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 37  Kana:   Wait a minute. Did you just say "ship"?
 line 38  \s\s\s\s\s\s\s\sDon't tell me this was a ship?
-line 39  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or swarming\n\s\s\s\s\s\s\s\sthrough outer space.
+line 39  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
 line 40  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 41  \s\s\s\s\s\s\s\sI came here with it to look for a power that doesn't\n\s\s\s\s\s\s\s\sfit the Grand Unified Theory.
+line 41  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
 line 42  Yumemi: This place is full of magic. What a comparative\n\s\s\s\s\s\s\s\sphysicist lives for～
 line 43  Kana:   Anyway, I don't really get it, but where did you\n\s\s\s\s\s\s\s\speople spring up from? Like mosquito larvae.
 line 44  Yumemi: Why would we "spring up"?
@@ -937,7 +937,7 @@ line 58  Kana:   For free?
 line 59  Yumemi: Ugh, o-of course not!
 line 60  \s\s\s\s\s\s\s\sNaturally, um, well, uh...
 line 61  Yumemi: I-If your magic power is really strong,
-line 62  \s\s\s\s\s\s\s\sum, I'll grant you a wish, as long as it's within my\n\s\s\s\s\s\s\s\smeans.
+line 62  \s\s\s\s\s\s\s\sum, I'll grant you a wish, as long as it's within\n\s\s\s\s\s\s\s\smy means.
 line 63  Chiyuri: Looks like she won't give you anything if you're\n\s\s\s\s\s\s\s\s\sweak, though.
 line 64  Kana:   Fine, I just have to fight you, right?
 line 65  \s\s\s\s\s\s\s\sYou can't even use magic, so it'll be easy.
@@ -949,7 +949,7 @@ line 70  Chiyuri: Aaagh, I knew it～～～
 line 71  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 72  Yumemi: Stop grumbling and go fight her already!!
 line 73  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
-line 74  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 74  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare\n\s\s\s\s\s\s\s\slose quickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
 line 75  Chiyuri: Oh, fine...
 line 76  Chiyuri: Let's go!!
 line 77  Kana:   Can I win, I wonder?
@@ -962,13 +962,13 @@ line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
 line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
 line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
 line 6  Kana:   What was that?!
-line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 7  Yumemi: That's right. I found a wonderful power called\n\s\s\s\s\s\s\s\smagic in this world
 line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
 line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
-line 10  Kana:   I knew that "grant a wish" story sounded too good to\n\s\s\s\s\s\s\s\sbe true.
+line 10  Kana:   I knew that "grant a wish" story sounded too good\n\s\s\s\s\s\s\s\sto be true.
 line 11  Kana:   If that's how it is, I'll just have to resist.
 line 12  Yumemi: I know. I know I'll have to do this by force, with\n\s\s\s\s\s\s\s\smy own power.
-line 13  Yumemi: Let's have a match. If you win, I'll grant your wish\n\s\s\s\s\s\s\s\sas promised. But if I win, you're coming to my\n\s\s\s\s\s\s\s\sworld. Agreed?
+line 13  Yumemi: Let's have a match. If you win, I'll grant your\n\s\s\s\s\s\s\s\swish as promised. But if I win, you're coming to my\n\s\s\s\s\s\s\s\sworld. Agreed?
 line 14  Yumemi: Not that saying no would do you any good.
 line 15  Kana:   You'll grant my wish? Now I'm all fired up!
 line 16  Yumemi: Wait a moment. I'll go change into my battle\n\s\s\s\s\s\s\s\sclothes.
@@ -984,7 +984,7 @@ line 24  Kana:   Let's get this over with!
 [@05ED.TXT]
 line 0  Yumemi: So I really can't beat a true magician, can I?
 line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
-line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 2  Yumemi: ...In that case, I'll show you all the true power\n\s\s\s\s\s\s\s\sof science!
 line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb～～～!!
 line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 5  Chiyuri: Knock it off already!
@@ -1011,7 +1011,7 @@ line 25  Kana:   OK, thank you～
 line 26  Yumemi: Well then, let's meet again someday.
 after 26
   text \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sSome time later.....
-line 27  \s\sAs promised, Kana safely took up haunting the Hakurei Shrine, but...
+line 27  \s\sAs promised, Kana safely took up haunting the Hakurei\n\s\sShrine, but...
 line 28  Reimu:  Hey～, keep it down～! I can't sleep～!!
 line 29  Kana:   Kyahahahahaha.
 line 30  Reimu:  At least be quiet at night～!
@@ -1026,7 +1026,7 @@ line 38  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 
 # Kana's story.
 [@06DM0.TXT]
-line 0  Rikako: The power leaking from these ruins is definitely not\n\s\s\s\s\s\s\s\smagic.
+line 0  Rikako: The power leaking from these ruins is definitely\n\s\s\s\s\s\s\s\snot magic.
 line 1  \s\s\s\s\s\s\s\sThis is exactly what I've been looking for...
 line 2  Rikako: I've beaten all my rivals, so I should be able to\n\s\s\s\s\s\s\s\sget into the ruins now.
 line 3  Rikako: Wh-What is this?
@@ -1061,8 +1061,8 @@ line 31  Chiyuri: I'm Chiyuri, Chiyuri Kitashirakawa.
 line 32  \s\s\s\s\s\s\s\s\sMiss Yumemi's assistant.
 line 33  Rikako: Oh, excuse me. I'm Rikako Asakura.
 line 34  Yumemi: As for your question, this is what's called a\n\s\s\s\s\s\s\s\sPossibility Space Traveler.
-line 35  \s\s\s\s\s\s\s\sI came here with it to look for a power that doesn't\n\s\s\s\s\s\s\s\sfit the Grand Unified Theory.
-line 36  Rikako: Too many words I don't understand. Like Chiyuri said\n\s\s\s\s\s\s\s\searlier, you mean you came from another world?
+line 35  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
+line 36  Rikako: Too many words I don't understand. Like Chiyuri\n\s\s\s\s\s\s\s\ssaid earlier, you mean you came from another world?
 line 37  Yumemi: That's right. You catch on quick.
 line 38  Rikako: May I ask one thing? What on earth is this place's\n\s\s\s\s\s\s\s\spower source?
 line 39  Yumemi: ? Nuclear fusion energy. Why?
@@ -1079,7 +1079,7 @@ line 49  \s\s\s\s\s\s\s\sWill you help me?
 line 50  Rikako: And what do I get out of it?
 line 51  Yumemi: Oh, uh, well. Um～...
 line 52  Yumemi: If your magic power is really strong,
-line 53  \s\s\s\s\s\s\s\sum, I'll grant you a wish, as long as it's within my\n\s\s\s\s\s\s\s\smeans.
+line 53  \s\s\s\s\s\s\s\sum, I'll grant you a wish, as long as it's within\n\s\s\s\s\s\s\s\smy means.
 line 54  Chiyuri: Looks like she won't give you anything if you're\n\s\s\s\s\s\s\s\s\sweak, though.
 line 55  Rikako: Now that sounds like fun～
 line 56  Rikako: So, what should I do?
@@ -1095,7 +1095,7 @@ line 65  Chiyuri: Aaagh, I knew it～～～
 line 66  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 67  Yumemi: Stop grumbling and go fight her already!!
 line 68  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
-line 69  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 69  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare\n\s\s\s\s\s\s\s\slose quickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
 line 70  Chiyuri: Oh, fine...
 line 71  Chiyuri: Let's go!!
 line 72  Rikako: Heh heh heh heh heh...
@@ -1108,7 +1108,7 @@ line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
 line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
 line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
 line 6  Rikako: What did you say?!
-line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 7  Yumemi: That's right. I found a wonderful power called\n\s\s\s\s\s\s\s\smagic in this world
 line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
 line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
 line 10  Rikako: I knew there was a catch.
@@ -1135,7 +1135,7 @@ line 29  Rikako: Don't underestimate me.
 [@06ED.TXT]
 line 0  Yumemi: So I really can't beat a true magician, can I?
 line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
-line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 2  Yumemi: ...In that case, I'll show you all the true power\n\s\s\s\s\s\s\s\sof science!
 line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb～～～!!
 line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 5  Chiyuri: Knock it off already!
@@ -1157,17 +1157,17 @@ line 20  Yumemi: Then I'll give you a book about science.
 line 21  Yumemi: Here you go!
 line 22  Rikako: Ufufu. Thank you!
 line 23  Chiyuri: (Is a book like that really OK?)
-line 24  Yumemi: (This world's science is way behind that. If I\n\s\s\s\s\s\s\s\shanded her anything advanced, she'd never understand\n\s\s\s\s\s\s\s\sit.)
+line 24  Yumemi: (This world's science is way behind that. If I\n\s\s\s\s\s\s\s\shanded her anything advanced, she'd never\n\s\s\s\s\s\s\s\sunderstand it.)
 line 25  Rikako: Did you say something?
 line 26  Yumemi: No, no. Well, we'll be going home now.
 line 27  Rikako: Take care.
 line 28  \s\s\s\s\s\s\s\sSome time later.....
 line 29  Rikako: This is amazing....
-line 30  Rikako: So there really are other great powers in this world\n\s\s\s\s\s\s\s\sbesides magic.
-line 31  Rikako: Someday, this science will bring peace to the world.
+line 30  Rikako: So there really are other great powers in this\n\s\s\s\s\s\s\s\sworld besides magic.
+line 31  Rikako: Someday, this science will bring peace to the\n\s\s\s\s\s\s\s\sworld.
 line 32  \s\s\s\s\s\s(This world already looks plenty peaceful, though...)
 line 33  Rikako: Let's see, if I mix this and this...?
-line 34  \s\s...And so, Rikako became a famous scientist in this world.
+line 34  \s\s...And so, Rikako became a famous scientist in this\n\s\sworld.
 line 35  \s\sOr maybe not. Nobody really knows.
 line 36  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 
@@ -1250,7 +1250,7 @@ line 22  Yumemi: Kyaa! The energy imbalance～!!
 line 23  \s\s\s\s\s\s\s\sWe still haven't stored up enough energy to go back\n\s\s\s\s\s\s\s\sto that world～
 line 24  Chiyuri: Ahaha, it's fine as long as no one finds out!
 line 25  Yumemi: That's not the poi～nt!!
-line 26  \s\s...And so, life went on, a little noisily, for Yumemi with her two Chiyuris.
+line 26  \s\s...And so, life went on, a little noisily, for Yumemi\n\s\swith her two Chiyuris.
 line 27  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 
 # Chiyuri's story.
@@ -1279,7 +1279,7 @@ line 20  Yumemi: Chiyuri, you didn't mess with my machine, did you!?
 line 21  Chiyuri: I'm sorry～. I might've touched it a little...
 line 22  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 23  Yumemi: How many times did I tell you not to mess with it!!
-line 24  \s\s\s\s\s\s\s\sThanks to you, the ship's coordinates are a bit off!
+line 24  \s\s\s\s\s\s\s\sThanks to you, the ship's coordinates are a bit\n\s\s\s\s\s\s\s\soff!
 line 25  \s\s\s\s\s\s\s\sWhat am I supposed to do with another me?
 line 26  Chiyuri: Eek～, b-but with two of you, the research'll go\n\s\s\s\s\s\s\s\s\stwice as fast!
 line 27  Yumemi: But it's causing an energy imbalance!?
@@ -1328,10 +1328,10 @@ line 19  Chiyuri: Well..., these days people laugh at you just for\n\s\s\s\s\s\s
 line 20  Chiyuri: And you go and say "religion will save the world".
 line 21  Yumemi: What's wrong with that～. It's the truth～.
 line 22  Yumemi: Dammit～. I'll get my revenge～. Just you wait～!
-line 23  Chiyuri: That's what you said last time before going to that\n\s\s\s\s\s\s\s\s\sworld～
+line 23  Chiyuri: That's what you said last time before going to\n\s\s\s\s\s\s\s\s\sthat world～
 line 24  Yumemi: ......What?
 line 25  \s\s...And so, seeking yet more magical power, Yumemi Okazaki
-line 26  \s\s\s\s\s\sseems to have resolved to head for that world once more.
+line 26  \s\s\s\s\s\sseems to have resolved to head for that world once\n\s\s\s\s\s\smore.
 line 27  \s\s\s\s\s\sHistory, once again...
 line 28  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 
@@ -1339,14 +1339,14 @@ line 28  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 [@99ED.TXT]
 line 0  Reimu:  Right, time to clean up.
 line 1  Reimu:  That was quite something this time.
-line 2  Reimu:  Why do such weird things keep happening around me...
+line 2  Reimu:  Why do such weird things keep happening around\n\s\s\s\s\s\s\s\sme...
 line 3  Reimu:  Still, it's better than nothing happening at all.
-line 4  Reimu:  ......Sigh, with them gone, the garden feels so much\n\s\s\s\s\s\s\s\sbigger～...
+line 4  Reimu:  ......Sigh, with them gone, the garden feels so\n\s\s\s\s\s\s\s\smuch bigger～...
 line 5  Reimu:  Cleaning it is going to be such a pain...
 line 6  Reimu:  ......How boring...
 line 7  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sRUMBLE RUMBLE!!
 line 8  Reimu:  Huh?
-line 9  Yumemi: They kicked me out of the academy～ Sob sob, why～～～
+line 9  Yumemi: They kicked me out of the academy～ Sob sob,\n\s\s\s\s\s\s\s\swhy～～～
 line 10  Chiyuri: We're back.
 line 11  Reimu:  ...
 

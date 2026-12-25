@@ -8,10 +8,11 @@
     th03_text.py indent TRANSLATION
         Lays out the script lines in place: pads "Name:" to 8 columns,
         starts a line written "line KEY > text" under the last speaker's
-        text, and breaks rows at 60 columns, under the text too.
+        text, and breaks rows before column 60, under the text too.
     th03_text.py check TRANSLATION GAME_DIR STRINGS_H
-        Reports sections and keys the port lacks, missing keys, and strings
-        whose printf conversions differ from the defaults in STRINGS_H.
+        Reports sections and keys the port lacks, missing keys, strings
+        whose printf conversions differ from the defaults in STRINGS_H, and
+        script rows that reach the right edge.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -309,6 +310,13 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 print(f"{where}: [{section}] has no key {words[1:2]}")
                 problems += 1
             used.setdefault(section, set()).add(words[1])
+            if words[0] == "line" and SCRIPT_SECTION.fullmatch(f"[{section}]"):
+                rows = (line.split(None, 2) + [""])[2].replace("\\s", " ")
+                for row in rows.split("\\n"):
+                    width = columns(row)
+                    if width > ROW_WIDTH:
+                        print(f"{where}: row is {width} columns, over {ROW_WIDTH}")
+                        problems += 1
         else:
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
@@ -328,7 +336,15 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
 SCRIPT_SECTION = re.compile(r"\[@\d\d(dm\d|ed)\.txt\]", re.IGNORECASE)
 SPEAKER = re.compile(r"([A-Za-z?][A-Za-z?.' ]*:) +(.*)")
 LABEL_WIDTH = 8
-ROW_WIDTH = 60
+# The pen moves to the next row by itself when a row reaches column 60
+# (x 560), and the line break after it then leaves a row empty, as in
+# the original: rows stop one column short.
+ROW_WIDTH = 59
+
+
+def columns(text: str) -> int:
+    """The half-width columns that text takes; a wave dash takes two."""
+    return len(text.encode("cp932", "replace"))
 
 
 def wrap(words: str, first: int, width: int) -> str:
@@ -336,7 +352,7 @@ def wrap(words: str, first: int, width: int) -> str:
     rows = [""]
     for word in words.split(" "):
         room = ROW_WIDTH - (first if len(rows) == 1 else width)
-        if rows[-1] and len(rows[-1]) + 1 + len(word) > room:
+        if rows[-1] and columns(rows[-1] + " " + word) > room:
             rows.append("")
         rows[-1] += (" " if rows[-1] else "") + word
     return ("\\n" + "\\s" * width).join(rows)
