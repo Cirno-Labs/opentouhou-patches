@@ -30,6 +30,9 @@ MUSIC_TRACKS = 15
 MUSIC_LINES = 20
 MUSIC_RECORD = 42
 MUSIC_LINE_BYTES = 40
+# The music room lists its tracks from x 16 and starts the comments at
+# x 312: 36 half-width columns leave one blank column between them.
+MUSIC_TRACK_BYTES = 36
 PICTURES = (".pi", ".bft", ".cdg")
 
 
@@ -194,6 +197,11 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             elif conversions(value) != conversions(strings[key]):
                 print(f"{where}: {key} changes its conversions")
                 problems += 1
+            elif key.startswith("MUSIC_ROOM_TRACK_"):
+                size = len(unescape(value.strip()).encode("cp932"))
+                if size > MUSIC_TRACK_BYTES:
+                    print(f"{where}: {key} is {size} bytes, past {MUSIC_TRACK_BYTES}: it runs into the comments")
+                    problems += 1
             seen_strings.add(key)
             continue
         words = line.split()
