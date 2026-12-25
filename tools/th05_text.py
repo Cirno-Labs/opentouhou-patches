@@ -33,6 +33,13 @@ MUSIC_LINE_SIZE = 40
 # holds 3 rows.
 DIALOGUE_LINE_WIDTH = 30
 DIALOGUE_BOX_ROWS = 3
+# The titles a stage shows as it starts, from its STD: 0 the stage's,
+# centered on column 28 of the 48-column playfield (columns 4-51), and
+# 1 and 2 its song's and its boss song's, which end at column 50 behind
+# a note gaiji and a space that start 3 columns before them.
+STAGES = 7
+STAGE_TITLES = 3
+STAGE_TITLE_WIDTHS = {"0": 48, "1": 44, "2": 44}
 # The columns of an ending row: the text runs from x 80 in 16-pixel
 # cells and wraps when the next cell would start at x 560, so a row of
 # 30 cells wraps onto the next row and pushes the rest down. 29 cells
@@ -294,6 +301,21 @@ def dump_verdict(data: bytes) -> list[tuple[str, str]]:
     return units
 
 
+def dump_stage_titles(data: bytes) -> list[tuple[str, str]]:
+    """The stage title, stage song and boss song after an STD's size word."""
+    units = []
+    at = 2
+    for i in range(STAGE_TITLES):
+        end = data.index(0, at)
+        units.append((str(i), data[at:end].decode("cp932", "replace")))
+        at = end + 1
+    return units
+
+
+def stage_paths() -> list[str]:
+    return [f"main/ST0{stage}.STD" for stage in range(STAGES)]
+
+
 def dialogue_paths() -> list[str]:
     return [f"main/_DM0{stage}.TX2" for stage in (0, 1, 2, 3, 4, 5, 6, 8, 9)]
 
@@ -329,6 +351,8 @@ def all_units(game: pathlib.Path) -> dict[str, list[tuple[str, str]]]:
         units[path] = dump_cutscene(file(path))
     for path, tracks in zip(music_paths(), MUSIC_TRACKS):
         units[path] = dump_music(file(path), tracks)
+    for path in stage_paths():
+        units[path] = dump_stage_titles(file(path))
     units["op/_UDE.TXT"] = dump_verdict(file("op/_UDE.TXT"))
     return units
 
@@ -463,6 +487,12 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 print(f"{where}: [{section}] has no key {words[1:2]}")
                 problems += 1
             used.setdefault(section, set()).add(words[1])
+            if section.startswith("main/st0") and words[0] == "line" and len(words) > 2:
+                width = max(row_widths(line.split(None, 2)[2]))
+                limit = STAGE_TITLE_WIDTHS.get(words[1], width)
+                if width > limit:
+                    print(f"{where}: stage title {words[1]} is {width} columns, over {limit}")
+                    problems += 1
             if section.startswith("music/") and words[0] == "line" and len(words) > 2:
                 width = span(line.split(None, 2)[2])[1] + 1
                 limit = MUSIC_LINE_WIDTH

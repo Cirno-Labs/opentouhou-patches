@@ -1366,6 +1366,41 @@ line 3.6.1   \s\s\s\s\s\s\sinto Makai. I wonder if
 line 3.6.2   \s\s\s\s\s\s\sthere's more ahead...
 line 3.7.0   Yuki: Up ahead is...
 
+[main/ST00.STD]
+line 0 Materialization
+line 1 Dream Express
+line 2 Magic Square
+
+[main/ST01.STD]
+line 0 Border Space
+line 1 Dream Space-Time
+line 2 Spiritual Heaven
+
+[main/ST02.STD]
+line 0 Devil's World
+line 1 Romantic Children
+line 2 Plastic Mind
+
+[main/ST03.STD]
+line 0 Ice Dream
+line 1 Maple Wise
+line 2 Forbidden Magic
+
+[main/ST04.STD]
+line 0 Judgement Day
+line 1 the Last Judgement
+line 2 Doll of Misery
+
+[main/ST05.STD]
+line 0 Dream Battle
+line 1 World's End
+line 2 Infinite Being
+
+[main/ST06.STD]
+line 0 Open Sesame
+line 1 Alice in Wonderland
+line 2 the Grimoire of Alice
+
 [op/_ED00.TXT]
 line 0   Shinki: Heh heh heh...
 line 1   \s\s\s\s\s\s\s\sDid you really think that was enough to beat me?
