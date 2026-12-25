@@ -619,3 +619,215 @@ line 90    \sBut why is THIS a sacred treasure?
 line 91    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s......
 line 92    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...It's cute, though.
 line 93    \s- GOOD END 3   Congratulations!!
+
+[music.txt]
+line 0.0   No.1  <Eastern Wonderland ~ Pure Land>
+line 0.2   \s<FM version>
+line 0.3   \s\s\sThe title theme. It's rather long for
+line 0.4   \sa title theme: listen to all of it and
+line 0.5   \sthe demo play starts.
+line 0.6   \s\s\sBy the way, what part of it is even
+line 0.7   \sEastern?
+line 0.8   \s<MIDI version>
+line 0.9   \s\s\sThe MIDI version sounds even less
+line 0.10  \sEastern (lol). Honestly, the second
+line 0.11  \shalf sounds medieval, any way you hear.
+line 1.0   No.2  <Hakurei ~ Eastern Wind>
+line 1.2   \s<FM version>
+line 1.3   \s\s\sThe Stage 1 theme. It's heavy (in
+line 1.4   \smood). Stage 1 themes in shooters are
+line 1.5   \smostly upbeat, and this one is upbeat
+line 1.6   \stoo, but heavy. The story of this game
+line 1.7   \sis goofy, yet the music is heavy and
+line 1.8   \sthe enemy attacks are pretty hardcore.
+line 1.9   \s\s\sI like that mismatch.
+line 1.10  \s<MIDI version>
+line 1.11  \s\s\sThe main melody comes in quite
+line 1.12  \sflashily. In fact, Stages 1, 2 and 3
+line 1.13  \sall flow the same way (from quiet to
+line 1.14  \sflashy). That's because the composer
+line 1.15  \scan only write that kind of tu-mmph,
+line 1.16  \ser, I mean, because he likes that kind.
+line 1.17  \sI rewrote the melody of the second
+line 1.18  \shalf. How does it sound?
+line 2.0   No.3  <End of Daylight>
+line 2.2   \s<FM version>
+line 2.3   \s\s\sThe Stage 2 theme. I wrote this one
+line 2.4   \squite a while ago, so its feel seems
+line 2.5   \sdifferent from the others. I actually
+line 2.6   \simagined it for a dawn scene, but no
+line 2.7   \ssuch scene got done, so it plays at
+line 2.8   \snight. I meant it as the opposite of
+line 2.9   \sStage 1: day and night, light and dark,
+line 2.10  \sbut Stage 1's turned out too heavy. Mm~
+line 2.11  \s<MIDI version>
+line 2.12  \s\s\sIt's night, yet birds are singing...
+line 2.13  \sThis one really is a dawn piece after
+line 2.14  \sall. Strings lead again. Even for wild
+line 2.15  \stunes I rarely use the guitar. I'd love
+line 2.16  \sto go "gwiiiiin" with one, but I can't.
+delete 2.17
+line 3.0   No.4  <Illusory Dreamland>
+line 3.2   \s<FM version>
+line 3.3   \s\s\sWhere on earth is Illusory Dreamland?
+line 3.4   \sIt's definitely not outer space,
+line 3.5   \sapparently, but...
+line 3.6   \s<MIDI version>
+line 3.7   \s\s\sIt's much flashier than the FM one.
+line 3.8   \sFor the flow of the game, though, this
+line 3.9   \spiece works better dreamy...
+line 3.10  \sI do like putting hand claps in a drum
+line 3.11  \spattern. Yes.
+line 4.0   No.5  <Himorogi, Burning in Violet>
+line 4.2   \s<FM version>
+line 4.3   \s\s\sThe 'moe' in the Japanese title means
+line 4.4   \sburning, and has nothing to do with
+line 4.5   \s'moe', I think.
+line 4.6   \sThe groove is odd. In a word: weird.
+line 4.7   \s\s\sAaah, what part of this is Eastern~?
+line 4.8   \s<MIDI version>
+line 4.9   \s\s\sI did lots of things I couldn't do in
+line 4.10  \sthe FM version. Yes. I rewrote the
+line 4.11  \smelody of the first half. I love the
+line 4.12  \sbit just before the chorus in the MIDI
+line 4.13  \sone. Doesn't it build up nicely?
+line 5.0   No.6  <Eastern Wonderland ~ Wild Dance>
+line 5.2   \s<FM version>
+line 5.3   \s\s\sThe former title theme, now the very
+line 5.4   \sshort Stage 5 theme. It's actually the
+line 5.5   \sfirst piece I wrote with PMD, so it
+line 5.6   \sisn't great, but it's the only one in
+line 5.7   \san odd meter (or is it the only one?).
+line 5.8   \sStill, it's the one my ears know best.
+line 5.9   \s<MIDI version>
+line 5.10  \s\s\sA difficult birth. Yes. I did the FM
+line 5.11  \sversion eight months ago, and a piece
+line 5.12  \sthat old is set in my head, so writing
+line 5.13  \sa new bass line for it is hard.
+line 5.14  \sSo I redid it about three times.
+line 5.15  \s\s\sThe second half has a new melody, and
+line 5.16  \sit's pretty good, right? Right? (sweat)
+line 5.17  \sCome to think of it, it has few real
+line 5.18  \sinstrument sounds, so it feels gamey.
+line 6.0   No.7  <She's in a Temper!!>
+line 6.2   \s<FM version>
+line 6.3   \s\s\sThe Stage 1 boss theme. I wanted it
+line 6.4   \sto sound as weak as possible. I think
+line 6.5   \sthis one came out a bit Eastern.
+line 6.6   \s<MIDI version>
+line 6.7   \s\s\sThe intro is shorter. Why? The new
+line 6.8   \spart after the chorus, in my favourite
+line 6.9   \sstyle, turned out well, so I wanted the
+line 6.10  \sgame to reach it. The trouble is that
+line 6.11  \sthe Stage 1 boss dies far too fast.
+delete 6.12
+line 7.0   No.8  <Power of Darkness>
+line 7.2   \s<FM version>
+line 7.3   \s\s\sThe Stage 2 boss theme. I aimed for
+line 7.4   \scool, but it's short, huh.
+line 7.5   \s<MIDI version>
+line 7.6   \s\s\sShort phrases like this come to me
+line 7.7   \sby the dozen. Well, it's a boss theme,
+line 7.8   \sso short is fine, I guess.
+line 7.9   \s(The comment is short, too.)
+line 8.0   No.9  <Staking Your Life>
+line 8.2   \s<FM version>
+line 8.3   \s\s\sThe Stage 3 boss theme. The bosses
+line 8.4   \ssuddenly get tough here. But its loop
+line 8.5   \sis long: by the time the main melody
+line 8.6   \sends, the boss is usually dead.
+line 8.7   \s<MIDI version>
+line 8.8   \s\s\sFor once a guitar leads. Well, it's
+line 8.9   \sonly the guitar sound; the melody isn't
+line 8.10  \svery guitar-like.
+line 8.11  \s\s\sThis melody differs from the FM one.
+line 8.12  \sIt was easy to write (^^;.
+delete 8.13
+line 9.0   No.10 <Love-Colored Magic>
+line 9.2   \s<FM version>
+line 9.3   \s\s\sMarisa's theme. Anything goes: the
+line 9.4   \smightiest magic girl. I meant it to
+line 9.5   \ssound like anime, but however hard I
+line 9.6   \stried, I couldn't write a heroine tune
+line 9.7   \s(still practising), so I wrote a strong
+line 9.8   \switch-girl-like piece instead.
+line 9.9   \s\s\sIt feels a little Eastern, I think.
+line 9.10  \s<MIDI version>
+line 9.11  \s\s\sThis whole piece carries the image of
+line 9.12  \sa young girl. The intro is fleeting,
+line 9.13  \sthe melody is somehow peppy, the chorus
+line 9.14  \ssounds strong, and yet it all feels
+line 9.15  \sEastern. Not that it suits a shrine
+line 9.16  \smaiden. (Then again, none of them do.)
+delete 9.17
+line 10.0  No.11 <Complete Darkness>
+line 10.2  \s<FM version>
+line 10.3  \s\s\sMima's theme. I always keep some
+line 10.4  \srules for a final boss theme. Of
+line 10.5  \scourse: it's never light, it has a
+line 10.6  \smelody and isn't monotonous, it's
+line 10.7  \smysterious, and so on. Those are just
+line 10.8  \smy rules; others will see it otherwise.
+line 10.9  \s<MIDI version>
+line 10.10 \s\s\sThe tempo is all over the place. It
+line 10.11 \sspeeds up, slows down. But doesn't it
+line 10.12 \sfeel like the finale? The chaos, the
+line 10.13 \smurderously fast bass, a chorus of only
+line 10.14 \sstrings, piano and drums...
+line 10.15 \s\s\sBut the tempo drifts, somehow...
+delete 10.16
+delete 10.17
+delete 10.18
+line 11.0  No.12 <Forest of Tohno>
+line 11.2  \s<FM version>
+line 11.3  \s\s\sThe ending theme. A bit gloomy, even
+line 11.4  \sthough the ending isn't gloomy at all.
+line 11.5  \s<MIDI version>
+line 11.6  \s\s\sThis may be the piece that fits its
+line 11.7  \sscene the worst in the whole game. It's
+line 11.8  \snot that sad, but the ending isn't dark
+line 11.9  \sat all.
+line 12.0  No.13 <Folk Tale Wonderland>
+line 12.2  \s<FM version>
+line 12.3  \s\s\sThe staff roll theme. I meant to give
+line 12.4  \sthe staff roll a lively, rhythmic tune,
+line 12.5  \sbut... It's lively, yet a bit gloomy?
+line 12.6  \s<MIDI version>
+line 12.7  \s\s\sThis one alone uses nearly twice as
+line 12.8  \smany parts, so it sounds deep. Entirely
+line 12.9  \smy favourite style. Unlike the FM one,
+line 12.10 \sit doesn't just repeat the chorus but
+line 12.11 \sgoes back to the start.
+line 13.0  No.14 <Extra Love>
+line 13.2  \s<FM version>
+line 13.3  \s\s\sThe EXTRA STAGE theme. Have you heard
+line 13.4  \sthis one and the next yet? If not, do
+line 13.5  \syour best to clear with every type and
+line 13.6  \sno continues (Easy counts). As for the
+line 13.7  \stune itself... hmm. Mumble mumble...
+line 13.8  \s<MIDI version>
+line 13.9  \s\s\sA big upgrade on the FM one. The
+line 13.10 \selectric piano gives off a radio-like
+line 13.11 \sfeel, which is nice.
+line 13.12 \s\s\sI'm rather fond of this chorus in the
+line 13.13 \sMIDI one. Though in this stage, with
+line 13.14 \sall the bullets, you may be too busy to
+line 13.15 \snotice...
+delete 13.16
+delete 13.17
+line 14.0  No.15 <The Tank Girl's Dream>
+line 14.2  \s<FM version>
+line 14.3  \s\s\sA certain genius girl's theme. I did
+line 14.4  \sthe start cute on purpose, and the
+line 14.5  \ssecond half cool, I hope. It uses the
+line 14.6  \smelody of Extra Love. But unlike her
+line 14.7  \stune, this girl is... way too strong~
+line 14.8  \s(^^;
+line 14.9  \s<MIDI version>
+line 14.10 \s\s\sWhy does it sound sadder than the FM
+line 14.11 \sone? It repeats one phrase, with a long
+line 14.12 \sway to the loop. So it's too long to
+line 14.13 \shear in the game? No: this boss lasts
+line 14.14 \sa long time (she's tough), so you will
+line 14.15 \salways hear it to the end.
+delete 14.16
