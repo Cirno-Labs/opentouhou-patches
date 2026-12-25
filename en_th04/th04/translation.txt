@@ -1390,3 +1390,227 @@ line 48 \s\s\s\s\s\s\s\s---------------------------------------------
 line 49 \s\s\s\s\s\s\s\sGOOD END 4
 line 50 \s\s\s\s\s\s\s\sCongratulations!!
 line 51 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_music.txt]
+line 0.0   No.1 <Gensokyo ~ Lotus Land Story>
+line 0.2   \sSame as ever. Not that I mind
+line 0.3   \sanymore (^^;;
+line 0.4   \sWhat makes a tune sound Japanese,
+line 0.5   \sanyway? Hmm. I actually quite like
+line 0.6   \sthis piece itself, but...
+line 0.7   \sIt could hardly clash more with the
+line 0.8   \stitle picture (^^;;;
+line 0.9   \sThen again, maybe that (clashing
+line 0.10  \swith the picture) is this series'
+line 0.11  \scharm (^^;
+line 0.12  \s(No, it isn't)
+line 1.0   No.2 <Witching Dream>
+line 1.2   \sReimu's Stage 1 theme
+line 1.3   \sHmm. It came out sort of cool.
+line 1.4   \sA bit too gloomy, maybe, though.
+line 1.5   \sIn the second half there's a drum
+line 1.6   \spattern that sounds half desperate.
+line 1.7   \sJust a little desperate.
+line 1.9   \sHmm. Well, y'know.
+line 2.0   No.3 <Selene's light>
+line 2.2   \sMarisa's Stage 1 theme
+line 2.3   \sThis one's a cute tune, right?
+line 2.4   \sIs this what "sounds like a little
+line 2.5   \switch girl" means?
+line 2.6   \s(Hmm. I really don't think so)
+line 2.7   \sI always write music by the seat
+line 2.8   \sof my pants, so I never know what
+line 2.9   \sI'll end up with.
+line 2.10  \s
+line 2.11  \sI do think up a theme, at least...
+line 2.12  \s(By the way, this is a cute tune(^^;)
+line 3.0   No.4 <Decoration Battle>
+line 3.2   \sThe Stage 1 boss theme
+line 3.3   \sStage 1 boss music is hard.
+line 3.4   \sBoss music is usually heavy, but
+line 3.5   \sthe bosses in this game are mostly
+line 3.6   \scute-looking girls, so I give them
+line 3.7   \scool music.
+line 3.8   \sWhy is Stage 1 hard, you ask? Music
+line 3.9   \sthat's (only) cool is pretty easy
+line 3.10  \s(for me).
+line 3.11  \sBut if the Stage 1 boss gets a cool
+line 3.12  \stune, the later ones can't top it,
+line 3.13  \sso my pattern is to go quirky.
+line 3.14  \sThat's why it's tough.
+line 3.15  \sSo, how's this one? (^^;;
+line 4.0   No.5 <Break the Sabbath>
+line 4.2   \sStage 2 theme
+line 4.3   \sThis one resembles the pattern of
+line 4.4   \smy tunes from the last game.
+line 4.5   \sSlow simmer at first, then full
+line 4.6   \sboil, full boil (a mystery).
+line 4.7   \sIt took me no effort at all, so it
+line 4.8   \sleft little impression (^^;;
+line 5.0   No.6 <Scarlet Phoneme>
+line 5.2   \sKurumi's theme
+line 5.3   \sBoss themes are basically short.
+line 5.4   \sEven long ones might not get heard
+line 5.5   \sto the end (or is it just easier?
+line 5.6   \s(^^;
+line 5.7   \sI aimed for a tune that evokes a
+line 5.8   \sWestern devil as much as I could..?
+line 5.9   \sWell, it turned out nice (^^
+line 6.0   No.7 <Bad Apple!!>
+line 6.2   \sStage 3 theme
+line 6.3   \sThis one sounds like my old tunes.
+line 6.4   \sMy music keeps getting weirder, so
+line 6.5   \sI aimed for something as old-style
+line 6.6   \sas I could, but...
+line 6.7   \sSomething this light (?) is nice,
+line 6.8   \sright? Feels very Stage 3 (??)...
+line 7.0   No.8 <Perdition crisis>
+line 7.2   \sElly's theme
+line 7.3   \sI kind of like this one, actually.
+line 7.4   \sThe Stage 3 boss is a bit tough,
+line 7.5   \sand so is the music.
+line 7.6   \sSounds like a boss who seems strong
+line 7.7   \sbut you're sure to beat, right? (?)
+line 8.0   No.9 <Alice Maestera>
+line 8.2   \sStage 4 theme
+line 8.3   \sI pictured a cool Western mansion
+line 8.4   \sfor this one, and it ended up as
+line 8.5   \swho-knows-what (^^;
+line 8.6   \sStill, I think it has a slightly
+line 8.7   \sdifferent mood from the others...
+line 8.8   \s(Or maybe it's the same (^^;;;)
+line 9.0   No.10 <Capriccio>
+line 9.2   \sReimu's theme
+line 9.3   \sHmm. I actually rather like it.
+line 9.4   \sThe biggest problem: no one would
+line 9.5   \sever call it a shrine maiden tune(^^;
+line 9.6   \sBut in my heart, I think this is
+line 9.7   \sjust right for this game's mood.
+line 9.9   \sIt's oddly cute in tone, too.
+line 10.0  No.11 <Casket of Star>
+line 10.2  \sMarisa's theme
+line 10.3  \sA stranger tune than this would be
+line 10.4  \shard to come up with.
+line 10.5  \sThe intro has a bossy feel to it.
+line 10.6  \s
+line 10.7  \sKind of heavy, isn't it?
+line 10.8  \s(Is it, though? Hmm)
+line 11.0  No.12 <Lotus Love>
+line 11.2  \sStage 5 theme
+line 11.3  \sWhen I first wrote it, I thought,
+line 11.4  \s"What is this?" Now I'm used to it.
+line 11.5  \sOnce you get used to it, it's
+line 11.6  \spretty cool, and pretty nice. Pretty.
+line 11.8  \sThe stage is short, so in game the
+line 11.9  \stune only loops once. Poor thing.
+line 12.0  No.13 <Sleeping Terror>
+line 12.2  \sYuuka's theme 1
+line 12.3  \sI usually wing it, but for once I
+line 12.4  \swrote this one down after it was
+line 12.5  \smostly done (in my head).
+line 12.6  \sThe bass pattern is unusual for me.
+line 12.7  \sThough the 26K version has so few
+line 12.8  \svoices it didn't come out well (;_;
+delete 12.9
+line 13.0  No.14 <Dream Land>
+line 13.2  \sFinal stage theme
+line 13.3  \sThis one's short (^^;
+line 13.4  \sIt came out a little wistful (^^;;;
+line 13.5  \sWell, I think it works anyway.
+line 13.6  \sWell, y'know. Ugh.
+delete 13.7
+line 14.0  No.15 <Inanimate Dream>
+line 14.2  \sYuuka's theme 2
+line 14.3  \sThe final boss theme. This one
+line 14.4  \sfeels like a finale, right?
+line 14.5  \sI think it came out kind of cool.
+line 14.6  \sWhether Yuuka herself is cool is a
+line 14.7  \smystery. One of my favorites.
+line 15.0  No.16 <Inevitably Forbidden Game>
+line 15.2  \sExtra Stage theme
+line 15.4  \sI gave it a lighter feel (a lie)
+line 15.5  \sThe hook's really simple, so good.
+line 15.6  \s
+line 15.7  \sThough it does feel like "so this
+line 15.8  \sis my pattern after all, huh."
+line 15.10 \sI like tunes like this, but I wish
+line 15.11 \sI could write other moods too.
+line 16.0  No.17 <Icemilk Magic>
+line 16.2  \sMugetsu's theme
+line 16.4  \sThe theme of Mugetsu, the younger
+line 16.5  \ssister. For some reason she's
+line 16.6  \sdressed like a maid.
+line 16.7  \sThe tune's pretty cool, isn't it?
+line 16.8  \sShort, though (because it's short?)
+line 16.9  \s
+line 16.10 \sWell, it does sound like a
+line 16.11 \spretend maid, doesn't it?
+line 17.0  No.18 <Innocence>
+line 17.2  \sGengetsu's theme
+line 17.4  \sTheme of the worst, most fearsome
+line 17.5  \sboss: Gengetsu, the older sister.
+line 17.6  \sI wanted it as Western as I could
+line 17.7  \sget it, but...?
+line 17.8  \s
+line 17.9  \sI aimed to keep it as close to
+line 17.10 \sMugetsu's theme as possible.
+line 17.11 \s
+line 17.12 \sOr rather, I wanted a tune like
+line 17.13 \sa certain Dracula game's... (;_;
+line 18.0  No.19 <Days>
+line 18.2  \sBad ending theme
+line 18.3  \sHmm. A tune with no dreams and no
+line 18.4  \shope, huh. Me, who can barely write
+line 18.5  \sa cheerful tune anyway, writing a
+line 18.6  \sbad ending tune~. Even my happy
+line 18.7  \sending tunes sound like bad ends.
+line 19.0  No.20 <Peaceful>
+line 19.2  \sGood ending theme
+line 19.3  \sWell, what can I say, it sounds
+line 19.4  \speaceful. A little bright... maybe?
+line 20.0  No.21 <Arcadian Dream>
+line 20.2  \sStaff roll music
+line 20.3  \sStaff rolls should be cool after
+line 20.4  \sall (is that all you ever say (^^;)
+line 20.5  \sIt sounds incredibly simple, but
+line 20.6  \sactually, maybe it IS incredibly
+line 20.7  \ssimple. Then again, the staff is
+line 20.8  \sincredibly small, so the tune
+line 20.9  \sdoesn't need to be long (^^)
+line 20.10 \s
+line 20.11 \sSomehow it's no different from the
+line 20.12 \sboss tunes (^^;;;;
+line 21.0  No.22 <Dwellers in Fantasy>
+line 21.2  \sName registration music
+line 21.3  \sIt's supposed to be the game over
+line 21.4  \stheme too, though.
+line 21.6  \sHmm. Maybe a bit too intense.
+
+
+[op/_UDE.TXT]
+line 0  \s\s\sLucifer-Class Shooter
+line 1  \s\s\s\s\s\s\s\s\s\sDemigod
+line 2  \s\s\s\s\s\s\sLiving Legend
+line 3  \s\s\s\s\s\sUltimate Master
+line 4  \sShooter Mastery Licensed!!
+line 5  \s\s\sSuper-A-Class Shooter
+line 6  \s\s\s\s\s\sA-Class Shooter
+line 7  \s\s\s\s\sTop-Grade Shooter
+line 8  \s\s\s\s\sCertified Shooter
+line 9  \s\s\s\s\s\sGood at Shooters
+line 10 \s\s\s\s\s\s\s\sPretty Good
+line 11 \s\s\s\s\s\s\sA Little Good
+line 12 \s\s\s\s\s\s\s\sSo-So Player
+line 13 \s\s\s\s\s\sNot Quite There
+line 14 \s\s\s\sTry a Little Harder
+line 15 \s\s\s\s\s\s\sMight Be Rough
+line 16 \s\s\s\s\s\s\s\s\s\sNot Yet
+line 17 \s\s\s\s\s\s\sPretty Rough~
+line 18 \s\s\s\s\s\sKinda Washed Up
+line 19 \s\s\s\s\s\s\s\s\sWashed Up
+line 20 \s\s\s\s\sTotally Washed Up
+line 21 \sPlease Take This Seriously
+line 22 \s\s\s\s\s\sBeyond Recovery
+line 23 \s\s\sBetter Off Dead, Maybe
+line 24 \s\s\s\s\s\s\s\s\sUnratable
+line 25 \s\s\s\s\s\sNo Longer Human
