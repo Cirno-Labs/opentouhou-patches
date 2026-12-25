@@ -8,7 +8,9 @@
     th02_text.py check TRANSLATION GAME_DIR STRINGS_H
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H,
-        dialogue lines past a box's width and malformed image edits.
+        dialogue lines past a box's width, a ~ (the font draws an
+        overline), a % outside [strings], characters other than ASCII and
+        \uff5e, and malformed image edits.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -210,6 +212,12 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         slot = (section, words[1] if len(words) > 1 else "") in DIGIT_SLOTS
         if not line.replace("\u3000", "" if slot else "\u3000").replace("\uff5e", "").isascii():
             print(f"{where}: not printable ASCII")
+            problems += 1
+        if "~" in line:
+            print(f"{where}: ~ draws as an overline: write \uff5e")
+            problems += 1
+        if section != "strings" and "%" in line:
+            print(f"{where}: % outside [strings]")
             problems += 1
         if section == "strings":
             key, _, value = line.partition("=")
