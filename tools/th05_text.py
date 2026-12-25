@@ -1,0 +1,394 @@
+"""Lists th05's translatable text by translation key, and checks a translation.
+
+    th05_text.py dump GAME_DIR OUT_DIR
+        Writes one file per data file to OUT_DIR, each line "KEY<tab>text",
+        keyed the way the port's translator keys it
+        (src/th05/assets/translator/apply.h). OUT_DIR holds the game's own
+        text: keep it out of git.
+    th05_text.py check TRANSLATION GAME_DIR STRINGS_H
+        Reports sections and keys the port lacks, missing keys, and strings
+        whose printf conversions differ from the defaults in STRINGS_H.
+
+Nothing here holds game text; it is all read from the user's files.
+"""
+
+import pathlib
+import re
+import sys
+
+OPENING = "怪綺談1.DAT"
+GAME = "怪綺談2.DAT"
+MUSIC = "MUSIC.DAT"
+CHARACTERS = 4
+ENDINGS = 3
+MUSIC_TRACKS = (14, 18, 24, 28, 23)
+MUSIC_LINES = 10
+MUSIC_LINE_SIZE = 40
+VERDICT_ENTRIES = 35
+VERDICT_SIZE = 30
+
+
+def read_archive(path: pathlib.Path) -> dict[str, bytes]:
+    """Reads a rolling-key PF archive (src/pc98/zun/pf.c) into name -> bytes."""
+    data = path.read_bytes()
+    size = int.from_bytes(data[0:2], "little")
+    count = int.from_bytes(data[4:6], "little")
+    key = int.from_bytes(data[6:8], "little")
+    directory = bytearray(data[16:16 + size])
+    for i in range(size):
+        directory[i] ^= key
+        key = (key - directory[i]) & 0xFF
+    files = {}
+    for i in range(count):
+        record = directory[i * 32:(i + 1) * 32]
+        compressed = int.from_bytes(record[0:2], "little") == 0x9595
+        entry_key = record[2]
+        name = record[3:16].split(b"\0")[0].decode("cp932").lower()
+        packed = int.from_bytes(record[16:18], "little")
+        decoded = int.from_bytes(record[18:20], "little")
+        offset = int.from_bytes(record[20:24], "little")
+        out = bytearray()
+        previous = -1
+        at = offset
+        while at < offset + packed:
+            value = data[at] ^ entry_key
+            at += 1
+            out.append(value)
+            if compressed and value == previous and at < offset + packed:
+                out.extend([value] * (data[at] ^ entry_key))
+                at += 1
+            previous = value
+        files.setdefault(name, bytes(out[:decoded]))
+    return files
+
+
+def is_separator(value: int) -> bool:
+    return value <= 32 or value == 127
+
+
+class Cursor:
+    def __init__(self, data: bytes) -> None:
+        self.data = data
+        self.at = 0
+
+    def more(self) -> bool:
+        return self.at < len(self.data)
+
+    def peek(self) -> int:
+        return self.data[self.at] if self.more() else 0
+
+    def take(self) -> int:
+        value = self.data[self.at]
+        self.at += 1
+        return value
+
+    def number(self) -> str:
+        digits = ""
+        while len(digits) < 3 and 48 <= self.peek() <= 57:
+            digits += chr(self.take())
+        return digits
+
+    def name(self) -> str:
+        out = bytearray()
+        while self.more():
+            value = self.take()
+            if is_separator(value):
+                break
+            out.append(value)
+        return out.decode("cp932", "replace")
+
+
+def dump_dialogue(data: bytes, character: int) -> list[tuple[str, str]]:
+    """Keys one character's TX2 script "<character>.<box>.<line>"
+    (loaders/scripts.c, translator/dialogue.c)."""
+    first = int.from_bytes(data[character * 2:character * 2 + 2], "little")
+    end = int.from_bytes(data[character * 2 + 2:character * 2 + 4], "little")
+    units: list[tuple[str, str]] = []
+    box, line, in_box, open_span = -1, 0, False, False
+    pending = ""
+    at = first
+    while at < end:
+        c = data[at]
+        at += 1
+        kind, marker = "skip", ""
+        if c == 0xFF:
+            kind = "key" if in_box else "stop"
+            in_box = False
+        elif c in (0, 1):
+            marker = f"{{side{c}}}"
+        elif c in (2, 9, 10, 12):
+            value = data[at]
+            at += 1
+            names = {2: "face", 9: "wo", 10: "wi", 12: "ga"}
+            kind = "gaiji" if c == 12 else "other"
+            marker = f"{{{names[c]}{value}}}"
+        elif c in (3, 5):
+            name_end = data.index(0, at)
+            marker = f"{{{'load' if c == 3 else 'music'} {data[at:name_end].decode()}}}"
+            at = name_end + 1
+        elif c == 4:
+            marker = "{clear}"
+        elif c == 6:
+            marker = f"{{sprite{data[at + 4]}}}"
+            at += 5
+        elif c == 0x0B:
+            kind = "line"
+        elif c == 0x0D:
+            kind = "skip" if in_box else "box"
+            in_box = True
+        elif c == 0x0E:
+            kind = "wipe"
+        elif in_box:
+            kind = "text"
+            marker = data[at - 1:at + 1].decode("cp932", "replace")
+            at += 1
+        if open_span and kind in ("line", "box", "wipe", "key", "stop"):
+            open_span = False
+            line += 1
+        if kind == "box":
+            box += 1
+            line = 0
+            continue
+        if kind in ("text", "gaiji"):
+            if not open_span:
+                open_span = True
+                units.append((f"{character}.{box}.{line}", pending))
+                pending = ""
+            units[-1] = (units[-1][0], units[-1][1] + marker)
+        elif open_span:
+            units[-1] = (units[-1][0], units[-1][1] + marker)
+        else:
+            pending += marker
+    return units
+
+
+INLINE_GAIJI = {"t": 9, "h": 6, "?": 8}
+
+
+def dump_cutscene(data: bytes) -> list[tuple[str, str]]:
+    """Keys an ending by span number (loaders/cutscene.c, translator/cutscene.c)."""
+    cursor = Cursor(data)
+    units: list[tuple[str, str]] = []
+    open_span = False
+
+    def glyph(text: str) -> None:
+        nonlocal open_span
+        if not open_span:
+            open_span = True
+            units.append((str(len(units)), ""))
+        units[-1] = (units[-1][0], units[-1][1] + text)
+
+    while cursor.more():
+        value = cursor.take()
+        if is_separator(value):
+            continue
+        if value == 0x40:
+            sub = chr(cursor.peek()).lower()
+            if sub in INLINE_GAIJI:
+                cursor.take()
+                number = str(INLINE_GAIJI[sub])
+            elif sub == "!":
+                cursor.take()
+                number = "7"
+                if chr(cursor.peek()) in "!?":
+                    number = "10" if chr(cursor.take()) == "!" else "11"
+            else:
+                number = cursor.number() or "3"
+            glyph("{ga" + number + "}")
+            continue
+        if value != 0x5C:
+            glyph(bytes([value, cursor.take()]).decode("cp932", "replace"))
+            continue
+        op = chr(cursor.take()).lower()
+        sub = chr(cursor.peek()).lower()
+        if op == "$":
+            break
+        if op in "ns":
+            if sub == "-":
+                cursor.take()
+            else:
+                cursor.number()
+            open_span = False
+            continue
+        marker = op
+        if op == "c" and sub == "=":
+            cursor.take()
+            code = bytes([cursor.take(), cursor.take()]).decode("cp932", "replace")
+            cursor.take()
+            marker = "c=" + code + cursor.number()
+        elif op in "vwf" and sub in "piomk":
+            cursor.take()
+            if op == "w" and sub == "m" and chr(cursor.peek()) == "k":
+                cursor.take()
+            marker = op + sub + cursor.number()
+            if chr(cursor.peek()) == ",":
+                cursor.take()
+                marker += "," + cursor.number()
+        elif op in "pm" and sub in "=@-p,$*":
+            cursor.take()
+            marker = op + sub + (cursor.name() if sub == "," else "")
+        elif op == "=":
+            if sub == "=":
+                cursor.take()
+            marker = "=" + cursor.number()
+            if chr(cursor.peek()) == ",":
+                cursor.take()
+                marker += "," + cursor.number()
+        elif op in "cbvwtgke":
+            marker = op + cursor.number()
+        if open_span:
+            units[-1] = (units[-1][0], units[-1][1] + "{" + marker + "}")
+    return units
+
+
+def dump_music(data: bytes, tracks: int) -> list[tuple[str, str]]:
+    units = []
+    for track in range(tracks):
+        for line in range(MUSIC_LINES):
+            at = (track * MUSIC_LINES + line) * MUSIC_LINE_SIZE
+            raw = data[at:at + 38].split(b"\0")[0]
+            if raw and not (line != 0 and raw[:1] == b";"):
+                units.append((f"{track}.{line}", raw.decode("cp932", "replace")))
+    return units
+
+
+def dump_verdict(data: bytes) -> list[tuple[str, str]]:
+    units = []
+    for i in range(VERDICT_ENTRIES):
+        raw = data[i * VERDICT_SIZE:i * VERDICT_SIZE + 28].split(b"\0")[0]
+        units.append((str(i), raw.decode("cp932", "replace")))
+    return units
+
+
+def dialogue_paths() -> list[str]:
+    return [f"main/_DM0{stage}.TX2" for stage in (0, 1, 2, 3, 4, 5, 6, 8, 9)]
+
+
+def ending_paths() -> list[str]:
+    return [
+        f"op/_ED{e}{c}.TXT" for e in range(ENDINGS) for c in range(CHARACTERS)
+    ]
+
+
+def music_paths() -> list[str]:
+    return [f"music/_music{game}.txt" for game in range(len(MUSIC_TRACKS))]
+
+
+def all_units(game: pathlib.Path) -> dict[str, list[tuple[str, str]]]:
+    archives = {
+        "op": read_archive(game / OPENING),
+        "main": read_archive(game / GAME),
+        "music": read_archive(game / MUSIC),
+    }
+
+    def file(path: str) -> bytes:
+        prefix, name = path.split("/")
+        return archives[prefix][name.lower()]
+
+    units = {}
+    for path in dialogue_paths():
+        data = file(path)
+        units[path] = [
+            unit for c in range(CHARACTERS) for unit in dump_dialogue(data, c)
+        ]
+    for path in ending_paths():
+        units[path] = dump_cutscene(file(path))
+    for path, tracks in zip(music_paths(), MUSIC_TRACKS):
+        units[path] = dump_music(file(path), tracks)
+    units["op/_UDE.TXT"] = dump_verdict(file("op/_UDE.TXT"))
+    return units
+
+
+def read_strings(header: pathlib.Path) -> dict[str, str]:
+    source = header.read_text(encoding="utf-8").replace("\\\n", "\n")
+    pattern = r'STRING\(\s*([A-Z0-9_]+)\s*,((?:\s*"(?:[^"\\]|\\.)*")+)\s*\)'
+    return {
+        match.group(1): "".join(re.findall(r'"((?:[^"\\]|\\.)*)"', match.group(2)))
+        for match in re.finditer(pattern, source)
+    }
+
+
+def conversions(text: str) -> list[str]:
+    return re.findall(r"%[-+ #0]*\d*(?:\.\d+)?[hlLzjt]*[diouxXeEfgGcspn%]", text)
+
+
+def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -> int:
+    units = all_units(game)
+    keys = {path.lower(): {key for key, _ in found} for path, found in units.items()}
+    for path, tracks in zip(music_paths(), MUSIC_TRACKS):
+        keys[path] |= {
+            f"{track}.{line}" for track in range(tracks) for line in range(MUSIC_LINES)
+        }
+    strings = read_strings(header)
+    problems = 0
+    seen_strings: set[str] = set()
+    used: dict[str, set[str]] = {}
+    section = None
+    for number, raw in enumerate(translation.read_text(encoding="utf-8").splitlines(), 1):
+        line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
+        if not line.strip():
+            continue
+        where = f"{translation.name}:{number}"
+        if line.startswith("["):
+            section = line.strip("[]").replace("\\", "/").lower()
+            if section != "strings" and section not in keys:
+                print(f"{where}: unknown section [{section}]")
+                problems += 1
+            continue
+        if line[0] in " \t" or line.split()[0] in ("game", "language"):
+            continue
+        if section == "strings":
+            key, _, text = line.partition("=")
+            key = key.strip()
+            if key not in strings:
+                print(f"{where}: unknown string {key}")
+                problems += 1
+            elif key in seen_strings:
+                print(f"{where}: string {key} given twice")
+                problems += 1
+            elif conversions(text) != conversions(strings[key]):
+                print(f"{where}: {key} changes its conversions")
+                problems += 1
+            seen_strings.add(key)
+            continue
+        words = line.split()
+        if section in keys and words[0] in ("line", "delete", "before", "after"):
+            if len(words) < 2 or words[1] not in keys[section]:
+                print(f"{where}: [{section}] has no key {words[1:2]}")
+                problems += 1
+            used.setdefault(section, set()).add(words[1])
+        elif section in keys:
+            print(f"{where}: not an edit: {words[0]}")
+            problems += 1
+    for key in strings:
+        if key not in seen_strings:
+            print(f"missing string {key}")
+            problems += 1
+    for path, found in units.items():
+        missing = [key for key, _ in found if key not in used.get(path.lower(), set())]
+        if missing:
+            print(f"[{path}] leaves {len(missing)} units: {' '.join(missing[:8])}")
+            problems += 1
+    print(f"{problems} problems")
+    return 1 if problems else 0
+
+
+def main() -> int:
+    if len(sys.argv) == 4 and sys.argv[1] == "dump":
+        out = pathlib.Path(sys.argv[3])
+        out.mkdir(parents=True, exist_ok=True)
+        for path, found in all_units(pathlib.Path(sys.argv[2])).items():
+            name = path.replace("/", "_")
+            lines = [f"{key}\t{text}\n" for key, text in found]
+            (out / name).write_text("".join(lines), encoding="utf-8")
+            print(f"{path}: {len(found)} units")
+        return 0
+    if len(sys.argv) == 5 and sys.argv[1] == "check":
+        paths = [pathlib.Path(arg) for arg in sys.argv[2:]]
+        return check(*paths)
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
