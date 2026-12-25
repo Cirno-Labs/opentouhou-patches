@@ -84,11 +84,12 @@ def toml_file(header: str, tables: dict[str, dict[str, str | int | bool]]) -> st
     """Returns a TOML file: a comment of header, the keys of table "" at the
     top, then each other table under its [header]. Keys are written as
     they are, so a dotted key such as "rows.2" stays dotted and a key of
-    one part with dots must come from toml_key. Values are strings,
-    integers or booleans."""
+    one part with dots must come from toml_key. The = of a table's keys
+    line up. Values are strings, integers or booleans."""
     blocks = [f"# {header}"]
     for name, table in tables.items():
         lines = [f"[{toml_key(name)}]"] if name else []
+        width = max((len(key) for key in table), default=0)
         for key, value in table.items():
             if isinstance(value, bool):
                 written = "true" if value else "false"
@@ -96,7 +97,7 @@ def toml_file(header: str, tables: dict[str, dict[str, str | int | bool]]) -> st
                 written = str(value)
             else:
                 written = toml_string(value)
-            lines.append(f"{key} = {written}")
+            lines.append(f"{key.ljust(width)} = {written}")
         if lines:
             blocks.append("\n".join(lines))
     return "\n\n".join(blocks) + "\n"
