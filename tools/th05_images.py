@@ -84,7 +84,7 @@ def outlined(
 
 
 def title_logo(image: Image.Image, top: int, seed: int) -> None:
-    """The 東方怪綺談 logo of the title and music room: Touhou Kaikidan."""
+    """The Touhou Kaikidan logo of the title and music room."""
     pen = ImageDraw.Draw(image)
     pen.fontmode = "1"
     box = (24, top, 616, top + 152)
@@ -271,7 +271,7 @@ def ringed(image: Image.Image, mask: Image.Image, rings: list[tuple[int, int, in
 
 
 def eye() -> Image.Image:
-    """The 東方怪綺談 logo over the game's start: its kanji band, rows 36-87."""
+    """The Touhou Kaikidan logo over the game's start: its kanji band, rows 36-87."""
     image = Image.new("RGBA", (288, 52), EYE[1] + (255,))
     pen = ImageDraw.Draw(image)
     scribbles(pen, image.size, 130, "EYE")
@@ -279,7 +279,7 @@ def eye() -> Image.Image:
     ink = ImageDraw.Draw(mask)
     ink.fontmode = "1"
     # A small "Touhou" and a large "Kaikidan" on one baseline, as the
-    # logo sets 東方 smaller than 怪綺談.
+    # original sets its first two characters smaller than the rest.
     small, large = font(SERIF_BOLD, 25), font(SERIF_BOLD, 40)
     left = (image.width - ink.textlength("Touhou", font=small) - 5 - ink.textlength("Kaikidan", font=large)) / 2
     baseline = 41
@@ -387,7 +387,7 @@ def pixel_word(text: str, width: int) -> Image.Image:
 
 
 # The Japanese gaiji of ZUN.COM: first cell, English. The HUD shows
-# Reimu's labels in kanji (霊撃 霊夢 霊力); they become the others' labels.
+# Reimu's labels in kanji (for bomb, player and power); they become the others' labels.
 GAIJI = {
     0x70: "Pt", 0x71: "Dr", 0x72: "Gr",
     0xDA: "Bomb", 0xDC: "Player", 0xDE: "Power",
@@ -405,6 +405,124 @@ def gaiji() -> dict[str, Image.Image]:
     }
 
 
+# The ending pictures hold four 320x200 frames each. Three frames carry
+# handwritten lines; each patch is a box of our own background, drawn by
+# palette index, with our own handwriting over it. The ExED pictures hold
+# the same frames in sepia, where indices 14 and 15 read as 12 and 13.
+ENDING = STAFF
+EXENDING = [
+    (128, 80, 16), (64, 16, 0), (112, 64, 0), (160, 112, 0),
+    (96, 64, 0), (192, 128, 16), (96, 64, 0), (176, 96, 0),
+    (96, 16, 0), (208, 128, 0), (144, 80, 0), (192, 144, 16),
+    (192, 96, 48), (224, 176, 80), (0, 0, 0), (240, 240, 240),
+]
+SEPIA = {14: 12, 15: 13}
+HAND = FONTS / "TTF/Comic.TTF"
+NOTE = FONTS / "TTF/DejaVuSans.ttf"
+
+
+def handwriting(pen: ImageDraw.ImageDraw, x: int, top: int, text: str, size: int, ink: int, thick: int) -> None:
+    """Writes TEXT in thin unsmoothed strokes, ending in a hand-drawn note."""
+    pen.fontmode = "1"
+    hand = font(HAND, size)
+    note = font(NOTE, size)
+    width = int(pen.textlength(text, font=hand))
+    for dx in range(thick):
+        for dy in range(thick):
+            pen.text((x + dx, top + dy), text, font=hand, fill=ink)
+            pen.text((x + width + size // 3 + dx, top + dy), "\u266a", font=note, fill=ink)
+
+
+def training_note(seed: str) -> Image.Image:
+    """ED02's top right: a red line over a pale yellow dither, x 322-451, rows 21-47."""
+    rng = random.Random(seed)
+    box = Image.new("L", (130, 27), 15)
+    pen = ImageDraw.Draw(box)
+    for y in range(0, box.height, 2):
+        top = 21 + y
+        # Every fourth pixel, shifting by two each row; runs of every second
+        # pixel grow common further down, as the yellow deepens.
+        dense = 0.0 if top < 33 else 0.3 if top < 41 else 0.75
+        x = 0
+        while x < box.width:
+            run = rng.randrange(4, 16)
+            step = 2 if rng.random() < dense else 4
+            for px in range(x, min(x + run, box.width)):
+                if (px + 322 + (top // 2 % 2) * 2 + 1) % step == 0:
+                    box.putpixel((px, y), 11)
+            x += run
+    handwriting(pen, 3, 3, "I hate training", 15, 7, 1)
+    return box
+
+
+def torii_ground(box: tuple[int, int, int, int], seed: str) -> Image.Image:
+    """Dark grass with the torii's legs, in frame coordinates."""
+    rng = random.Random(seed)
+    x0, y0, x1, y1 = box
+    image = Image.new("L", (x1 - x0, y1 - y0), 4)
+    for y in range(y0, y1):
+        # Light speckles thin out below the torii's crossbar.
+        share = max(0.0, 0.14 - 0.007 * (y - 148))
+        for x in range(x0, x1):
+            if rng.random() < share:
+                image.putpixel((x - x0, y - y0), 5)
+        # The left leg leans left: a lit edge, red, a dark rim.
+        left = round(126 - (y - 157) * 0.36)
+        for i, index in enumerate([7, 6, 6, 6, 6, 1]):
+            image.putpixel((left + i - x0, y - y0), index)
+        # The right leg leans right; its shadow widens downwards.
+        right = round(192 + (y - 154) * 0.27)
+        reds = max(0, min(5, round(5 - (y - 154) / 7)))
+        for i in range(6):
+            image.putpixel((right + i - x0, y - y0), 6 if i < reds else 1)
+    return image
+
+
+def moon_sky(box: tuple[int, int, int, int], seed: str) -> Image.Image:
+    """The lower rim of the crescent moon over purple noise, in frame coordinates."""
+    rng = random.Random(seed)
+    x0, y0, x1, y1 = box
+    image = Image.new("L", (x1 - x0, y1 - y0), 1)
+    for y in range(y0, y1):
+        purple = min(0.9, 0.6 + 0.005 * (y - 112))
+        for x in range(x0, x1):
+            inside = (x - 95.5) ** 2 + (y - 57.6) ** 2
+            if inside < 89.5 ** 2:
+                index = 15
+            elif inside < 90.6 ** 2:
+                index = rng.choice([15, 12, 7, 2])
+            else:
+                index = 2 if rng.random() < purple else 1
+            image.putpixel((x - x0, y - y0), index)
+    return image
+
+
+def ending_patches() -> dict[str, Image.Image]:
+    """The handwritten lines of ED02-04, in both palettes."""
+    patches = {}
+    note = training_note("ED02")
+    ground = torii_ground((40, 152, 300, 194), "ED02B")
+    pen = ImageDraw.Draw(ground)
+    handwriting(pen, 10, 8, "Waaah, I'll do my best~", 19, 15, 1)
+    patches["ED02"] = note
+    patches["ED02_2"] = ground
+    ground = torii_ground((40, 146, 300, 184), "ED03")
+    pen = ImageDraw.Draw(ground)
+    handwriting(pen, 24, 5, "I said no already~", 24, 7, 1)
+    patches["ED03"] = ground
+    sky = moon_sky((96, 114, 314, 170), "ED04")
+    pen = ImageDraw.Draw(sky)
+    handwriting(pen, 4, 14, "What's with you~", 22, 9, 1)
+    patches["ED04"] = sky
+    images = {}
+    for name, indices in patches.items():
+        for prefix, palette, remap in [("", ENDING, {}), ("EX", EXENDING, SEPIA)]:
+            image = indices.point(lambda i: remap.get(i, i)).convert("P")
+            image.putpalette([c for rgb in palette for c in rgb])
+            images[prefix + name] = image.convert("RGB")
+    return images
+
+
 # Groups of PNGs, by the name given on the command line.
 PICTURES = {
     "OP1": lambda: {"OP1": op1()},
@@ -413,6 +531,7 @@ PICTURES = {
     "EYE": lambda: {"EYE": eye()},
     "STF": staff_cards,
     "GAIJI": gaiji,
+    "ED": ending_patches,
 }
 
 
