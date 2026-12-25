@@ -151,7 +151,7 @@ line 69  Reimu:  If I get a wish out of it, then OK～
 line 70  Yumemi: Well then, Chiyuri. Do your best～
 line 71  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
 line 72  Chiyuri: Wait, by any chance...
-line 73  Yumemi: I'm telling you to fight that girl!?
+line 73  Yumemi: What else? I'm telling you to go fight her!
 line 74  Chiyuri: Aaagh, I knew it～～～
 line 75  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 76  Yumemi: Stop grumbling and go fight her already!!
@@ -260,7 +260,7 @@ line 61  Marisa: Doesn't "semi-permanently" just mean longer than\n\s\s\s\s\s\s\
 line 62  Reimu:  True. Then maybe she has some kind of battery that\n\s\s\s\s\s\s\s\scan't be replaced.
 line 63  Marisa: Who knows～. Maybe she sucks out your life force\n\s\s\s\s\s\s\s\snight after night, Reimu～.
 line 64  Reimu:  Eww, don't scare me～. Jeez.
-line 65  Ruukoto: ～～
+line 65  Ruukoto: La～ la～
 line 66  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 
 # x's story.
@@ -313,7 +313,7 @@ line 44  \s\s\s\s\s\s\s\s...Basically, how to put it, this body is only a\n\s\s\
 line 45  Yumemi: So, a wandering ghost of the dead?
 line 46  Mima:   Not "ghost of the dead", come on.
 line 47  Yumemi: An evil spirit?
-line 48  Mima:   !? I'm leaving!
+line 48  Mima:   That's it, I'm leaving!
 line 49  Yumemi: Wait～, I'm sorry, my bad.
 line 50  \s\s\s\s\s\s\s\sI want to study your power. I'll research magic\n\s\s\s\s\s\s\s\sthoroughly and get my revenge on the academic\n\s\s\s\s\s\s\s\ssociety!
 line 51  Mima:   The academic society?
@@ -336,7 +336,7 @@ line 65  Mima:   Heh, if it's just a fight, I'd love one.
 line 66  Yumemi: OK then. Well, do your best, Chiyuri.
 line 67  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
 line 68  Chiyuri: Wait, by any chance...
-line 69  Yumemi: I'm telling you to go fight her!?
+line 69  Yumemi: What else? I'm telling you to go fight her!
 line 70  Chiyuri: Aaagh, I knew it～～～
 line 71  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 72  Yumemi: Stop grumbling and go fight her already!!
@@ -492,7 +492,7 @@ line 64  Marisa: OK, OK, so you want to test me～
 line 65  Yumemi: Well then, Chiyuri. Do your best～
 line 66  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
 line 67  Chiyuri: Wait, by any chance...
-line 68  Yumemi: I'm telling you to fight that girl!?
+line 68  Yumemi: What else? I'm telling you to go fight her!
 line 69  Chiyuri: Aaagh, I knew it～～～
 line 70  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 71  Yumemi: Stop grumbling and go fight her already!!
@@ -599,7 +599,7 @@ line 13  Ellen:  What's that?
 line 14  \s\s\s\s\s\s\s\s...Could it be dangerous? Then... hiyaaah!
 line 15  ??:     Waaah! Cut it out!
 line 16  ??:     What do you think you're doing, all of a sudden?
-line 17  ??:     A-Anyway, you're coming with us.
+line 17  ??:     Well, anyway, you're coming with us.
 line 18  Ellen:  Hey, hey, wait～
 line 19  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
 line 20  ??:     Who told you to welcome her like THAT?!
@@ -642,7 +642,7 @@ line 56  \s\s\s\s\s\s\s\sThat way I can study magic, too...～
 line 57  Yumemi: Well then, Chiyuri. Do your best～
 line 58  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
 line 59  Chiyuri: Wait, by any chance, you mean me...
-line 60  Yumemi: I'm telling you to fight that girl!?
+line 60  Yumemi: What else? I'm telling you to go fight her!
 line 61  Chiyuri: Aaagh, I knew it～～～
 line 62  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 63  Yumemi: Stop grumbling and go fight her already!!
@@ -794,7 +794,7 @@ line 56  Yumemi: And you're fine with that!?
 line 57  Yumemi: Well then, Chiyuri. Do your best～
 line 58  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
 line 59  Chiyuri: Wait, by any chance...
-line 60  Yumemi: I'm telling you to fight that girl!?
+line 60  Yumemi: What else? I'm telling you to go fight her!
 line 61  Chiyuri: Aaagh, I knew it～～～
 line 62  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 63  Yumemi: Stop grumbling and go fight her already!!
@@ -853,14 +853,14 @@ line 16  Kotohime: It seems you really did come from another world.
 line 17  Yumemi: What are you getting at?
 line 18  Kotohime: I'm the police of this world. I came disguised as\n\s\s\s\s\s\s\s\s\s\san ordinary person to investigate you.
 line 19  Yumemi: You don't look much like an ordinary person.
-line 20  Kotohime: ...Well, there were some shady people around.
+line 20  Kotohime: ...Though you two certainly looked shady.
 line 21  Yumemi: Who are you calling shady?
 line 22  Kotohime: People from another world are outside my\n\s\s\s\s\s\s\s\s\s\sjurisdiction.
 line 23  Yumemi: Well, um.
 line 24  Kotohime: Anyway, kindly leave this world at once.
 line 25  Yumemi: What's with that attitude?! I said I'd grant your\n\s\s\s\s\s\s\s\swish!
 line 26  Kotohime: You can't do anything much anyway.
-line 27  Yumemi: Don't underestimate our science!? We could blow the\n\s\s\s\s\s\s\s\swhole earth away if we wanted!
+line 27  Yumemi: Don't underestimate our science! We could blow the\n\s\s\s\s\s\s\s\swhole earth away if we wanted!
 line 28  Kotohime: Then go ahead～
 line 29  Yumemi: Well, um. That was just a figure of speech.
 line 30  Kotohime: Just kidding. Well, since you offered, I'll take\n\s\s\s\s\s\s\s\s\s\sthat wish.
@@ -870,11 +870,11 @@ line 33  Kotohime: Well, um.
 line 34  Yumemi: All right, we'll be sure to deliver the shrine\n\s\s\s\s\s\s\s\smaiden.
 line 35  Yumemi: Well then, let's meet again someday.
 line 36  \s\s\s\s\s\s\s\sSome time later.....
-line 37  Kotohime: ............ I was only saying it, though.
+line 37  Kotohime: ............ I didn't actually mean it, though.
 line 38  Reimu:  Hey, you, what kind of wish did you make?!
 line 39  \s\s\s\s\s\s\s\sI didn't do anything～～
 line 40  Kotohime: Well, there aren't many criminals around here, so\n\s\s\s\s\s\s\s\s\s\sI've got spare cells. I'll just keep you for now.
-line 41  Reimu:  Hey, hey, hey, let me out already!?
+line 41  Reimu:  Hey, hey, hey, let me out already!
 line 42  Kotohime: Sure, once I get bored～
 line 43  Reimu:  What did I ever do～～～～
 line 44  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
@@ -950,7 +950,7 @@ line 65  \s\s\s\s\s\s\s\sYou can't even use magic, so it'll be easy.
 line 66  Yumemi: Well then, Chiyuri. Do your best～
 line 67  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
 line 68  Chiyuri: Wait, by any chance, you mean me...
-line 69  Yumemi: I'm telling you to fight that girl!?
+line 69  Yumemi: What else? I'm telling you to go fight her!
 line 70  Chiyuri: Aaagh, I knew it～～～
 line 71  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 72  Yumemi: Stop grumbling and go fight her already!!
@@ -1096,7 +1096,7 @@ line 60  \s\s\s\s\s\s\s\sI'd love to see a power that isn't magic.
 line 61  Yumemi: Well then, Chiyuri. Do your best～
 line 62  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
 line 63  Chiyuri: Wait, by any chance, you mean me...
-line 64  Yumemi: I'm telling you to fight that person!?
+line 64  Yumemi: What else? I'm telling you to go fight her!
 line 65  Chiyuri: Aaagh, I knew it～～～
 line 66  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
 line 67  Yumemi: Stop grumbling and go fight her already!!
@@ -1129,7 +1129,7 @@ line 18  Yumemi: Well, fine. Let's have a match. If you win, I'll\n\s\s\s\s\s\s\
 line 19  Yumemi: Not that saying no would do you any good.
 line 20  Rikako: I won't lose anyway! Here I come!
 line 21  Yumemi: Wait a moment. I'll go change into my battle\n\s\s\s\s\s\s\s\sclothes.
-line 22  Rikako: What's that supposed to be?
+line 22  Rikako: What is that all about?
 line 23  Yumemi: All right, let's do this.
 line 24  Chiyuri: She just threw on a cape.....
 line 25  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sWHACK!!
@@ -1221,12 +1221,12 @@ line 5  Chiyuri: Why!?
 line 6  Yumemi: By fighting you, I can study it.
 line 7  \s\s\s\s\s\s\s\sCome on, hurry!
 line 8  Chiyuri: Pushy, aren't ya.
-line 9  Yumemi: You're Chiyuri, so it's not fair. You can do\n\s\s\s\s\s\s\s\ssomething I can't.
+line 9  Yumemi: You're just Chiyuri! It's not fair that you can do\n\s\s\s\s\s\s\s\ssomething I can't.
 line 10  \s\s\s\s\s\s\s\sSo I want at least a way to handle magic power too!
 line 11  Chiyuri: I can't do it, y'know.
 line 12  Yumemi: Not you!! Ugh, this is so confusing.
-line 13  Chiyuri: Well, I don't mind fighting ya.
-line 14  Yumemi: Somehow it makes me mad when Chiyuri talks to me\n\s\s\s\s\s\s\s\slike that!?
+line 13  Chiyuri: Well, I don't mind fighting you, lady.
+line 14  Yumemi: Somehow it ticks me off when a Chiyuri calls me\n\s\s\s\s\s\s\s\s"lady"!
 line 15  \s\s\s\s\s\s\s\sAnyway, here I come!
 
 [@07ED.TXT]
@@ -1288,11 +1288,11 @@ line 23  Yumemi: How many times did I tell you not to mess with it!!
 line 24  \s\s\s\s\s\s\s\sThanks to you, the ship's coordinates are a bit\n\s\s\s\s\s\s\s\soff!
 line 25  \s\s\s\s\s\s\s\sWhat am I supposed to do with another me?
 line 26  Chiyuri: Eek～, b-but with two of you, the research'll go\n\s\s\s\s\s\s\s\s\stwice as fast!
-line 27  Yumemi: But it's causing an energy imbalance!?
+line 27  Yumemi: But it's causing an energy imbalance!
 line 28  \s\s\s\s\s\s\s\sAt this rate, we'll be criminals in our own world!
 line 29  Chiyuri: U-Um, so which one's the real Professor?
-line 30  Yumemi x2: Both of us!?
-line 31  Yumemi: I'll deal with myself somehow, but first, Chiyuri\n\s\s\s\s\s\s\s\sneeds a punishment!?
+line 30  Yumemi x2: Both of us!
+line 31  Yumemi: I'll deal with myself somehow, but first, Chiyuri\n\s\s\s\s\s\s\s\sneeds to be punished!
 line 32  Chiyuri: Eeek～
 
 [@08DM1.TXT]
@@ -1305,7 +1305,7 @@ line 5  \s\s\s\s\s\s\s\sI am a professor, after all.
 line 6  Yumemi: Same here.
 line 7  Yumemi: Getting rid of yourself isn't a crime, right?
 line 8  Yumemi: Right.
-line 9  Yumemi x2: Which means...!?
+line 9  Yumemi x2: Which means...!
 line 10  Yumemi x2: If I beat you, everything works out～ ....
 line 11  Yumemi: Prepare yourself!!
 line 12  Yumemi: Disappear～!!
@@ -1511,7 +1511,7 @@ line 7.9  \s\ssongs. This one's like that too... For
 line 7.10  \s\sthis character, something cuter
 line 7.11  \s\swould've been fine...
 line 7.12
-line 7.13  \s\s\s\sAaah, every song ends up half-baked～
+line 7.13  \s\s\s\sAaah, every song is half-baked～
 line 7.14  \s\s(It's cool, but it also sounds girlish
 line 7.15  \s\s(the tones)) Well, that's fine. I seem
 line 7.16  \s\sto like it that way.
@@ -1800,7 +1800,7 @@ line 6.2
 line 7.0  Mima: What was that? Those feeble attacks.
 line 7.1
 line 7.2
-line 8.0  Mima: Those weren't attacks I couldn't dodge.
+line 8.0  Mima: Nothing I couldn't dodge.
 line 8.1
 line 8.2
 line 9.0  Mima: Heh heh, I've beaten everyone but Reimu.
@@ -1969,7 +1969,7 @@ line 4.2
 line 5.0  Rikako: You did well.
 line 5.1
 line 5.2
-line 6.0  Rikako: You... are both of you real?
+line 6.0  Rikako: You... could we both be real?
 line 6.1
 line 6.2
 line 7.0  Rikako: Fake magic, after all.
