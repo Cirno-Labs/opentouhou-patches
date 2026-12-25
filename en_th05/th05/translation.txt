@@ -2666,3 +2666,15 @@ image images/SL02_SHOT_2.png 110 103
 image images/SL03_NAME.png 1 27
 image images/SL03_TITLE.png 1 53
 image images/SL03_SHOT.png 1 91
+
+[op/stf00.cdg]
+image images/STF00.png
+
+[op/stf04.cdg]
+image images/STF04.png
+
+[op/stf07.cdg]
+image images/STF07.png
+
+[op/stf08.cdg]
+image images/STF08.png

@@ -290,12 +290,64 @@ def eye() -> Image.Image:
     return image
 
 
+# The staff roll's palette (op/edbk0.pi), by index; SELECT's but for color 0.
+STAFF = [(96, 160, 96)] + SELECT[1:]
+
+
+def staff_card(size: tuple[int, int], runs: list[tuple[str, int, int, int]], seed: str) -> Image.Image:
+    """A staff roll card: black, its text white with a cream edge, a peach
+    and yellow ring and an outer ring of red and blue dots. Each run is
+    (text, font size, x, baseline); x -1 follows the previous run."""
+    image = Image.new("RGBA", size, STAFF[1] + (255,))
+    mask = Image.new("L", size)
+    ink = ImageDraw.Draw(mask)
+    ink.fontmode = "1"
+    x = 0
+    for text, points, left, baseline in runs:
+        face = font(SERIF_BOLD, points)
+        x = x if left < 0 else left
+        ink.text((x, baseline), text, font=face, fill=255, anchor="ls")
+        x += ink.textlength(text, font=face)
+    near = mask.filter(ImageFilter.MaxFilter(3))
+    far = mask.filter(ImageFilter.MaxFilter(5))
+    core = mask.filter(ImageFilter.MinFilter(3))
+    rng = random.Random(seed)
+    for y in range(size[1]):
+        for x in range(size[0]):
+            if core.getpixel((x, y)):
+                color = 15
+            elif mask.getpixel((x, y)):
+                color = 13
+            elif near.getpixel((x, y)):
+                color = 11 if rng.random() < 0.25 else 12
+            elif far.getpixel((x, y)):
+                color = 7 if (x + y) % 2 else 8
+            else:
+                continue
+            image.putpixel((x, y), STAFF[color] + (255,))
+    return image
+
+
+def staff_cards() -> dict[str, Image.Image]:
+    return {
+        "STF00": staff_card((256, 48), [("Touhou", 28, 2, 38), (" Kaikidan", 38, -1, 38)], "STF00"),
+        "STF04": staff_card((320, 48), [("ZUN", 44, 10, 37), (" (Junya Ota)", 32, -1, 37)], "STF04"),
+        "STF07": staff_card((320, 64), [
+            ("Tokyo Denki University", 28, 6, 28), ("Amusement Makers", 28, 76, 58),
+        ], "STF07"),
+        "STF08": staff_card((352, 80), [
+            ("P.M.D provided by", 36, 6, 32), ("M.Kajihara (KAJA)", 35, 26, 70),
+        ], "STF08"),
+    }
+
+
 # Groups of PNGs, by the name given on the command line.
 PICTURES = {
     "OP1": lambda: {"OP1": op1()},
     "MS": lambda: {"MS": ms()},
     "SL": portrait_labels,
     "EYE": lambda: {"EYE": eye()},
+    "STF": staff_cards,
 }
 
 
