@@ -1614,3 +1614,107 @@ line 22 \s\s\s\s\s\sBeyond Recovery
 line 23 \s\s\sBetter Off Dead, Maybe
 line 24 \s\s\s\s\s\s\s\s\sUnratable
 line 25 \s\s\s\s\s\sNo Longer Human
+
+# The pictures, drawn by tools/th04_images.py.
+
+[op/OP1.PI]
+image images/OP1.png
+
+[op/OP0B.PI]
+image images/OP0B.png
+
+[op/OP1B.PI]
+image images/OP1B.png
+
+[op/OP2B.PI]
+image images/OP2B.png
+
+[op/OP3B.PI]
+image images/OP3B.png
+
+[op/OP4B.PI]
+image images/OP4B.png
+
+[op/OP5B.PI]
+image images/OP5B.png
+
+[op/MS.PI]
+image images/MS.png
+
+[main/EYE0.CDG]
+image images/EYE0.png
+
+[main/EYE1.CDG]
+image images/EYE1.png
+
+[main/EYE2.CDG]
+image images/EYE2.png
+
+[main/EYE3.CDG]
+image images/EYE3.png
+
+[main/EYE4.CDG]
+image images/EYE4.png
+
+[main/GAMEFT.BFT]
+image images/GAMEFT_reimu.png 3488 0
+image images/GAMEFT_marks.png 3680 0
+image images/GAMEFT_pause.png 3840 0
+
+[op/GAMEFT.BFT]
+image images/GAMEFT_reimu.png 3488 0
+image images/GAMEFT_marks.png 3680 0
+
+[op/SFF1.CDG]
+image images/SFF1.png
+
+[op/SFF1B.CDG]
+image images/SFF1B.png
+
+[op/SFF3.CDG]
+image images/SFF3.png
+
+[op/SFF3B.CDG]
+image images/SFF3B.png
+
+[op/SFF5.CDG]
+image images/SFF5.png
+
+[op/SFF5B.CDG]
+image images/SFF5B.png
+
+[op/SFF6.CDG]
+image images/SFF6.png
+
+[op/SFF6B.CDG]
+image images/SFF6B.png
+
+[op/SFF9.CDG]
+image images/SFF9.png
+
+[op/SFF9B.CDG]
+image images/SFF9B.png
+
+[op/ED01.PI]
+image images/ED01.png
+
+[op/ED03.PI]
+image images/ED03.png
+
+[op/ED08.PI]
+image images/ED08.png
+
+[op/ED10.PI]
+image images/ED10.png
+
+[op/ED12.PI]
+image images/ED12.png
+
+[op/ED13.PI]
+image images/ED13.png
+
+[op/ED14.PI]
+image images/ED14.png
+
+[op/ED15.PI]
+image images/ED15.png
