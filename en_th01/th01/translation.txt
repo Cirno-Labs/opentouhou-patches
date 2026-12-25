@@ -190,6 +190,19 @@ image images/ED5C_DOOMED_2_D.png 30 216
 image images/ED5C_DOOMED_2_E.png 118 214
 image images/ED5C_WISHES.png 228 284
 
+[ENDB_A.GRP]
+image images/ENDB_A_THOOM.png 80 0
+image images/ENDB_A_BZZ.png 384 4
+image images/ENDB_A_RIN.png 360 213
+image images/ENDB_A_PYO.png 389 246
+image images/ENDB_A_PYO_2.png 391 240
+
+[ENDB_B.GRP]
+image images/ENDB_B_THOOM.png 80 0
+image images/ENDB_B_OUTBURST.png 478 22
+image images/ENDB_B_SO.png 447 176
+image images/ENDB_B_CLOSE.png 148 306
+
 [REIIDEN2.GRP]
 image images/REIIDEN2.png 112 94
 

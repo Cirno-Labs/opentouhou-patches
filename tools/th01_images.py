@@ -16,13 +16,14 @@ import random
 import sys
 from collections.abc import Callable
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th01/th01/images"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF = FONTS / "liberation/LiberationSerif-Regular.ttf"
 HAND = FONTS / "TTF/Comic.TTF"
 HAND_BOLD = FONTS / "TTF/Comicbd.TTF"
+HEAVY = FONTS / "TTF/AriBlk.TTF"
 
 RGB = tuple[int, int, int]
 Point = tuple[float, float]
@@ -541,6 +542,214 @@ def ed5c_wishes() -> Image.Image:
     for text, x, y in (("...who said", 24, 2), ("I'd grant any", 10, 15), ("wishes!!", 18, 29)):
         paint(image, text_mask(image.size, (x, y), text, face, "la"), BLACK)
     return image
+
+
+# ENDB_A, ENDB_B
+CREAM_PAPER = (255, 255, 221)
+SMOKE = (187, 187, 153)
+SMOKE_GRAIN = (153, 153, 153)
+
+# Frame 1 of ENDB_A: the outline of the smoke cloud behind the sound
+# effect, as the strip at its left and the cloud itself.
+ENDB_SMOKE = [
+    [(101, 0), (115, 0), (118, 20), (121, 30), (120, 58), (110, 68), (95, 66), (93, 30), (100, 18)],
+    [
+        (246, 0), (320, 0), (320, 118), (312, 148), (300, 153), (270, 158), (258, 163),
+        (234, 170), (180, 170), (165, 160), (150, 110), (141, 88), (126, 78), (128, 60),
+        (200, 58), (216, 56), (225, 48), (234, 40), (240, 32), (246, 20),
+    ],
+]
+
+# The slabs of the sound effect, which the patch paints over.
+ENDB_SLABS = [
+    [(81, 14), (166, -1), (171, 0), (171, 22), (140, 21), (82, 30)],
+    [(140, 19), (171, 19), (170, 24), (158, 32), (138, 44), (129, 45)],
+    [(127, 44), (132, 44), (121, 60), (116, 60)],
+    [(116, 57), (124, 57), (138, 60), (132, 72), (122, 87), (112, 87), (100, 80), (100, 76), (108, 66)],
+    [(154, 47), (183, 56), (176, 76), (170, 77), (124, 58)],
+    [(186, 4), (190, 4), (190, 20), (186, 20)],
+    [(177, 8), (181, 7), (182, 22), (176, 24)],
+    [(202, 32), (216, 40), (208, 48), (197, 39)],
+    [(250, 40), (261, 45), (206, 97), (193, 84)],
+    [(197, 53), (212, 53), (212, 66), (194, 61)],
+    [(237, 91), (270, 107), (262, 117), (229, 97)],
+    [(266, 125), (282, 130), (278, 140), (261, 131)],
+    [(307, 129), (313, 147), (264, 168), (262, 162)],
+]
+
+# The English letters: each one's centre, size and tilt.
+THOOM = [
+    ("T", (130, 38), 70),
+    ("H", (190, 62), 50),
+    ("O", (229, 87), 42),
+    ("O", (260, 112), 38),
+    ("M", (291, 143), 38),
+]
+
+
+@patch("ENDB_A_THOOM", "ENDB_A.GRP", 80, 0)
+@patch("ENDB_B_THOOM", "ENDB_B.GRP", 80, 0)
+def endb_thoom() -> Image.Image:
+    """Frame 1 of both: the thud of the falling ghost, black slab letters down a
+    diagonal over the smoke cloud and the paper."""
+    at = (80, 0)
+    size = (240, 172)
+    cloud = Image.new("1", size, 0)
+    slabs = Image.new("1", size, 0)
+    for shape in ENDB_SMOKE:
+        ImageDraw.Draw(cloud).polygon([(x - at[0], y - at[1]) for x, y in shape], fill=1)
+    for shape in ENDB_SLABS:
+        local = [(x - at[0], y - at[1]) for x, y in shape]
+        ImageDraw.Draw(slabs).polygon(local, fill=1)
+    slabs = slabs.convert("L").filter(ImageFilter.MaxFilter(5))
+    rng = random.Random("ENDB_A")
+    image = blank(*size)
+    for y in range(size[1]):
+        for x in range(size[0]):
+            grain = rng.random()
+            if not slabs.getpixel((x, y)):
+                continue
+            if not cloud.getpixel((x, y)):
+                color = CREAM_PAPER
+            elif grain < 0.28:
+                color = SMOKE_GRAIN
+            else:
+                color = SMOKE
+            image.putpixel((x, y), color + (255,))
+    for letter, (cx, cy), height in THOOM:
+        centre = (cx - at[0], cy - at[1])
+        mask = text_mask(size, centre, letter, font(HEAVY, height), "mm")
+        paint(image, mask.rotate(-30, Image.Resampling.NEAREST, center=centre), BLACK)
+    return image
+
+
+# Frame 2 of ENDB_A: the outlined letters of the beam's buzz, then the
+# line art they cross: the eye's rim, two of the dashes round its
+# pupil and a stroke of Reimu's hair.
+BZZ_AREAS = [
+    [
+        (386, 68), (412, 8), (428, 8), (428, 16), (450, 16), (450, 6),
+        (471, 6), (471, 24), (452, 24), (452, 44), (446, 56), (400, 70),
+    ],
+    [(460, 49), (470, 15), (494, 15), (494, 10), (510, 10), (510, 24), (497, 24), (497, 44), (462, 50)],
+    [(506, 41), (518, 16), (533, 16), (533, 12), (549, 12), (549, 24), (542, 24), (540, 32), (522, 42)],
+]
+EYE_CENTRE = (437, 95)
+EYE_RADIUS = 70
+EYE_DASHES = [[(400, 57), (416, 70)], [(428, 48), (431, 62)]]
+HAIR_STROKE = [(538.6, 0), (506.2, 80)]
+BZZ = [("B", (420, 38), 44), ("Z", (480, 31), 30), ("Z", (526, 28), 24)]
+
+
+@patch("ENDB_A_BZZ", "ENDB_A.GRP", 384, 4)
+def endb_a_bzz() -> Image.Image:
+    """Frame 2: the buzz of Reimu's beam, hollow letters in pencil grey."""
+    at = (384, 4)
+    size = (168, 68)
+    areas = Image.new("1", size, 0)
+    for shape in BZZ_AREAS:
+        ImageDraw.Draw(areas).polygon([(x - at[0], y - at[1]) for x, y in shape], fill=1)
+    image = blank(*size, CREAM_PAPER)
+    pen = pen_of(image)
+    cx, cy = EYE_CENTRE[0] - at[0], EYE_CENTRE[1] - at[1]
+    rim = [cx - EYE_RADIUS, cy - EYE_RADIUS, cx + EYE_RADIUS, cy + EYE_RADIUS]
+    pen.ellipse(rim, outline=SMOKE_GRAIN + (255,))
+    for stroke in EYE_DASHES + [HAIR_STROKE]:
+        pen.line([(x - at[0], y - at[1]) for x, y in stroke], fill=SMOKE_GRAIN + (255,))
+    for letter, (x, y), height in BZZ:
+        centre = (x - at[0], y - at[1])
+        mask = text_mask(size, centre, letter, font(HEAVY, height), "mm")
+        mask = mask.rotate(-8, Image.Resampling.NEAREST, center=centre)
+        paint(image, outline(mask, 1), SMOKE_GRAIN)
+        paint(image, mask, CREAM_PAPER)
+    clear = blank(*size)
+    clear.paste(image, (0, 0), areas)
+    return clear
+
+
+def chant(size: tuple[int, int], text: str, tilt: float) -> Image.Image:
+    """A word of Reimu's kuji-in chant, pencilled on the paper."""
+    image = blank(*size, CREAM_PAPER)
+    centre = (size[0] // 2, size[1] // 2)
+    mask = text_mask(size, centre, text, font(HAND, 17), "mm")
+    paint(image, mask.rotate(tilt, Image.Resampling.NEAREST, center=centre), SMOKE_GRAIN)
+    return image
+
+
+@patch("ENDB_A_RIN", "ENDB_A.GRP", 360, 213)
+def endb_a_rin() -> Image.Image:
+    """Frame 4: the first syllable of the chant."""
+    return chant((38, 43), "Rin!", 10)
+
+
+@patch("ENDB_A_PYO", "ENDB_A.GRP", 389, 246)
+def endb_a_pyo() -> Image.Image:
+    """Frame 4: the second syllable of the chant, and the bead above it."""
+    image = chant((40, 34), "Pyo!", 10)
+    pen_of(image).ellipse([26, -3, 33, 4], outline=SMOKE_GRAIN + (255,))
+    return image
+
+
+@patch("ENDB_A_PYO_2", "ENDB_A.GRP", 391, 240)
+def endb_a_pyo_2() -> Image.Image:
+    return blank(20, 6, CREAM_PAPER)
+
+
+def pencilled(area: list[Point], lines: list[tuple[str, int, int]], size: int) -> Image.Image:
+    """Handwriting in pencil grey on the paper, filling an area given in
+    sheet coordinates; each line is its text and its top left corner."""
+    left = min(x for x, _ in area)
+    top = min(y for _, y in area)
+    width = max(x for x, _ in area) - left
+    height = max(y for _, y in area) - top
+    shape = Image.new("1", (width, height), 0)
+    ImageDraw.Draw(shape).polygon([(x - left, y - top) for x, y in area], fill=1)
+    paper = blank(width, height, CREAM_PAPER)
+    for text, x, y in lines:
+        paint(paper, text_mask(paper.size, (x - left, y - top), text, font(HAND, size)), SMOKE_GRAIN)
+    image = blank(width, height)
+    image.paste(paper, (0, 0), shape)
+    return image
+
+
+# Frame 2 of ENDB_B: the ghost's outburst, and the strand of her hair
+# that runs through its first line.
+OUTBURST_AREA = [
+    (478, 36), (540, 36), (545, 22), (614, 22), (614, 48), (624, 48), (624, 92),
+    (640, 92), (640, 128), (552, 128), (552, 114), (512, 114), (512, 96), (486, 96), (478, 80),
+]
+OUTBURST = [
+    ("As if someone", 514, 30),
+    ("like you could", 524, 48),
+    ("ever understand", 518, 66),
+    ("how a ghost", 548, 84),
+    ("feels!", 590, 104),
+]
+GHOST_STRAND = [(508, 25), (509, 64)]
+
+
+@patch("ENDB_B_OUTBURST", "ENDB_B.GRP", 478, 22)
+def endb_b_outburst() -> Image.Image:
+    image = pencilled(OUTBURST_AREA, OUTBURST, 13)
+    strand = [(x - 478, y - 22) for x, y in GHOST_STRAND]
+    pen_of(image).line(strand, fill=SMOKE_GRAIN + (255,))
+    return image
+
+
+@patch("ENDB_B_SO", "ENDB_B.GRP", 447, 176)
+def endb_b_so() -> Image.Image:
+    """Frame 2: the ghost trailing off, under her outburst."""
+    return pencilled([(447, 176), (495, 176), (495, 197), (447, 197)], [("So...", 452, 177)], 14)
+
+
+@patch("ENDB_B_CLOSE", "ENDB_B.GRP", 148, 306)
+def endb_b_close() -> Image.Image:
+    """Frame 3: Reimu, pressed against the ghost's face."""
+    area = [
+        (148, 306), (234, 306), (234, 320), (252, 320), (252, 331), (240, 331),
+        (222, 341), (200, 348), (190, 355), (165, 355), (148, 330),
+    ]
+    return pencilled(area, [("You're way", 152, 308), ("too close...", 160, 323)], 13)
 
 
 def main() -> None:
