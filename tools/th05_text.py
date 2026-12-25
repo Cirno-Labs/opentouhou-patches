@@ -9,7 +9,8 @@
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H,
         dialogue rows wider than a box or boxes with too many rows, and
-        menu and music room text that reaches further than the original's.
+        menu, music room and verdict text that reaches further than the
+        original's.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -45,6 +46,13 @@ BOXED_STRINGS = "MUSIC_ROOM_TRACK_"
 # 38 columns. A title row takes no more than the original's, or 36.
 MUSIC_LINE_WIDTH = 38
 MUSIC_TITLE_WIDTH = 36
+# The verdict's units sit at x 608 in the game-over layout, 4 columns
+# before the right edge, and the warning in its last row: these strings
+# get no more columns than the original's.
+VERDICT_ART_STRINGS = (
+    "VERDICT_TIMES", "VERDICT_POINT", "VERDICT_PERCENT", "VERDICT_DOT",
+    "VERDICT_UNKNOWN_SCORE", "VERDICT_UNKNOWN_SKILL",
+)
 VERDICT_ENTRIES = 35
 VERDICT_SIZE = 30
 
@@ -357,6 +365,11 @@ def string_problems(key: str, text: str, default: str) -> list[str]:
         last, box = span(text)[1], max(row_widths(default))
         if last >= box:
             found.append(f"{key} inks column {last}, past the {box}-column box")
+    if key in VERDICT_ART_STRINGS:
+        width = max(row_widths(text))
+        limit = max(row_widths(default))
+        if width > limit:
+            found.append(f"{key} is {width} columns, over the original's {limit}")
     return found
 
 
