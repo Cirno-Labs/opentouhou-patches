@@ -1,0 +1,333 @@
+"""Draws the picture patches of en_th03: fills, dither and English text.
+
+Every pixel here is drawn by this script; nothing comes from the game.
+On a PI picture, and on the CDG and CD2 sprites here (they have no
+alpha plane), a transparent pixel keeps the original's, so those patches
+are opaque boxes; on a BFT font it clears the pixel.
+"""
+
+import pathlib
+import random
+import sys
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th03/th03/images"
+FONTS = pathlib.Path("/usr/share/fonts")
+SERIF_ITALIC = FONTS / "liberation/LiberationSerif-Italic.ttf"
+SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"
+LABEL = FONTS / "liberation/LiberationSans-Bold.ttf"
+
+Color = tuple[int, int, int]
+CLEAR = (0, 0, 0, 0)
+
+# The title pictures' palette (TL01.PI and TL02.PI differ only slightly;
+# the port maps each opaque pixel to the nearest color anyway).
+TL_DARK = (96, 0, 96)
+TL_PURPLE = (144, 0, 144)
+TL_ORCHID = (208, 0, 208)
+TL_LILAC = (240, 160, 240)
+TL_MAROON = (128, 0, 0)
+TL_RED = (192, 0, 0)
+TL_ROSE = (240, 64, 64)
+TL_GOLD = (240, 192, 32)
+TL_GREY = (128, 128, 128)
+TL_BLUSH = (240, 224, 224)
+
+# LOGO0.RGB, the palette of the winner screens' logo: a grey ramp, two
+# blues and white. Index n is grey n * 17 for n up to 12.
+LOGO0 = [(n * 17, n * 17, n * 17) for n in range(13)] + [(0, 0, 119), (0, 0, 221), (255, 255, 255)]
+# LOGO1.RGB, the palette of the final logo.
+LOGO1_PURPLE = (153, 0, 153)
+LOGO1_GREEN = (0, 102, 0)
+
+# EDBK1.RGB, the staff roll's palette.
+STAFF_LIGHT = (221, 221, 255)
+STAFF_BLUE = (119, 119, 221)
+STAFF_NAVY = (68, 68, 119)
+
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+
+TITLE = "Touhou Yumejikuu"
+SUBTITLE = "The Phantasmagoria of Dim. Dream"
+
+
+def font(path: pathlib.Path, size: int) -> ImageFont.FreeTypeFont:
+    return ImageFont.truetype(str(path), size)
+
+
+def text_mask(size: tuple[int, int], runs: list[tuple[str, ImageFont.FreeTypeFont, int, int]]) -> Image.Image:
+    """A 1-bit mask of text runs, each (text, face, x, baseline)."""
+    mask = Image.new("L", size)
+    ink = ImageDraw.Draw(mask)
+    ink.fontmode = "1"
+    for text, face, x, baseline in runs:
+        ink.text((x, baseline), text, font=face, fill=255, anchor="ls")
+    return mask
+
+
+def shifted(mask: Image.Image, dx: int, dy: int) -> Image.Image:
+    out = Image.new("L", mask.size)
+    out.paste(mask, (dx, dy))
+    return out
+
+
+def paint(image: Image.Image, mask: Image.Image, color: Color) -> None:
+    image.paste(color + (255,), (0, 0), mask)
+
+
+def banded(image: Image.Image, mask: Image.Image, colors: list[Color], top: int, bottom: int) -> None:
+    """Paints the mask in horizontal bands, top to bottom, one per color."""
+    step = (bottom - top) / len(colors)
+    for i, color in enumerate(colors):
+        band = Image.new("L", mask.size)
+        y0 = 0 if i == 0 else round(top + i * step)
+        y1 = mask.size[1] if i == len(colors) - 1 else round(top + (i + 1) * step)
+        band.paste(255, (0, y0, mask.size[0], y1))
+        paint(image, Image.composite(mask, Image.new("L", mask.size), band), color)
+
+
+def ring(mask: Image.Image, width: int = 3) -> Image.Image:
+    """The pixels around the mask, width // 2 deep."""
+    grown = mask.filter(ImageFilter.MaxFilter(width))
+    return Image.composite(Image.new("L", mask.size), grown, mask)
+
+
+# The title: 東方夢時空 in a staircase of brush kanji, purple with 夢 in
+# red, each word with a grey shadow down and to the right.
+def title_words(image: Image.Image, touhou: tuple[int, int], yume: tuple[int, int], jikuu: tuple[int, int]) -> None:
+    size = image.size
+    big = font(SERIF_BOLD_ITALIC, 76)
+    words = [
+        ("Touhou", font(SERIF_BOLD_ITALIC, 64), touhou, [TL_ORCHID, TL_PURPLE]),
+        ("Yume", big, yume, [TL_ROSE, TL_RED]),
+        ("jikuu", big, jikuu, [TL_ORCHID, TL_PURPLE]),
+    ]
+    for text, face, (x, baseline), colors in words:
+        mask = text_mask(size, [(text, face, x, baseline)])
+        paint(image, shifted(mask, 6, 6), TL_GREY)
+        edge = TL_MAROON if colors[0] == TL_ROSE else TL_DARK
+        paint(image, ring(mask), edge)
+        top, bottom = baseline - face.size * 2 // 3, baseline
+        banded(image, mask, colors, top, bottom)
+
+
+def tl01() -> Image.Image:
+    """The title's first picture: the logo alone on blush pink."""
+    image = Image.new("RGBA", (640, 400), TL_BLUSH + (255,))
+    title_words(image, (300, 120), (150, 230), (190, 330))
+    return image
+
+
+def gold_dither(image: Image.Image, shape: list[tuple[int, int]], seed: int) -> None:
+    """Fills the polygon with lilac dithered into gold further down, and
+    sprinkles purple four-point stars over it."""
+    region = Image.new("L", image.size)
+    ImageDraw.Draw(region).polygon(shape, fill=255)
+    rng = random.Random(seed)
+    pixels = image.load()
+    inside = region.load()
+    for y in range(image.size[1]):
+        gold = min(1.0, (y + 5) / 300)
+        for x in range(image.size[0]):
+            if inside[x, y]:
+                pixels[x, y] = (TL_GOLD if rng.random() < gold else TL_LILAC) + (255,)
+    pen = ImageDraw.Draw(image)
+    for _ in range(14):
+        x, y = rng.randrange(20, 300), rng.randrange(10, 390)
+        if not inside[x, y]:
+            continue
+        r = rng.choice((2, 2, 3, 5))
+        pen.line((x - r, y, x + r, y), fill=TL_PURPLE + (255,))
+        pen.line((x, y - r, x, y + r), fill=TL_PURPLE + (255,))
+        pen.point((x, y), fill=TL_DARK + (255,))
+
+
+def tl02() -> Image.Image:
+    """The title screen: the logo over the gold sky left of Reimu, with the
+    English subtitle above it."""
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    gold_dither(image, [(0, 0), (350, 0), (350, 80), (305, 220), (235, 232), (225, 400), (0, 400)], 3)
+    face = font(SERIF_BOLD_ITALIC, 14)
+    mask = text_mask(image.size, [("© " + SUBTITLE + "...", face, 18, 44)])
+    paint(image, ring(mask), TL_MAROON)
+    paint(image, mask, TL_ROSE)
+    title_words(image, (110, 135), (24, 235), (40, 335))
+    return image
+
+
+# The winner screens' logo, five frames that the game fades through, and
+# the final logo. Each frame names the palette indices of its layers.
+LOGO_FRAMES = [
+    {"front": [11], "shadow": 13},
+    {"front": [7], "shadow": 11, "edge": [2, 6, 10, 14], "glint": 15},
+    {"front": [15], "shadow": 7, "edge": [4, 12], "glint": 14},
+    {"front": [14], "shadow": 15, "edge": [8, 9], "glint": 13},
+    {"front": [12, 14, 15], "shadow": 13, "edge": [1, 2, 3], "glint": 8},
+]
+
+
+def logo_masks() -> tuple[Image.Image, Image.Image]:
+    """The title's mask and the subtitle's, kept apart so that the
+    subtitle stays clear of the title's speckled edge."""
+    size = (256, 72)
+    title = text_mask(size, [
+        ("Touhou", font(SERIF_BOLD_ITALIC, 26), 4, 22),
+        ("Yumejikuu", font(SERIF_BOLD_ITALIC, 44), 46, 52),
+    ])
+    subtitle = text_mask(size, [(SUBTITLE, font(SERIF_ITALIC, 11), 84, 68)])
+    return title, subtitle
+
+
+def logo_frame(front: list[Color], shadow: Color, edge: list[Color], glint: Color | None, seed: int) -> Image.Image:
+    title, subtitle = logo_masks()
+    image = Image.new("RGBA", title.size, BLACK + (255,))
+    paint(image, shifted(title, 2, 2), shadow)
+    paint(image, shifted(subtitle, 1, 1), shadow)
+    rng = random.Random(seed)
+    if edge:
+        outline = ring(title)
+        pixels, inside = image.load(), outline.load()
+        for y in range(title.size[1]):
+            for x in range(title.size[0]):
+                if inside[x, y] and rng.random() < 0.5:
+                    pixels[x, y] = rng.choice(edge) + (255,)
+    banded(image, title, front, 4, 54)
+    paint(image, subtitle, front[-1])
+    if glint:
+        pixels, inside = image.load(), title.load()
+        for y in range(title.size[1]):
+            for x in range(title.size[0]):
+                if inside[x, y] and rng.random() < 0.08:
+                    pixels[x, y] = glint + (255,)
+    return image
+
+
+def logo() -> Image.Image:
+    """LOGO.CD2: the five frames side by side."""
+    sheet = Image.new("RGBA", (256 * len(LOGO_FRAMES), 72), BLACK + (255,))
+    for i, frame in enumerate(LOGO_FRAMES):
+        image = logo_frame(
+            [LOGO0[n] for n in frame["front"]],
+            LOGO0[frame["shadow"]],
+            [LOGO0[n] for n in frame.get("edge", [])],
+            LOGO0[frame["glint"]] if "glint" in frame else None,
+            i,
+        )
+        sheet.paste(image, (256 * i, 0))
+    return sheet
+
+
+def logo5() -> Image.Image:
+    return logo_frame([LOGO1_PURPLE], LOGO1_GREEN, [], None, 5)
+
+
+# The select screen's names, one per pair of 64x16 cells, in white.
+NAMES = [
+    "Reimu Hakurei", "Mima", "Marisa Kirisame", "Ellen", "Kotohime",
+    "Kana Anaberal", "Rikako Asakura", "Chiyuri Kitashirakawa", "Yumemi Okazaki",
+]
+
+
+def chname() -> Image.Image:
+    sheet = Image.new("RGBA", (128 * len(NAMES), 16), CLEAR)
+    pen = ImageDraw.Draw(sheet)
+    pen.fontmode = "1"
+    for i, name in enumerate(NAMES):
+        points = 12
+        while font(LABEL, points).getlength(name) > 124:
+            points -= 1
+        face = font(LABEL, points)
+        x = 128 * i + (128 - round(face.getlength(name))) // 2
+        pen.text((x, 13), name, font=face, fill=WHITE + (255,), anchor="ls")
+    return sheet
+
+
+# The staff roll's cards: light italic serif edged in blue, on black.
+def staff_card(size: tuple[int, int], text: str, points: int, baseline: int) -> Image.Image:
+    face = font(SERIF_BOLD_ITALIC, points)
+    x = (size[0] - round(face.getlength(text))) // 2
+    mask = text_mask(size, [(text, face, x, baseline)])
+    image = Image.new("RGBA", size, BLACK + (255,))
+    paint(image, shifted(mask, 1, 1), STAFF_NAVY)
+    paint(image, ring(mask), STAFF_BLUE)
+    paint(image, mask, STAFF_LIGHT)
+    return image
+
+
+def staff_cards() -> dict[str, Image.Image]:
+    return {
+        "STF1": staff_card((256, 48), TITLE, 30, 36),
+        "STF4": staff_card((320, 40), "ZUN (Jun'ya Ota)", 30, 31),
+        "STF6": staff_card((512, 32), "Tokyo Denki University Amusement Makers", 26, 25),
+        "STF7": staff_card((448, 32), "P.M.D provided by M.Kajihara (KAJA)", 26, 25),
+        "STF9": staff_card((192, 36), "This Game's Record", 21, 26),
+        "STF10": staff_card((128, 22), "Your Skill", 20, 17),
+    }
+
+
+# A thin pixel font for the gaiji: capitals and ascenders 10 rows tall,
+# lowercase 7, descenders 2 more, all standing on the same baseline.
+LETTERS = {
+    "B": ["####.", "#...#", "#...#", "#...#", "####.", "#...#", "#...#", "#...#", "#...#", "####."],
+    "P": ["####.", "#...#", "#...#", "#...#", "####.", "#....", "#....", "#....", "#....", "#...."],
+    "a": [".##.", "...#", ".###", "#..#", "#..#", "#..#", ".###"],
+    "b": ["#..."] * 3 + ["###."] + ["#..#"] * 5 + ["###."],
+    "e": [".##.", "#..#", "#..#", "####", "#...", "#...", ".###"],
+    "l": ["#."] * 9 + [".#"],
+    "m": ["##.#.", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#"],
+    "o": [".##.", "#..#", "#..#", "#..#", "#..#", "#..#", ".##."],
+    "r": ["#.##", "##..", "#...", "#...", "#...", "#...", "#..."],
+    "w": ["#...#", "#...#", "#...#", "#.#.#", "#.#.#", "#.#.#", ".#.#."],
+    "y": ["#..#"] * 6 + [".###", "...#", ".##."],
+}
+DESCENDERS = {"y": 2}
+
+
+def pixel_word(text: str, width: int) -> Image.Image:
+    """A word centered on gaiji cells: white where set, clear elsewhere."""
+    image = Image.new("RGBA", (width, 16), CLEAR)
+    advance = sum(len(LETTERS[c][0]) for c in text) + len(text) - 1
+    x = (width - advance) // 2
+    baseline = 12
+    for c in text:
+        rows = LETTERS[c]
+        top = baseline + 1 + DESCENDERS.get(c, 0) - len(rows)
+        for dy, row in enumerate(rows):
+            for dx, bit in enumerate(row):
+                if bit == "#":
+                    image.putpixel((x + dx, top + dy), WHITE + (255,))
+        x += len(rows[0]) + 1
+    return image
+
+
+# MIKOFT.BFT's kanji, left over from th02's HUD: first cell, English.
+# Each label takes two cells.
+GAIJI = {199: "Power", 201: "Player", 204: "Bomb"}
+
+
+def gaiji() -> dict[str, Image.Image]:
+    return {f"MIKOFT_{cell}": pixel_word(text, 32) for cell, text in GAIJI.items()}
+
+
+# Groups of PNGs, by the name given on the command line.
+PICTURES = {
+    "TL": lambda: {"TL01": tl01(), "TL02": tl02()},
+    "LOGO": lambda: {"LOGO": logo(), "LOGO5": logo5()},
+    "CHNAME": lambda: {"CHNAME": chname()},
+    "STF": staff_cards,
+    "MIKOFT": gaiji,
+}
+
+
+def main() -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
+    for group in sys.argv[1:] or PICTURES:
+        for name, image in PICTURES[group]().items():
+            image.save(OUT / f"{name}.png")
+            print(name)
+
+
+if __name__ == "__main__":
+    main()

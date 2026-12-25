@@ -2048,3 +2048,43 @@ line 9.2  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sNow, shall I finish with the next one?
 line 10.0  Yumemi Okazaki: Yes. I've got plenty of data now.
 line 10.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sWell, time to head home.
 line 10.2
+
+
+# Pictures: drawn by tools/th03_images.py, nothing taken from the game.
+[TL01.PI]
+image images/TL01.png
+
+[TL02.PI]
+image images/TL02.png
+
+[LOGO.CD2]
+image images/LOGO.png
+
+[LOGO5.CDG]
+image images/LOGO5.png
+
+[CHNAME.BFT]
+image images/CHNAME.png
+
+[STF1.CDG]
+image images/STF1.png
+
+[STF4.CDG]
+image images/STF4.png
+
+[STF6.CDG]
+image images/STF6.png
+
+[STF7.CDG]
+image images/STF7.png
+
+[STF9.CDG]
+image images/STF9.png
+
+[STF10.CDG]
+image images/STF10.png 0 116
+
+[MIKOFT.BFT]
+image images/MIKOFT_199.png 3184 0
+image images/MIKOFT_201.png 3216 0
+image images/MIKOFT_204.png 3264 0
