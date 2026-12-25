@@ -1349,3 +1349,702 @@ line 8  Reimu:  Huh?
 line 9  Yumemi: They kicked me out of the academy~ Sob sob, why~~~
 line 10  Chiyuri: We're back.
 line 11  Reimu:  ...
+
+# The music room.
+[MUSIC.TXT]
+line 0.0  \s\sNO.1  <Dream Transcending Spacetime>
+line 0.1
+line 0.2  \s\s\s\sThe title theme. It doesn't feel
+line 0.3  \s\sTouhou at all right off the bat, does
+line 0.4  \s\sit? Lately I've been thinking: how can
+line 0.5  \s\sI write music this mismatched with the
+line 0.6  \s\sgame's mood and keep a straight face?
+line 0.7  \s\sBut lately, maybe because I've gotten
+line 0.8  \s\sused to this mood, or maybe because it
+line 0.9  \s\sactually fits, I've started to feel my
+line 0.10  \s\sgames just won't work without music
+line 0.11  \s\slike this. So that's why it starts off
+line 0.12  \s\swith a song like this. Well, well.
+line 0.13
+line 0.14
+line 0.15
+line 0.16
+line 0.17
+line 0.18
+line 0.19
+line 1.0  \s\s\s\s\s\s\s\s\s\s\sNO.2  <Selection>
+line 1.1
+line 1.2  \s\s\s\sWhat am I supposed to say about this
+line 1.3  \s\ssong? (lol)
+line 1.4
+line 1.5  \s\s\s\sStill, it's a pretty heavy song. Why
+line 1.6  \s\sdoes the character select of a
+line 1.7  \s\sgoofy-story game like this get a song
+line 1.8  \s\slike this?
+line 1.9
+line 1.10  \s\s\s\sWell, it's short. Um... (the song,
+line 1.11  \s\sthe time it took to make, and this
+line 1.12  \s\scomment)
+line 1.13
+line 1.14
+line 1.15
+line 1.16
+line 1.17
+line 1.18
+line 1.19
+line 2.0  \s\s\sNO.3  <Eastern Strange Love Tale>
+line 2.1
+line 2.2  \s\s\s\sReimu Hakurei's theme. She's the
+line 2.3  \s\sgame's heroine, and a shrine maiden
+line 2.4  \s\stoo. But a shrine maiden? This song? I
+line 2.5  \s\smean, well, um. Er. Still, I like it.
+line 2.6  \s\sIt does feel Touhou in places, and the
+line 2.7  \s\smelody's nice, isn't it? Isn't it?
+line 2.8  \s\s(begging)
+line 2.9
+line 2.10
+line 2.11
+line 2.12
+line 2.13
+line 2.14
+line 2.15
+line 2.16
+line 2.17
+line 2.18
+line 2.19
+line 3.0  \s\s\s\s\s\s\s\s\sNO.4  <Reincarnation>
+line 3.1
+line 3.2  \s\s\s\sMima's theme. A quick note for those
+line 3.3  \s\swho don't know Mima: she was the final
+line 3.4  \s\sboss of the last game, Touhou
+line 3.5  \s\sFuumaroku. This time she's no boss or
+line 3.6  \s\sanything, just a playable character,
+line 3.7  \s\sso I tried to avoid making her song
+line 3.8  \s\stoo cool... Even so, I don't really
+line 3.9  \s\sget this character's personality. (You
+line 3.10  \s\smade her yourself, didn't you (sweat))
+line 3.11  \s\sSo I didn't know what to do with the
+line 3.12  \s\ssong either. The chorus melody is
+line 3.13  \s\ssimple but nice... isn't it? (Because
+line 3.14  \s\sit's simple?)
+line 3.15
+line 3.16
+line 3.17
+line 3.18
+line 3.19
+line 4.0  \s\s\s\s\s\s\s\s\s\s\sNO.5  <Dim. Dream>
+line 4.1
+line 4.2  \s\s\s\sMarisa Kirisame's theme. Somehow
+line 4.3  \s\sthis character's personality changed
+line 4.4  \s\sfrom the last game... Last time she
+line 4.5  \s\sfelt more, you know, childish? (Her
+line 4.6  \s\shair color's different too (lol)) The
+line 4.7  \s\ssong has a strange kind of coolness, I
+line 4.8  \s\sthink... Maybe a bit different from
+line 4.9  \s\swhat people usually call cool. How do
+line 4.10  \s\sI put it, how do you put it. Um (^^;
+line 4.11  \s\sWell, anyway, I like all the songs in
+line 4.12  \s\sthis game quite a bit. How about you
+line 4.13  \s\sall? Leaving aside whether they fit
+line 4.14  \s\sthe characters, that is (^^;
+line 4.15
+line 4.16
+line 4.17
+line 4.18
+line 4.19
+line 5.0  \s\s\s\sNO.6  <Tabula rasa ~ Blank Girl>
+line 5.1
+line 5.2  \s\s\s\sEllen's theme. Hmmm. I'm bad at cute
+line 5.3  \s\ssongs. This isn't a very cute song, is
+line 5.4  \s\sit? (Sorry if anyone knows the manga
+line 5.5  \s\sEllen comes from. It doesn't fit her
+line 5.6  \s\smuch.) Anyway, this song is actually
+line 5.7  \s\san FM remake of a song I wrote ages
+line 5.8  \s\sago to practice MIDI. It was one of my
+line 5.9  \s\sfavorite originals, and the original
+line 5.10  \s\swas totally Eastern-style... (this one
+line 5.11  \s\sis too, I think...) So why is it the
+line 5.12  \s\stheme of a foreign girl, I wonder.
+line 5.13
+line 5.14
+line 5.15
+line 5.16
+line 5.17
+line 5.18
+line 5.19
+line 6.0  \s\s\s\s\s\s\sNO.7  <Maniacal Princess>
+line 6.1
+line 6.2  \s\s\s\sKotohime's theme. A weird character.
+line 6.3  \s\sA weird song. Yep. How should I put
+line 6.4  \s\sit. Hmmm. Well, I guess the fast
+line 6.5  \s\sxylophone-like sound is the core of
+line 6.6  \s\sthis song. The melody is just weird,
+line 6.7  \s\sanyway. Do you all think so too? I bet
+line 6.8  \s\syou do.
+line 6.9
+line 6.10
+line 6.11
+line 6.12
+line 6.13
+line 6.14
+line 6.15
+line 6.16
+line 6.17
+line 6.18
+line 6.19
+line 7.0  \s\sNO.8  <Vanishing Dream ~ Lost Dream>
+line 7.1
+line 7.2  \s\s\s\sKana Anaberal's theme. She isn't
+line 7.3  \s\shuman either... When I make
+line 7.4  \s\scharacters, I always draw lots of them
+line 7.5  \s\son paper and pick from those. This one
+line 7.6  \s\swas a pretty loli-ish character... but
+line 7.7  \s\sthe song is strangely cool, isn't it?
+line 7.8  \s\sLike I wrote before, I'm bad at cute
+line 7.9  \s\ssongs. This one's like that too... For
+line 7.10  \s\sthis character, something cuter
+line 7.11  \s\swould've been fine...
+line 7.12
+line 7.13  \s\s\s\sAaah, every song ends up half-baked~
+line 7.14  \s\s(It's cool, but it also sounds girlish
+line 7.15  \s\s(the tones)) Well, that's fine. I seem
+line 7.16  \s\sto like it that way.
+line 7.17
+line 7.18
+line 7.19
+line 8.0  \s\s\s\sNO.9  <Dream Battle ~ Dream War>
+line 8.1
+line 8.2  \s\s\s\sRikako Asakura's theme. I like this
+line 8.3  \s\ssong a lot, I really do. But it
+line 8.4  \s\sdoesn't fit the character at all, does
+line 8.5  \s\sit (^^; Well, um. It takes a long time
+line 8.6  \s\sto loop, but it repeats a lot. Um, but
+line 8.7  \s\sout of the seven characters besides
+line 8.8  \s\sthe bosses, isn't it the coolest? (The
+line 8.9  \s\schorus and intro especially.)
+line 8.10
+line 8.11
+line 8.12
+line 8.13
+line 8.14
+line 8.15
+line 8.16
+line 8.17
+line 8.18
+line 8.19
+line 9.0  \s\sNO.10  <Magic Duel! ~ Fight it out!>
+line 9.1
+line 9.2  \s\s\s\sThe theme of the seventh CPU match.
+line 9.3  \s\sThis song never plays in versus. The
+line 9.4  \s\sseventh opponent is fixed by the
+line 9.5  \s\scharacter you play, but whoever shows
+line 9.6  \s\sup, this song plays. So when it's
+line 9.7  \s\sEllen or someone at the end, it fits
+line 9.8  \s\sterribly. (^^; I aimed for a song
+line 9.9  \s\sthat's bossy but not
+line 9.10  \s\sfinal-boss-like... The main melody is
+line 9.11  \s\snearly the same as Eastern Strange
+line 9.12  \s\sLove Tale. The chorus is cool too...
+line 9.13  \s\sright? Well, it's weird... maybe?
+line 9.14
+line 9.15
+line 9.16
+line 9.17
+line 9.18
+line 9.19
+line 10.0  \s\s\s\s\s\s\s\sNO.11  <Sailor of Time>
+line 10.1
+line 10.2  \s\s\s\sChiyuri Kitashirakawa's theme. The
+line 10.3  \s\ssong of a midboss with no clear reason
+line 10.4  \s\sto exist. (^^; I meant this one to be
+line 10.5  \s\sbossy but not final-boss-like too. Um.
+line 10.6  \s\sOnly this song syncs with the STAGE 8
+line 10.7  \s\sSTART display at the start of the
+line 10.8  \s\sstage. Did you notice? Well, um, it's
+line 10.9  \s\sa real sailor uniform, at least. Wait,
+line 10.10  \s\soh, oh dear~.
+line 10.11
+line 10.12
+line 10.13
+line 10.14
+line 10.15
+line 10.16
+line 10.17
+line 10.18
+line 10.19
+line 11.0  \s\s\s\s\s\sNO.12  <Strawberry Crisis!!>
+line 11.1
+line 11.2  \s\s\s\sYumemi Okazaki's theme. The final
+line 11.3  \s\sboss's theme, nominally. It was a
+line 11.4  \s\spretty hard birth. Well, it came
+line 11.5  \s\stogether somehow, so let's call it
+line 11.6  \s\sgood. The other characters have so
+line 11.7  \s\smany cool songs that I struggled. For
+line 11.8  \s\sme, it's rare to use a guitar-like
+line 11.9  \s\ssound. And I aimed for a luxurious
+line 11.10  \s\sfeel in the chorus(?) melody, but...
+line 11.11  \s\smaybe it's a bit off?
+line 11.12
+line 11.13
+line 11.14
+line 11.15
+line 11.16
+line 11.17
+line 11.18
+line 11.19
+line 12.0  NO.13  <Non-Unified Magic World Theory>
+line 12.1
+line 12.2  \s\s\s\sThe song for the demo before the
+line 12.3  \s\smidboss. The demo's a bit too long,
+line 12.4  \s\sisn't it. If you watch it properly,
+line 12.5  \s\sthis song is short, so it loops many
+line 12.6  \s\stimes. Well, overall the songs in this
+line 12.7  \s\sgame seem to have a strange
+line 12.8  \s\scoolness... By the way, you can
+line 12.9  \s\sfast-forward the midgame demo with the
+line 12.10  \s\sESC key. From the second time on, feel
+line 12.11  \s\sfree to skip it. It's a pretty
+line 12.12  \s\spointless demo.
+line 12.13
+line 12.14
+line 12.15
+line 12.16
+line 12.17
+line 12.18
+line 12.19
+line 13.0  \s\s\s\s\s\s\s\s\sNO.14  <Beloved Magic>
+line 13.1
+line 13.2  \s\s\s\sThe song for the demo before the
+line 13.3  \s\sfinal boss. This one's short. I just
+line 13.4  \s\stried to look cool. Well, er, that's
+line 13.5  \s\sall.
+line 13.6
+line 13.7
+line 13.8
+line 13.9
+line 13.10
+line 13.11
+line 13.12
+line 13.13
+line 13.14
+line 13.15
+line 13.16
+line 13.17
+line 13.18
+line 13.19
+line 14.0  \s\s\s\s\s\s\s\s\sNO.15  <Eternal Dream>
+line 14.1
+line 14.2  \s\s\s\sEnding theme 1. It sounds like an
+line 14.3  \s\sending song, but does it fit the
+line 14.4  \s\sscenes? Well, it's short.
+line 14.5
+line 14.6
+line 14.7
+line 14.8
+line 14.9
+line 14.10
+line 14.11
+line 14.12
+line 14.13
+line 14.14
+line 14.15
+line 14.16
+line 14.17
+line 14.18
+line 14.19
+line 15.0  \s\s\s\s\s\s\sNO.16  <Eastern Blue Sky>
+line 15.1
+line 15.2  \s\s\s\sEnding theme 2. The song for the
+line 15.3  \s\sdaytime endings. I had the shrine
+line 15.4  \s\sfairly in mind. Actually, I think it's
+line 15.5  \s\sthe most shrine-maiden-like. You know,
+line 15.6  \s\sthe shrines and shrine maidens in
+line 15.7  \s\seroge always have songs like this
+line 15.8  \s\s(lol)
+line 15.9
+line 15.10
+line 15.11
+line 15.12
+line 15.13
+line 15.14
+line 15.15
+line 15.16
+line 15.17
+line 15.18
+line 15.19
+line 16.0  \s\s\s\s\s\s\sNO.17  <Eternal Full Moon>
+line 16.1
+line 16.2  \s\s\s\sEnding theme 3. The song for the
+line 16.3  \s\snight endings. It seems all the ending
+line 16.4  \s\ssongs came out Touhou-like. Good,
+line 16.5  \s\sgood.
+line 16.6
+line 16.7
+line 16.8
+line 16.9
+line 16.10
+line 16.11
+line 16.12
+line 16.13
+line 16.14
+line 16.15
+line 16.16
+line 16.17
+line 16.18
+line 16.19
+line 17.0  \s\s\s\s\s\s\s\sNO.18  <Maple Dream...>
+line 17.1
+line 17.2  \s\s\s\sThe staff roll theme. Somehow it
+line 17.3  \s\sdoesn't fit the game again... not one
+line 17.4  \s\sbit. But I think this song does fit a
+line 17.5  \s\sstaff roll. It's cool, isn't it? Even
+line 17.6  \s\sif the staff is just me (lol)
+line 17.7
+line 17.8  \s\s\s\sSomehow I'm trying way too hard to
+line 17.9  \s\slook cool in odd places~
+line 17.10
+line 17.11
+line 17.12
+line 17.13
+line 17.14
+line 17.15
+line 17.16
+line 17.17
+line 17.18
+line 17.19
+line 18.0  \s\sNO.19  <Holiday of the Spirit Folk>
+line 18.1
+line 18.2  \s\s\s\sThe name registration theme. I
+line 18.3  \s\sremember finishing it in no time.
+line 18.4  \s\sWell, it's a simple song.
+line 18.5
+line 18.6
+line 18.7
+line 18.8
+line 18.9
+line 18.10
+line 18.11
+line 18.12
+line 18.13
+line 18.14
+line 18.15
+line 18.16
+line 18.17
+line 18.18
+line 18.19
+
+# The winner messages.
+[@00TX.TXT]
+line 0.0  Reimu Hakurei: Beating myself is no fun~. Is a mirror
+line 0.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\smatch really a fake? And the winner gets to
+line 0.2  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\sbe the real one... Hmm.
+line 1.0  Reimu Hakurei: Ahaha, I beat Mima. Well, of course a
+line 1.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\sshrine maiden beats an evil spirit~.
+line 1.2
+line 2.0  Reimu Hakurei: Was Marisa always this weak? Don't you need
+line 2.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\smore training?
+line 2.2
+line 3.0  Reimu Hakurei: Sorry~. I happen to be used to magic.
+line 3.1
+line 3.2
+line 4.0  Reimu Hakurei: Ahh, that was scary. (In more ways than
+line 4.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\sone.)
+line 4.2
+line 5.0  Reimu Hakurei: Huh~. Where did you come from~?
+line 5.1
+line 5.2
+line 6.0  Reimu Hakurei: Those clothes... are you a heretic?
+line 6.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s(Here, believing in science is odd.)
+line 6.2
+line 7.0  Reimu Hakurei: The way you talk is weird.
+line 7.1
+line 7.2
+line 8.0  Reimu Hakurei: Nothing but shady attacks.
+line 8.1
+line 8.2
+line 9.0  Reimu Hakurei: One more. Beat her and no rivals are left!!
+line 9.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sLet's go!!
+line 9.2
+line 10.0  Reimu Hakurei: I did it! I beat Mima!!
+line 10.1
+line 10.2
+
+[@01TX.TXT]
+line 0.0  Mima: Weak as ever. And you call yourself a shrine maiden,
+line 0.1  \s\s\s\s\s\sheh heh.
+line 0.2
+line 1.0  Mima: Heh, who are you?
+line 1.1
+line 1.2
+line 2.0  Mima: Train some more, Marisa.
+line 2.1
+line 2.2
+line 3.0  Mima: You're not human either, it seems...
+line 3.1
+line 3.2
+line 4.0  Mima: You're a strange human too, it seems.
+line 4.1
+line 4.2
+line 5.0  Mima: Where are you from?
+line 5.1
+line 5.2
+line 6.0  Mima: That was pretty good.
+line 6.1
+line 6.2
+line 7.0  Mima: What was that? Those feeble attacks.
+line 7.1
+line 7.2
+line 8.0  Mima: Those weren't attacks I couldn't dodge.
+line 8.1
+line 8.2
+line 9.0  Mima: Heh heh, I've beaten everyone but Reimu.
+line 9.1  \s\s\s\s\s\sCan Reimu beat me, I wonder?
+line 9.2
+line 10.0  Mima: Well, that's about what I expected...
+line 10.1
+line 10.2
+
+[@02TX.TXT]
+line 0.0  Marisa Kirisame: Easy win. You're weak because you're
+line 0.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\salways like that (like what?). Now, off
+line 0.2  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sto training.
+line 1.0  Marisa Kirisame: I beat Lady Mima. Ufu, ufu, ufufufufufufu
+line 1.1
+line 1.2
+line 2.0  Marisa Kirisame: Ufu, ufu, ufufufufufufu
+line 2.1
+line 2.2
+line 3.0  Marisa Kirisame: You use magic too... What are you,
+line 3.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sanyway?
+line 3.2
+line 4.0  Marisa Kirisame: ...A princess~?
+line 4.1
+line 4.2
+line 5.0  Marisa Kirisame: Haven't seen your face around. Where are
+line 5.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\syou from?
+line 5.2  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...Are you even a person?
+line 6.0  Marisa Kirisame: You have... really strong magic power, so
+line 6.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\swhy are you dressed like that?
+line 6.2
+line 7.0  Marisa Kirisame: What was that?
+line 7.1
+line 7.2
+line 8.0  Marisa Kirisame: That was pretty fun. See ya~.
+line 8.1
+line 8.2
+line 9.0  Marisa Kirisame: Only Reimu left....
+line 9.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sUfufufufu.
+line 9.2  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sI'll show you real magic!!
+line 10.0  Marisa Kirisame: I really am the strongest, huh.
+line 10.1
+line 10.2
+
+[@03TX.TXT]
+line 0.0  Ellen: Taoist arts? How is that different from magic~?
+line 0.1
+line 0.2
+line 1.0  Ellen: My, my, you're not of this world, are you.
+line 1.1
+line 1.2
+line 2.0  Ellen: (Crackle crackle) Ow ow ow. You smell like magic~.
+line 2.1  \s\s\s\s\s\s\sDo you use magic too~?
+line 2.2
+line 3.0  Ellen: Aah. There's another me~
+line 3.1  \s\s\s\s\s\s\s...Maybe she'd help me with my work.
+line 3.2  \s\s\s\s\s\s\s...Am I seeing things~?
+line 4.0  Ellen: How weird~
+line 4.1
+line 4.2
+line 5.0  Ellen: Oh, nice to meet you.
+line 5.1  \s\s\s\s\s\s\s(Kind of late to say that after the fight.)
+line 5.2
+line 6.0  Ellen: That outfit... a nifty nurse?
+line 6.1  \s\s\s\s\s\s\s(Does anyone even get what that means!!)
+line 6.2
+line 7.0  Ellen: That outfit's weird~.
+line 7.1
+line 7.2
+line 8.0  Ellen: Are you a Christian?
+line 8.1
+line 8.2
+line 9.0  Ellen: Oh, before I knew it there's only one left.
+line 9.1  \s\s\s\s\s\s\sLooks like the last opponent uses magic too.
+line 9.2  \s\s\s\s\s\s\sGotta do my best!
+line 10.0  Ellen: Yay!! I'm number o~ne.
+line 10.1
+line 10.2
+
+[@04TX.TXT]
+line 0.0  Kotohime: Oh, but XXX are that kind of creature.
+line 0.1
+line 0.2
+line 1.0  Kotohime: Ahh, your danmaku is beautiful too. Lovely.
+line 1.1
+line 1.2
+line 2.0  Kotohime: Almost, though.
+line 2.1
+line 2.2
+line 3.0  Kotohime: Oh, a magic shop? We're running short, so maybe
+line 3.1  \s\s\s\s\s\s\s\s\s\sI'll order something.
+line 3.2
+line 4.0  Kotohime: Oh, it's me.
+line 4.1
+line 4.2
+line 5.0  Kotohime: Oh, a bird shop?
+line 5.1
+line 5.2
+line 6.0  Kotohime: You... there's a ghost behind you.
+line 6.1
+line 6.2
+line 7.0  Kotohime: Hydrogen, helium, lithium...
+line 7.1
+line 7.2
+line 8.0  Kotohime: It wasn't entirely without danger.
+line 8.1
+line 8.2
+line 9.0  Kotohime: My, my, no bite at all.
+line 9.1  \s\s\s\s\s\s\s\s\s\sIs the next one already the last?
+line 9.2  \s\s\s\s\s\s\s\s\s\sAnd a shrine maiden, too.
+line 10.0  Kotohime: To think I'm the strongest.
+line 10.1
+line 10.2
+
+[@05TX.TXT]
+line 0.0  Kana: A shrine maiden? How old-fashioned~.
+line 0.1
+line 0.2
+line 1.0  Kana: You don't have any legs.
+line 1.1
+line 1.2
+line 2.0  Kana: An Eastern sorcerer? How unusual.
+line 2.1
+line 2.2
+line 3.0  Kana: Eek! A real witch!?
+line 3.1
+line 3.2
+line 4.0  Kana: Everyone around here is so weird.
+line 4.1
+line 4.2
+line 5.0  Kana: Have I gone weird too? Fighting myself...
+line 5.1
+line 5.2
+line 6.0  Kana: Your clothes are weird too.
+line 6.1
+line 6.2
+line 7.0  Kana: That was harder than I expected.
+line 7.1
+line 7.2
+line 8.0  Kana: Well, well, if it isn't the pseudo-magician?
+line 8.1
+line 8.2
+line 9.0  Kana: Oh, only one left.
+line 9.1  \s\s\s\s\s\sAww, is that all? Nobody's anything special...
+line 9.2
+line 10.0  Kana: Weak. All of you... How boring.
+line 10.1
+line 10.2
+
+[@06TX.TXT]
+line 0.0  Rikako: A shrine maiden, and that's all you've got?
+line 0.1
+line 0.2
+line 1.0  Rikako: Magic has a hand in your very existence too,
+line 1.1  \s\s\s\s\s\s\s\sdoesn't it.
+line 1.2
+line 2.0  Rikako: Dressed like that, and that's all the magic you
+line 2.1  \s\s\s\s\s\s\s\shave?
+line 2.2
+line 3.0  Rikako: Where did you come from?
+line 3.1
+line 3.2
+line 4.0  Rikako: Go home quietly.
+line 4.1
+line 4.2
+line 5.0  Rikako: You did well.
+line 5.1
+line 5.2
+line 6.0  Rikako: You... are both of you real?
+line 6.1
+line 6.2
+line 7.0  Rikako: Fake magic, after all.
+line 7.1
+line 7.2
+line 8.0  Rikako: With such a wonderful power, why would you take
+line 8.1  \s\s\s\s\s\s\s\sany interest in magic?
+line 8.2
+line 9.0  Rikako: Heh heh, one more and I'll have beaten them all.
+line 9.1  \s\s\s\s\s\s\s\sAnd... the one left looks like a weak little girl.
+line 9.2  \s\s\s\s\s\s\s\sWell, poor thing...
+line 10.0  Rikako: It seems I was the strongest after all.
+line 10.1
+line 10.2
+
+[@07TX.TXT]
+line 0.0  Chiyuri: You still need more training.
+line 0.1
+line 0.2
+line 1.0  Chiyuri: No good, no good, your basics are a mess.
+line 1.1
+line 1.2
+line 2.0  Chiyuri: Weak, just like I thought.
+line 2.1
+line 2.2
+line 3.0  Chiyuri: I want magic too.
+line 3.1
+line 3.2
+line 4.0  Chiyuri: More bullets doesn't mean better.
+line 4.1
+line 4.2
+line 5.0  Chiyuri: Maybe I'll wear that outfit too.
+line 5.1
+line 5.2
+line 6.0  Chiyuri: Why the lab coat?
+line 6.1
+line 6.2
+line 7.0  Chiyuri: Looks like the magic world's me is stronger.
+line 7.1
+line 7.2
+line 8.0  Chiyuri: You're plenty strong without magic.
+line 8.1
+line 8.2
+line 9.0  Chiyuri: One more. Let's put our backs into it.
+line 9.1
+line 9.2
+line 10.0  Chiyuri: Nobody's anything special.
+line 10.1
+line 10.2
+
+[@08TX.TXT]
+line 0.0  Yumemi Okazaki: Oh, a real shrine maiden? Wonderful.
+line 0.1
+line 0.2
+line 1.0  Yumemi Okazaki: Oh, an evil spirit? How wonderful.
+line 1.1
+line 1.2
+line 2.0  Yumemi Okazaki: Oh, a real magician? Wonderful.
+line 2.1
+line 2.2
+line 3.0  Yumemi Okazaki: Oh, a real witch? How wonderful.
+line 3.1
+line 3.2
+line 4.0  Yumemi Okazaki: Oh, mysterious people are wonderful too.
+line 4.1
+line 4.2
+line 5.0  Yumemi Okazaki: Oh, this and that, all wonderful~.
+line 5.1
+line 5.2
+line 6.0  Yumemi Okazaki: Oh, you can use magic, so why those
+line 6.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sclothes...
+line 6.2
+line 7.0  Yumemi Okazaki: Chiyuri!! Get to work. Cleaning or
+line 7.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\ssomething...
+line 7.2
+line 8.0  Yumemi Okazaki: That prevents the energy imbalance.
+line 8.1
+line 8.2
+line 9.0  Yumemi Okazaki: Mmm, bliss. To think there's this much
+line 9.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\smagic.
+line 9.2  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sNow, shall I finish with the next one?
+line 10.0  Yumemi Okazaki: Yes. I've got plenty of data now.
+line 10.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sWell, time to head home.
+line 10.2
