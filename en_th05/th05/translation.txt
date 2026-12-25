@@ -1754,7 +1754,7 @@ line 33  Marisa: ...I think I'll pass.
 after 33
   gaiji 9
 line 34  Reimu:  Still, so you actually live in a proper house～
-line 35  \s\s\s\s\s\s\s\sYou pop up anywhere, so I figured mosquito larva.
+line 35  \s\s\s\s\s\s\s\sTook you for a mosquito larva, the way you pop up.
 line 36  Marisa: Hey, you!
 after 36
   gaiji 20
