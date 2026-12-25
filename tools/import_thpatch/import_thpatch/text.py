@@ -1,4 +1,6 @@
-"""Turns thcrap's text into the text of a translation.txt line."""
+"""Turns thcrap's text into the text of the TOML files of a translation."""
+
+import re
 
 NOTE_MARK = "\x14"  # starts a translator note, which runs to the end
 
@@ -53,19 +55,48 @@ def plain_text(text: str) -> str:
     return "".join(out)
 
 
-_ESCAPES = {"#": "\\#", "\n": "\\n", "\t": "\\t", "\r": "\\r", "\\": "\\\\"}
+_ESCAPES = {"\b": "\\b", "\t": "\\t", "\n": "\\n", "\f": "\\f", "\r": "\\r", '"': '\\"', "\\": "\\\\"}
+_BARE = re.compile(r"[A-Za-z0-9_-]+")
 
 
-def escape(text: str) -> str:
-    """Returns text written in translation.txt's escapes, so that it reads
-    back whole: the spaces at its ends as \\s, and '#', line breaks, tabs,
-    carriage returns and backslashes escaped."""
-    first = len(text) - len(text.lstrip(" "))
-    last = len(text.rstrip(" "))
-    out = []
-    for i, c in enumerate(text):
-        if c == " " and (i < first or i >= last):
-            out.append("\\s")
+def toml_string(text: str) -> str:
+    """Returns text as a TOML basic string, with the other control
+    characters, such as the translator note mark, as \\uXXXX."""
+    out = ['"']
+    for c in text:
+        if c in _ESCAPES:
+            out.append(_ESCAPES[c])
+        elif c < " " or c == "\x7f":
+            out.append(f"\\u{ord(c):04X}")
         else:
-            out.append(_ESCAPES.get(c, c))
+            out.append(c)
+    out.append('"')
     return "".join(out)
+
+
+def toml_key(key: str) -> str:
+    """Returns key as one part of a TOML key: bare when TOML allows it, else
+    a basic string."""
+    return key if _BARE.fullmatch(key) else toml_string(key)
+
+
+def toml_file(header: str, tables: dict[str, dict[str, str | int | bool]]) -> str:
+    """Returns a TOML file: a comment of header, the keys of table "" at the
+    top, then each other table under its [header]. Keys are written as
+    they are, so a dotted key such as "rows.2" stays dotted and a key of
+    one part with dots must come from toml_key. Values are strings,
+    integers or booleans."""
+    blocks = [f"# {header}"]
+    for name, table in tables.items():
+        lines = [f"[{toml_key(name)}]"] if name else []
+        for key, value in table.items():
+            if isinstance(value, bool):
+                written = "true" if value else "false"
+            elif isinstance(value, int):
+                written = str(value)
+            else:
+                written = toml_string(value)
+            lines.append(f"{key} = {written}")
+        if lines:
+            blocks.append("\n".join(lines))
+    return "\n\n".join(blocks) + "\n"
