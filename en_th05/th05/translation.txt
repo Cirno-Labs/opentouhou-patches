@@ -2643,6 +2643,9 @@ image images/OP1.png
 [op/ms.pi]
 image images/MS.png
 
+[main/eye.cdg]
+image images/EYE.png 0 36
+
 [op/sl00.cdg]
 image images/SL00_NAME.png 5 24
 image images/SL00_TITLE.png 5 46

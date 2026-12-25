@@ -238,11 +238,64 @@ def portrait_labels() -> dict[str, Image.Image]:
     return images
 
 
+# The palette of main/eye.rgb (the logo at game start), by index.
+EYE = [
+    (0, 0, 0), (0, 0, 0), (119, 0, 119), (204, 85, 204), (0, 102, 0), (34, 170, 34),
+    (136, 0, 0), (255, 68, 68), (0, 0, 221), (153, 153, 255), (170, 170, 68), (255, 255, 85),
+    (238, 187, 170), (255, 238, 204), (238, 170, 187), (255, 255, 255),
+]
+
+
+def scribbles(pen: ImageDraw.ImageDraw, size: tuple[int, int], count: int, seed: str) -> None:
+    """Thin jagged strokes in blue, lilac and purple, like ink scratches."""
+    rng = random.Random(seed)
+    for _ in range(count):
+        x, y = rng.uniform(0, size[0]), rng.uniform(0, size[1])
+        color = EYE[rng.choices((8, 9, 2), (0.7, 0.2, 0.1))[0]]
+        dx, dy = rng.choice(((1, 0), (1, 0), (0, 1), (1, 1), (1, -1)))
+        for _ in range(rng.randint(4, 30)):
+            x2 = x + dx * rng.uniform(1, 4) + rng.uniform(-1, 1)
+            y2 = y + dy * rng.uniform(1, 4) + rng.uniform(-1, 1)
+            pen.line((x, y, x2, y2), fill=color + (255,))
+            x, y = x2, y2
+
+
+def ringed(image: Image.Image, mask: Image.Image, rings: list[tuple[int, int, int]], fill: tuple[int, int, int], core: tuple[int, int, int] | None = None) -> None:
+    """Paints text from its mask: outer rings first, then the fill, then a
+    core one pixel inside the strokes."""
+    for width, color in reversed(list(enumerate(rings, 1))):
+        image.paste(color + (255,), mask=mask.filter(ImageFilter.MaxFilter(2 * width + 1)))
+    image.paste(fill + (255,), mask=mask)
+    if core is not None:
+        image.paste(core + (255,), mask=mask.filter(ImageFilter.MinFilter(3)))
+
+
+def eye() -> Image.Image:
+    """The 東方怪綺談 logo over the game's start: its kanji band, rows 36-87."""
+    image = Image.new("RGBA", (288, 52), EYE[1] + (255,))
+    pen = ImageDraw.Draw(image)
+    scribbles(pen, image.size, 130, "EYE")
+    mask = Image.new("L", image.size)
+    ink = ImageDraw.Draw(mask)
+    ink.fontmode = "1"
+    # A small "Touhou" and a large "Kaikidan" on one baseline, as the
+    # logo sets 東方 smaller than 怪綺談.
+    small, large = font(SERIF_BOLD, 25), font(SERIF_BOLD, 40)
+    left = (image.width - ink.textlength("Touhou", font=small) - 5 - ink.textlength("Kaikidan", font=large)) / 2
+    baseline = 41
+    ink.text((left, baseline), "Touhou", font=small, fill=255, anchor="ls")
+    left += ink.textlength("Touhou", font=small) + 5
+    ink.text((left, baseline), "Kaikidan", font=large, fill=255, anchor="ls")
+    ringed(image, mask, [EYE[9], EYE[8]], EYE[13], EYE[15])
+    return image
+
+
 # Groups of PNGs, by the name given on the command line.
 PICTURES = {
     "OP1": lambda: {"OP1": op1()},
     "MS": lambda: {"MS": ms()},
     "SL": portrait_labels,
+    "EYE": lambda: {"EYE": eye()},
 }
 
 
