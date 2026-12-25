@@ -1,4 +1,4 @@
-"""Draws the picture patches of en_th01: our own backgrounds and English.
+"""Draws th01's picture patches in lang_en: our own backgrounds and English.
 
 Every pixel here is drawn by this script; nothing comes from the game.
 The port pastes each PNG at the position its `image` edit names and maps
@@ -8,7 +8,7 @@ transparent pixel keeps the original's. An ending sheet holds four
 
     tools/th01_images.py [NAME...]
 
-writes en_th01/th01/images/NAME.png for the named patches, or for all.
+writes lang_en/th01/images/NAME.png for the named patches, or for all.
 """
 
 import pathlib
@@ -18,7 +18,7 @@ from collections.abc import Callable
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th01/th01/images"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th01/images"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF = FONTS / "liberation/LiberationSerif-Regular.ttf"
 HAND = FONTS / "TTF/Comic.TTF"

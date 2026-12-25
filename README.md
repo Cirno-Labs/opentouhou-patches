@@ -1,8 +1,9 @@
 # opentouhou-en
 
-English translations for the opentouhou ports, as patches for the
-shared patches folder. Each patch is `<id>/patch.js` with the game's
-files under `<id>/<game>/`.
+English translations for the opentouhou ports of th01-th05, as one
+language pack for the shared patches folder: `lang_en/patch.js`, with
+each game's files under `lang_en/<game>/`, laid out like thpatch's
+language packs.
 
 The text and pictures here are our own: no picture holds pixels taken
 from an original game.

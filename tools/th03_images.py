@@ -1,4 +1,4 @@
-"""Draws the picture patches of en_th03: fills, dither and English text.
+"""Draws th03's picture patches in lang_en: fills, dither and English text.
 
 Every pixel here is drawn by this script; nothing comes from the game.
 On a PI picture, and on the CDG and CD2 sprites here (they have no
@@ -14,7 +14,7 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th03/th03/images"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th03/images"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF_ITALIC = FONTS / "liberation/LiberationSerif-Italic.ttf"
 SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"

@@ -1,4 +1,4 @@
-"""Draws the picture patches of en_th05: fills, starfields and English text.
+"""Draws th05's picture patches in lang_en: fills, starfields and English text.
 Every pixel here is drawn by this script; nothing comes from the game.
 On a PI picture a transparent pixel keeps the original's; on a CDG
 sprite it clears the pixel.
@@ -11,7 +11,7 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th05/th05/images"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th05/images"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF = FONTS / "liberation/LiberationSerif-Regular.ttf"
 SERIF_BOLD = FONTS / "liberation/LiberationSerif-Bold.ttf"

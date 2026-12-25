@@ -1,6 +1,6 @@
 # Translating a PC-98 game
 
-How en_th04 was made, as the recipe for the other PC-98 games. The
+How th04 in lang_en was made, as the recipe for the other PC-98 games. The
 format of translation.txt is in the port's docs/TRANSLATIONS.md; the keys
 each data file takes are in src/thNN/assets/translator/.
 

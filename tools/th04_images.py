@@ -1,4 +1,4 @@
-"""Draws the picture patches of en_th04: plain fills and English text.
+"""Draws th04's picture patches in lang_en: plain fills and English text.
 
 Every pixel here is drawn by this script; nothing comes from the game.
 The port pastes each PNG at the position its `image` edit names and maps
@@ -8,7 +8,7 @@ original's; on a CDG file with alpha or a BFT font, it clears it.
 
     tools/th04_images.py [NAME...]
 
-writes en_th04/th04/images/NAME.png for the named pictures, or for all.
+writes lang_en/th04/images/NAME.png for the named pictures, or for all.
 """
 
 import dataclasses
@@ -21,7 +21,7 @@ from collections.abc import Callable
 
 from PIL import Image, ImageDraw, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th04/th04/images"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th04/images"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF_ITALIC = FONTS / "liberation/LiberationSerif-Italic.ttf"
 SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"

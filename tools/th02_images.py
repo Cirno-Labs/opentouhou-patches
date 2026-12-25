@@ -1,4 +1,4 @@
-"""Draws the picture patches of en_th02: plain fills and English text.
+"""Draws th02's picture patches in lang_en: plain fills and English text.
 
 Every pixel here is drawn by this script; nothing comes from the game.
 The port pastes each PNG at the position its `image` edit names and maps
@@ -8,7 +8,7 @@ gaiji sheet it clears it.
 
     tools/th02_images.py [NAME...]
 
-writes en_th02/th02/images/NAME.png for the named pictures, or for all.
+writes lang_en/th02/images/NAME.png for the named pictures, or for all.
 """
 
 import math
@@ -19,7 +19,7 @@ from collections.abc import Callable
 
 from PIL import Image, ImageDraw, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th02/th02/images"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th02/images"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF_BOLD = FONTS / "liberation/LiberationSerif-Bold.ttf"
 SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"
