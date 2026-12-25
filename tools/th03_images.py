@@ -711,9 +711,10 @@ def dm3p() -> Image.Image:
     return image
 
 
-# DM2A: a fizzle between two wisps of smoke, over a sky that steps
-# from white through cream and mauve to pink in a four-level ordered
-# dither, each level 12.5 rows deep.
+# DM2A and DM1F: a fizzle between two wisps of smoke, over a sky that
+# steps from white through cream and mauve to pink in a four-level
+# ordered dither, each level 12.5 rows deep. DM1F has the same panel
+# 200 rows further down, below its BONK!.
 DUSK_RAMP = [(240, 240, 240), (240, 224, 192), (208, 192, 192), (240, 96, 96)]
 
 
@@ -730,17 +731,29 @@ def dusk(x: int, y: int) -> Color:
     return base
 
 
-def dm2a() -> Image.Image:
-    image = Image.new("RGBA", (640, 400), CLEAR)
+def fizzle(image: Image.Image, top: int) -> None:
+    """The fizzle on the panel whose top row is top."""
     region = Image.new("L", image.size)
-    ImageDraw.Draw(region).polygon([(386, 40), (402, 40), (402, 87), (390, 87), (390, 70), (386, 64)], fill=255)
+    shape = [(386, 40), (402, 40), (402, 87), (390, 87), (390, 70), (386, 64)]
+    ImageDraw.Draw(region).polygon([(x, top + y) for x, y in shape], fill=255)
     pixels, inside = image.load(), region.load()
-    for y in range(40, 88):
+    for y in range(top + 40, top + 88):
         for x in range(386, 403):
             if inside[x, y]:
-                pixels[x, y] = dusk(x, y) + (255,)
+                pixels[x, y] = dusk(x, y - top) + (255,)
     face = font(HAND_BOLD, 16)
-    pen_text(image, [("fzz", face, 388, 54), ("fzz", face, 391, 80)], 16)
+    pen_text(image, [("fzz", face, 388, top + 54), ("fzz", face, 391, top + 80)], 16)
+
+
+def dm2a() -> Image.Image:
+    image = Image.new("RGBA", (640, 400), CLEAR)
+    fizzle(image, 0)
+    return image
+
+
+def dm1f() -> Image.Image:
+    image = dm_bonk((0, 200, 320, 400), (166, 297), DM_RED, 1)
+    fizzle(image, 200)
     return image
 
 
@@ -760,7 +773,7 @@ def dm3f() -> Image.Image:
 
 def endings() -> dict[str, Image.Image]:
     return {
-        "DM1F": dm_bonk((0, 200, 320, 400), (166, 297), DM_RED, 1),
+        "DM1F": dm1f(),
         "DM3A": dm_bonk((320, 0, 640, 200), (481, 98), DM_SALMON, 2),
         "DM3D": dm3d(),
         "DM1D": dm1d(),
