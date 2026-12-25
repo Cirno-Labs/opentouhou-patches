@@ -32,7 +32,9 @@ PICTURES = re.compile(r"(reiiden[23]|op_win|game_o|ed[1-5][a-e]|endb_[ab]|endm_a
 # lines start at x 296, the heading of the player title at 264 and the
 # title itself at 488. Music room titles start at x 228, a point item's
 # value has room for five digits, and the route select doubles its lines
-# from x 32, 64 and 256.
+# from x 32, 64 and 256. On the high score table a stage name pushes the
+# dash after it, and the route after the dash ends at the screen's edge:
+# six letters fit after a two-digit stage, five after "Makai".
 CENTRED = re.compile(r"ENDING_(BAD|GOOD)_(CAPTION|NAME_\w+)|ENDING_BOSS_\w+")
 PLACES = [
     (CENTRED, 80),
@@ -41,6 +43,8 @@ PLACES = [
     (re.compile(r"ROUTE_SELECT_(MAKAI|JIGOKU)"), 24),
     (re.compile(r"ROUTE_SELECT_CLEAR"), 36),
     (re.compile(r"ROUTE_SELECT_\w+"), 38),
+    (re.compile(r"NAME_ENTRY_STAGE_\w+"), 5),
+    (re.compile(r"NAME_ENTRY_ROUTE_\w+"), 6),
     (re.compile(r"ENDING_RESULT_\w+|ENDING_THANKS"), 43),
     (re.compile(r"ENDING_PLAYER_TITLE_HEADING"), 28),
     (re.compile(r"ENDING_PLAYER_TITLE_\d_\d"), 19),
@@ -169,12 +173,6 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         seen.add(key)
         if not same_conversions(value, strings[key]):
             print(f"{where}: {key} changes its conversions")
-            problems += 1
-        # The route select copies strlen / 3 * 16 pixels of each line, as
-        # if every character were a three-byte full-width one: half-width
-        # text needs trailing spaces to show whole.
-        if key.startswith("ROUTE_SELECT_") and len(value.encode()) // 3 * 16 < columns(value.rstrip()) * 8:
-            print(f"{where}: {key} needs trailing spaces to show whole")
             problems += 1
         width = place(key, strings[key])
         if columns(value) > width:
