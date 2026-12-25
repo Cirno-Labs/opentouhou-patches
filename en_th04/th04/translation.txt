@@ -147,11 +147,11 @@ VERDICT_GUTS                   = Guts
 VERDICT_SLOW                   = Slowdown rate
 VERDICT_SKILL                  = Your skill
 VERDICT_TIMES                  = times
-VERDICT_POINT                  = pts
+VERDICT_POINT                  = pt
 VERDICT_DOT                    = .
 VERDICT_PERCENT                = %
-VERDICT_UNKNOWN_SCORE          = ?????? pts
-VERDICT_UNKNOWN_SKILL          = No verdict: too much slowdown
+VERDICT_UNKNOWN_SCORE          = ??????pt
+VERDICT_UNKNOWN_SKILL          = Slowdown: no verdict
 NAME_ENTRY_SLOW_NOTICE         = Scores aren't recorded when playing in slow mode
 
 [main/_DM00.TXT]

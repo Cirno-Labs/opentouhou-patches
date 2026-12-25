@@ -315,8 +315,8 @@ def read_strings(header: pathlib.Path) -> dict[str, str]:
     }
 
 
-def dialogue_widths(text: str) -> list[int]:
-    """The columns of each row of a dialogue unit's text, in escapes."""
+def row_widths(text: str) -> list[int]:
+    """The columns of each row of a text written in escapes."""
     escapes = {"s": " ", "t": " ", "n": "\n", "#": "#", "\\": "\\"}
     plain = re.sub(r"\\(.)", lambda m: escapes.get(m.group(1), ""), text)
     return [len(row.encode("cp932", "replace")) for row in plain.split("\n")]
@@ -412,14 +412,14 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
     for (_, key), (where, row) in rows.items():
-        width = max(dialogue_widths(row))
+        width = max(row_widths(row))
         if width > DIALOGUE_LINE_WIDTH:
             print(f"{where}: dialogue row {key} is {width} columns, over {DIALOGUE_LINE_WIDTH}")
             problems += 1
     boxes: dict[tuple[str, str], list[tuple[int, int, str]]] = {}
     for (section, key), (where, row) in rows.items():
         box, _, number = key.rpartition(".")
-        breaks = len(dialogue_widths(row)) - 1
+        breaks = len(row_widths(row)) - 1
         boxes.setdefault((section, box), []).append((int(number), breaks, where))
     for (_, box), box_rows in boxes.items():
         pushed = 0

@@ -33,6 +33,9 @@ MUSIC_LINE_WIDTH = 38
 # holds 3 rows.
 DIALOGUE_LINE_WIDTH = 30
 DIALOGUE_BOX_ROWS = 3
+# The verdict's skill line runs into the diagonal art on its right:
+# these strings get no more columns than the original's.
+VERDICT_ART_STRINGS = ("VERDICT_POINT", "VERDICT_UNKNOWN_SCORE", "VERDICT_UNKNOWN_SKILL")
 VERDICT_ENTRIES = 26
 VERDICT_SIZE = 30
 
@@ -318,8 +321,8 @@ def read_strings(header: pathlib.Path) -> dict[str, str]:
     }
 
 
-def dialogue_widths(text: str) -> list[int]:
-    """The columns of each row of a dialogue unit's text, in escapes."""
+def row_widths(text: str) -> list[int]:
+    """The columns of each row of a text written in escapes."""
     escapes = {"s": " ", "t": " ", "n": "\n", "#": "#", "\\": "\\"}
     plain = re.sub(r"\\(.)", lambda m: escapes.get(m.group(1), ""), text)
     return [len(row.encode("cp932", "replace")) for row in plain.split("\n")]
@@ -375,6 +378,12 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             elif conversions(text) != conversions(strings[key]):
                 print(f"{where}: {key} changes its conversions")
                 problems += 1
+            elif key in VERDICT_ART_STRINGS:
+                width = max(row_widths(text.strip()))
+                default = len(strings[key].encode("cp932"))
+                if width > default:
+                    print(f"{where}: {key} is {width} columns, over the art at {default}")
+                    problems += 1
             seen_strings.add(key)
             continue
         words = line.split()
@@ -408,14 +417,14 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
     for (_, key), (where, row) in rows.items():
-        width = max(dialogue_widths(row))
+        width = max(row_widths(row))
         if width > DIALOGUE_LINE_WIDTH:
             print(f"{where}: dialogue row {key} is {width} columns, over {DIALOGUE_LINE_WIDTH}")
             problems += 1
     boxes: dict[tuple[str, str], list[tuple[int, int, str]]] = {}
     for (section, key), (where, row) in rows.items():
         box, _, number = key.rpartition(".")
-        breaks = len(dialogue_widths(row)) - 1
+        breaks = len(row_widths(row)) - 1
         boxes.setdefault((section, box), []).append((int(number), breaks, where))
     for (_, box), box_rows in boxes.items():
         pushed = 0
