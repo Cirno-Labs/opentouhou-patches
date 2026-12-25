@@ -5,9 +5,9 @@ language en
 [strings]
 MAIN_MENU_HELP_START           = Start the game\s
 MAIN_MENU_HELP_EXTRA_START     = Start the Extra Stage\s
-MAIN_MENU_HELP_HIGH_SCORES     = Show the current high scores\s
-MAIN_MENU_HELP_MUSIC_ROOM      = Enter the music room\s
-MAIN_MENU_HELP_OPTION          = Change various settings\s
+MAIN_MENU_HELP_HIGH_SCORES     = Show the high scores\s
+MAIN_MENU_HELP_MUSIC_ROOM      = Listen to music\s
+MAIN_MENU_HELP_OPTION          = Change the settings\s
 MAIN_MENU_HELP_QUIT            = Return to DOS\s
 MAIN_MENU_HELP_RANK_EASY       = Easy difficulty      (for beginners)\s\s\s\s\s\s\s\s\s\s
 MAIN_MENU_HELP_RANK_NORMAL     = Normal difficulty    (for everyone)\s\s\s\s\s\s\s\s\s\s\s
@@ -15,15 +15,15 @@ MAIN_MENU_HELP_RANK_HARD       = Hard difficulty      (for arcade players)\s\s\s
 MAIN_MENU_HELP_RANK_LUNATIC    = Very hard difficulty (for shooter fans)\s\s\s\s\s\s\s
 MAIN_MENU_HELP_LIVES           = Change the number of starting lives (except Extra)\s
 MAIN_MENU_HELP_BOMBS           = Change the number of bombs (except Extra)\s
-MAIN_MENU_HELP_MUSIC_OFF       = No background music\s
-MAIN_MENU_HELP_MUSIC_26K       = Music for 26K-compatible sound boards\s
-MAIN_MENU_HELP_MUSIC_86        = Music for 86-compatible sound boards\s
+MAIN_MENU_HELP_MUSIC_OFF       = No music at all\s
+MAIN_MENU_HELP_MUSIC_26K       = Music on 26K-compatible boards\s
+MAIN_MENU_HELP_MUSIC_86        = Music on 86-compatible boards\s
 MAIN_MENU_HELP_EFFECTS_OFF     = No sound effects\s
-MAIN_MENU_HELP_EFFECTS_FM      = Sound effects on the FM chip\s
+MAIN_MENU_HELP_EFFECTS_FM      = Effects on the FM chip\s
 MAIN_MENU_HELP_EFFECTS_BEEP    = Sound effects on the beeper\s
-MAIN_MENU_HELP_SLOW_ON         = Slow the game down on purpose where bullets are thick (for beginners)\s
-MAIN_MENU_HELP_SLOW_OFF        = Leave slowdown to the machine's speed (standard)\s
-MAIN_MENU_HELP_RESET           = Reset all of these options to the defaults\s
+MAIN_MENU_HELP_SLOW_ON         = Slow down on purpose where bullets are thick (for beginners)\s
+MAIN_MENU_HELP_SLOW_OFF        = Leave slowdown to the machine (standard)\s
+MAIN_MENU_HELP_RESET           = Reset all options to defaults\s
 MAIN_MENU_HELP_OPTION_QUIT     = Leave the options\s
 MAIN_MENU_HELP_START_EASY      = Start the game (Easy)\s
 MAIN_MENU_HELP_START_NORMAL    = Start the game (Normal)\s
@@ -84,7 +84,7 @@ MUSIC_ROOM_TRACK_2_6           = No.6       Illusory Dreamland\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_7           = No.7       Staking Your Life\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_8           = No.8    Himorogi, Burning Violet\s\s\s\s
 MUSIC_ROOM_TRACK_2_9           = No.9       Love-Colored Magic\s\s\s\s\s\s\s
-MUSIC_ROOM_TRACK_2_10          = No.10Eastern Wonderland～Wild Dance\s
+MUSIC_ROOM_TRACK_2_10          = No.10 Eastern Wonderland～Wild Dance
 MUSIC_ROOM_TRACK_2_11          = No.11       Complete Darkness\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_12          = No.12          Extra Love\s\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_13          = No.13     The Tank Girl's Dream\s\s\s\s\s
@@ -985,7 +985,7 @@ after 3.24.0
   gaiji 9
 
 [main/_DM05.TX2]
-line 0.0.0   Shinki: My? To think Yumeko
+line 0.0.0   Shinki: Oh? To think Yumeko
 line 0.0.1   \s\s\s\s\s\s\s\swould lose...
 line 0.1.0   Reimu: Come on out!
 line 0.2.0   Shinki: Of all I've made,
@@ -1011,8 +1011,8 @@ line 0.10.1  \s\s\s\s\s\s\shuman world so much!
 line 0.11.0  Shinki: Very well.
 line 0.11.1  \s\s\s\s\s\s\s\sI'll tell them later.
 line 0.12.0  Reimu: Not later, right now!
-line 0.13.0  Shinki: Well, it may well be
-line 0.13.1  \s\s\s\s\s\s\s\sright now.
+line 0.13.0  Shinki: Then again, it might
+line 0.13.1  \s\s\s\s\s\s\s\sbe right now.
 after 0.13.1
   gaiji 6
 line 0.14.0  Reimu: ?!
@@ -1032,7 +1032,7 @@ line 0.20.0  Reimu: Well, um...
 after 0.20.0
   gaiji 9
 line 0.21.0  Shinki: Here I come!!
-line 1.0.0   Shinki: My? To think Yumeko
+line 1.0.0   Shinki: Oh? To think Yumeko
 line 1.0.1   \s\s\s\s\s\s\s\swould lose...
 line 1.1.0   Marisa: Come on out!
 line 1.2.0   Shinki: If you beat Yumeko,
@@ -1067,7 +1067,7 @@ line 1.15.0  Marisa: Oh, I'd love that.
 after 1.15.0
   gaiji 6
 line 1.16.0  Shinki: Here I come!!
-line 2.0.0   Shinki: My? To think Yumeko
+line 2.0.0   Shinki: Oh? To think Yumeko
 line 2.0.1   \s\s\s\s\s\s\s\swould lose...
 line 2.1.0   Mima: Come on out.
 line 2.2.0   Shinki: Of all I've made,
@@ -1097,7 +1097,7 @@ line 2.13.0  Mima: I doubt it'll be much
 line 2.13.1  \s\s\s\s\s\sfun for you!!
 line 2.14.0  Shinki: Hmph, how cheeky!!
 line 2.15.0  Shinki: Here I come!!
-line 3.0.0   Shinki: My? To think Yumeko
+line 3.0.0   Shinki: Oh? To think Yumeko
 line 3.0.1   \s\s\s\s\s\s\s\swould lose...
 line 3.1.0   Yuuka: Come on out.
 line 3.2.0   Shinki: Of all I've made,
@@ -1412,7 +1412,7 @@ line 4   \s\s\s\s\s\s\s\s......And after that
 line 5   Reimu:  Aww, there are so many monsters here～
 after 5
   gaiji 9
-line 6   \s\s\s\s\s\s\s\sAnd this is a shrine～
+line 6   \s\s\s\s\s\s\s\sAnd this is supposed to be a shrine～
 after 6
   gaiji 9
   gaiji 9
@@ -1648,7 +1648,7 @@ line 48  Shinki: on their own. They come without my say-so.
 after 48
   gaiji 9
 line 49  Reimu:  So you mean...
-line 50  Shinki: Yes, now anyone can come, anytime, from anywhere.
+line 50  Shinki: Yes, it seems now anyone can come from anywhere.
 line 51  Reimu:  "It seems"...? Hey!
 after 51
   gaiji 9
@@ -2059,9 +2059,9 @@ line 0.0    No.1 <A Sacred Lot>
 line 0.2    \sTouhou Reiiden, PMD arrange ver.
 line 0.3    \sTitle theme
 delete 0.4
-line 0.5    \sI think it's been reborn pretty
-line 0.6    \scool, don't you? Still, how
-line 0.7    \snostalgic...
+line 0.5    \sI think it's been reborn pretty cool,
+line 0.6    \sdon't you? Still, how nostalgic...
+delete 0.7
 line 1.0    No.2 <Eternal Shrine Maiden>
 line 1.2    \sTouhou Reiiden, slight arrange ver.
 line 1.3    \sStages 1-4, Hell 16-19 theme
@@ -2089,10 +2089,10 @@ line 4.0    No.5 <Eastern Strange Discourse>
 line 4.1    \sTouhou Reiiden, fresh arrange ver.
 line 4.2    \sHell 6-9 theme
 delete 4.3
-line 4.4    \sThe very first piece I ever wrote
-line 4.5    \sfor a game, so I'm very attached to
-line 4.6    \sit. The "Touhou something" game
-line 4.7    \stitles come from this tune, too.
+line 4.4    \sThe very first piece I ever wrote for
+line 4.5    \sa game, so I'm very attached to it.
+line 4.6    \sThe "Touhou something" game titles
+line 4.7    \scome from this tune, too.
 delete 4.8
 line 5.0    No.6 <Angel's Legend>
 line 5.1    \sTouhou Reiiden, rich arrange ver.
@@ -2122,10 +2122,10 @@ line 8.0    No.9 <Magic Mirror>
 line 8.2    \sTouhou Reiiden, dream arrange ver.
 line 8.3    \sStage 15 theme
 delete 8.4
-line 8.5    \sThis one feels pretty good. A
-line 8.6    \smidgame can't do without a tune like
-line 8.7    \sthis (a bit of a mystery). And well,
-line 8.8    \stoday's tunes aren't much different,
+line 8.5    \sThis one feels pretty good. A midgame
+line 8.6    \scan't do without a tune like this
+line 8.7    \s(a bit of a mystery). And well,
+line 8.8    \stoday's tunes aren't too different...
 line 9.0    No.10 <The Legend of KAGE>
 line 9.2    \sTouhou Reiiden, dark arrange ver.
 line 9.3    \sMakai 16-19 theme
@@ -2147,29 +2147,29 @@ line 11.0    No.12 <Civilization of Magic>
 line 11.1    \sTouhou Reiiden, relaxed arrange ver.
 line 11.2    \sMakai final stage theme 2
 delete 11.3
-line 11.4    \sAlmost unused; the game plays it
-line 11.5    \sonly briefly. I actually wrote it
-line 11.6    \sfor the title, but couldn't use it
-line 11.7    \sthere... So the arrangement makes it
+line 11.4    \sAlmost unused; the game plays it only
+line 11.5    \sbriefly. I actually wrote it for the
+line 11.6    \stitle, but couldn't use it there...
+line 11.7    \sSo the arrangement makes it
 line 11.8    \stitle-like. (A favorite of mine)
 delete 11.9
 line 12.0    No.13 <Astral Angel>
-line 12.2    \sTouhou Reiiden, leisurely arrange
-line 12.3    \sver.
-line 12.4    \sHell final stage theme
-delete 12.5
-line 12.6    \sA tune that moves so fast you go
-line 12.7    \s"seriously?!" It's a patchwork of
-line 12.8    \sshort phrases. Did the arrangement
-line 12.9    \simprove it a lot?
+line 12.2    \sTouhou Reiiden, lazy arrange ver.
+line 12.3    \sHell final stage theme
+delete 12.4
+line 12.5    \sA tune that moves so fast you go
+line 12.6    \s"seriously?!" It's a patchwork of
+line 12.7    \sshort phrases. Did the arrangement
+line 12.8    \simprove it a lot?
+delete 12.9
 line 13.0    No.14 <Iris>
-line 13.2    \sTouhou Reiiden, June arrange ver.
-line 13.3    \s(?)
-line 13.4    \sEnding theme
-delete 13.5
-line 13.6    \sShort and nice. Picture an iris
-line 13.7    \sflower. You might even glimpse
-line 13.8    \sparadise. (Mostly a mystery)
+line 13.2    \sTouhou Reiiden, June arrange ver. (?)
+line 13.3    \sEnding theme
+delete 13.4
+line 13.5    \sShort and nice. Picture an iris
+line 13.6    \sflower. You might even glimpse
+line 13.7    \sparadise. (Mostly a mystery)
+delete 13.8
 
 [music/_music1.txt]
 line 0.0    No.1 <Eastern Wonderland～Pure Land>
@@ -2197,10 +2197,10 @@ line 5.4    \sTouhou Fuumaroku - Stage 3 theme
 delete 5.5
 line 5.6    \s*For 86-compatible sound only
 line 6.0    No.7 <Staking Your Life>
-line 6.4    \sTouhou Fuumaroku - Stage 3 boss
-line 6.5    \stheme
-delete 6.6
-line 6.7    \s*For 86-compatible sound only
+line 6.4    \sTouhou Fuumaroku - Stage 3 boss theme
+delete 6.5
+line 6.6    \s*For 86-compatible sound only
+delete 6.7
 line 7.0    No.8 <Himorogi, Burning Violet>
 line 7.4    \sTouhou Fuumaroku - Stage 4 theme
 line 7.5    ( Remix )
@@ -2312,10 +2312,10 @@ line 11.4    \sTouhou Yumejikuu -
 line 11.5    \sYumemi Okazaki's theme
 line 11.6    \s*For 86-compatible sound only
 line 12.0    No.13 <Non-Unified Magic Worlds>
-line 12.4    \sTouhou Yumejikuu - Midboss demo
-line 12.5    \stheme
-delete 12.6
-line 12.7    \s*For 86-compatible sound only
+line 12.4    \sTouhou Yumejikuu - Midboss demo theme
+delete 12.5
+line 12.6    \s*For 86-compatible sound only
+delete 12.7
 line 13.0    No.14 <Beloved Magic>
 line 13.4    \sTouhou Yumejikuu - Yumemi demo theme
 delete 13.5
@@ -2353,17 +2353,17 @@ line 21.2    \sTouhou Yumejikuu - Unused tune 1
 delete 21.3
 line 21.4    \sI used it while building the system,
 line 21.5    \sbefore making the characters. In the
-line 21.6    \send no character fit this tune, so
-line 21.7    \sit was scrapped.
+line 21.6    \send no character fit this tune, so it
+line 21.7    \swas scrapped.
 line 21.8    \s*For 86-compatible sound only
 delete 21.9
 line 22.0    No.23 <Starbow Dream>
 line 22.2    \sTouhou Yumejikuu - Unused tune 2
 line 22.3    \sA spacey? tune, very rare for me.
-line 22.4    \sIt's the only one that seemed to
-line 22.5    \ssuit a shooter, yet (or because of
-line 22.6    \sthat?) it was scrapped. (No
-line 22.7    \scharacter fit it, okay?)
+line 22.4    \sIt's the only one that seemed to suit
+line 22.5    \sa shooter, yet (or because of that?)
+line 22.6    \sit was scrapped. (No character fit
+line 22.7    \sit, okay?)
 line 22.8    \s*For 86-compatible sound only
 delete 22.9
 line 23.0    No.24 <Phantasmagoria>
@@ -2407,13 +2407,13 @@ line 11.4    \sTouhou Gensoukyou - Stage 5 theme
 line 12.0    No.13 <Sleeping Terror>
 line 12.4    \sTouhou Gensoukyou - Yuuka's theme 1
 line 13.0    No.14 <Dream Land>
-line 13.4    \sTouhou Gensoukyou - Final stage
-line 13.5    \stheme
+line 13.4    \sTouhou Gensoukyou - Final stage theme
+delete 13.5
 line 14.0    No.15 <Inanimate Dream>
 line 14.4    \sTouhou Gensoukyou - Yuuka's theme 2
 line 15.0    No.16 <Inevitably Forbidden Game>
-line 15.3    \sTouhou Gensoukyou - Extra Stage
-line 15.4    \stheme
+line 15.3    \sTouhou Gensoukyou - Extra Stage theme
+delete 15.4
 line 16.0    No.17 <Icemilk Magic>
 line 16.4    \sTouhou Gensoukyou - Mugetsu's theme
 line 17.0    No.18 <Innocence>
@@ -2421,8 +2421,8 @@ line 17.4    \sTouhou Gensoukyou - Gengetsu's theme
 line 18.0    No.19 <Days>
 line 18.4    \sTouhou Gensoukyou - Bad ending theme
 line 19.0    No.20 <Peaceful>
-line 19.4    \sTouhou Gensoukyou - Good ending
-line 19.5    \stheme
+line 19.4    \sTouhou Gensoukyou - Good ending theme
+delete 19.5
 line 20.0    No.21 <Arcadian Dream>
 line 20.4    \sTouhou Gensoukyou - Staff roll theme
 line 21.0    No.22 <Dwellers in Fantasy>
@@ -2430,9 +2430,9 @@ line 21.4    \sTouhou Gensoukyou -
 line 21.5    \sName registration theme
 line 22.0    No.23 <Lotus Road>
 line 22.2    \sTouhou Gensoukyou - Unused tune 1
-line 22.3    \sI meant it for Stage 1. But I
-line 22.4    \sthought it might be a bit too light,
-line 22.5    \sso I couldn't use it...
+line 22.3    \sI meant it for Stage 1. But I thought
+line 22.4    \sit might be a bit too light, so
+line 22.5    \sI couldn't use it...
 delete 22.6
 line 23.0    No.24 <Dreamy pilot>
 line 23.2    \sTouhou Gensoukyou - Unused tune 2
@@ -2449,15 +2449,15 @@ line 24.5    \sEven though it sounds nice～
 delete 24.6
 line 25.0    No.26 <Border Land>
 line 25.2    \sTouhou Gensoukyou - Unused tune 4
-line 25.3    \sI meant it for Stage 6. I thought
-line 25.4    \sthe final stage should feel more
-line 25.5    \ssubdued, so I scrapped it.
+line 25.3    \sI meant it for Stage 6. I thought the
+line 25.4    \sfinal stage should feel more subdued,
+line 25.5    \sso I scrapped it.
 delete 25.6
 line 26.0    No.27 <Magic Shop of Raspberry>
 line 26.2    \sTouhou Gensoukyou - Unused tune 5
 line 26.3    \sI meant it for the Extra Stage. I
-line 26.4    \sthought the Extra should be
-line 26.5    \slivelier, so I scrapped it in tears.
+line 26.4    \sthought the Extra should be livelier,
+line 26.5    \sso I scrapped it in tears.
 delete 26.6
 delete 26.7
 line 27.0    No.28 <Crescent Dream>
@@ -2486,8 +2486,8 @@ line 2.1    \sSara's theme
 line 2.2    \sThis tune pretty much decided the
 line 2.3    \simage of all the music this time. A
 line 2.4    \stouch of austerity (^^; plus
-line 2.5    \scuteness. (I hope) The melody feels
-line 2.6    \sa bit Gensokyo-colored, though...
+line 2.5    \scuteness. (I hope) The melody feels a
+line 2.6    \sbit Gensokyo-colored, though...
 delete 2.7
 delete 2.8
 line 3.0    No.4 <Dream Space-Time>
@@ -2514,18 +2514,18 @@ delete 5.7
 delete 5.8
 line 6.0    No.7 <Plastic Mind>
 line 6.1    \sAlice's theme
-line 6.2    \sHeard seriously(?), maybe it's a
-line 6.3    \sdark tune (^^; A shooter's Stage 3
-line 6.4    \sboss is a turning point, so I put in
-line 6.5    \sextra effort. (Not that I slacked on
-line 6.6    \sthe others...(^^;;; )
+line 6.2    \sHeard seriously(?), maybe it's a dark
+line 6.3    \stune (^^; A shooter's Stage 3 boss is
+line 6.4    \sa turning point, so I put in extra
+line 6.5    \seffort. (Not that I slacked on the
+line 6.6    \sothers...(^^;;; )
 delete 6.7
 delete 6.8
 line 7.0    No.8 <Maple Wise>
 line 7.2    \sStage 4 theme
 line 7.3    \sSuddenly a calm tune. (Is it?) This
-line 7.4    \sone was a real struggle. It paid
-line 7.5    \soff, and it came out cool. (Right?)
+line 7.4    \sone was a real struggle. It paid off,
+line 7.5    \sand it came out cool. (Right?)
 delete 7.6
 delete 7.7
 line 8.0    No.9 <Forbidden Magic>
@@ -2550,17 +2550,17 @@ line 10.7    \sfoe, and the tune went that way.
 line 10.8    \s(What way?)
 line 11.0    No.12 <the Last Judgement>
 line 11.3    \sStage 5 theme
-line 11.4    \sI think it came out feeling very
-line 11.5    \snear the end. Hmm, it's pretty cool.
+line 11.4    \sI think it came out feeling very near
+line 11.5    \sthe end. Hmm, it's pretty cool.
 line 11.6    \sI quite like it (^^)
 delete 11.7
 line 12.0    No.13 <Doll of Misery>
 line 12.1    \sYumeko's theme
-line 12.2    \sThis was hard work. I made the
-line 12.3    \schords more complex than ever. Maybe
-line 12.4    \smy first tune to take more than a
-line 12.5    \sday. I meant it to be darkish. I
-line 12.6    \slike it a lot, so give it a listen.
+line 12.2    \sThis was hard work. I made the chords
+line 12.3    \smore complex than ever. Maybe my
+line 12.4    \sfirst tune to take more than a day.
+line 12.5    \sI meant it to be darkish. I like it a
+line 12.6    \slot, so give it a listen.
 delete 12.7
 delete 12.8
 line 13.0    No.14 <World's End>
@@ -2614,11 +2614,11 @@ line 19.6    \scompletely halfway through...
 delete 19.7
 line 20.0    No.21 <Mystic Dream>
 line 20.2    \sStaff roll theme
-line 20.3    \sPretty short. That's because I
-line 20.4    \swanted to time the tune to the
-line 20.5    \sscreen. In other words, there's
-line 20.6    \slittle staff (the staff roll is
-line 20.7    \sshort) (lol)
+line 20.3    \sPretty short. That's because I wanted
+line 20.4    \sto time the tune to the screen.
+line 20.5    \sIn other words, there's little staff
+line 20.6    \s(the staff roll is short)
+line 20.7    \s(lol)
 line 21.0    No.22 <Peaceful Romancer>
 line 21.2    \sExtra ending theme
 line 21.3    \sI meant to write a light
@@ -2630,8 +2630,8 @@ delete 21.8
 line 22.0    No.23 <Resting Place of Souls>
 line 22.3    \sName registration theme
 line 22.4    \sI made it very Japanese-style.
-line 22.5    \sHonestly, this game could've had
-line 22.6    \smany more Japanese-style tunes...
+line 22.5    \sHonestly, this game could've had many
+line 22.6    \smore Japanese-style tunes...
 line 22.7    \s(lol)
 
 [op/_UDE.TXT]
