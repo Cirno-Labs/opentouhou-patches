@@ -1,0 +1,262 @@
+# An English translation of th03, our own.
+game th03
+language en
+
+[strings]
+BONUS_MAX_COMBO                  = MAX Combo              x\s
+BONUS_GAUGE_ATTACKS              = Gauge Attacks          x\s
+BONUS_BOSS_ATTACKS               = Boss Attacks           x\s
+BONUS_BOSS_REVERSALS             = Boss Reversals         x\s
+BONUS_BOSS_PANICS                = Boss Panics            x\s
+BONUS_TOTAL                      = \s\s\s\s\s\s\s\sTOTAL\s\s\s\s\s\s\s\s\s\s\s\s\s
+BONUS_WINNER                     = \s\s\s\s\s\s\s\s\s\sWINNER BONUS\s\s\s\s\s\s\s\s\s\s
+BONUS_ALL_CLEAR                  = \s\s\s\s\s\s\s\s\s\s\s\sALL CLEAR!!\s\s\s\s\s\s\s\s\s
+BONUS_LIVES_LEFT                 = Lives Left             x\s
+STAGE_INTRO_TITLE_REIMU          = \sShrine Maiden of Tradition\s
+STAGE_INTRO_TITLE_MIMA           = Spirit of the Eternal Dream\s
+STAGE_INTRO_TITLE_MARISA         = Of Magic and Crimson Dreams\s
+STAGE_INTRO_TITLE_ELLEN          = Busy Witch Dreaming of Love\s
+STAGE_INTRO_TITLE_KOTOHIME       = Princess Dreaming of Danmaku
+STAGE_INTRO_TITLE_KANA           = \sDreamless Poltergeist Girl\s
+STAGE_INTRO_TITLE_RIKAKO         = Science in Search of Dreams\s
+STAGE_INTRO_TITLE_CHIYURI        = \sDream Denizen Across Time\s\s
+STAGE_INTRO_TITLE_YUMEMI         = \s\s\s\s\s\sLegend of Dreams\s\s\s\s\s\s
+STAGE_INTRO_NAME_REIMU           = \s\sReimu Hakurei
+STAGE_INTRO_NAME_MIMA            = \s\s\s\s\s\sMima
+STAGE_INTRO_NAME_MARISA          = Marisa Kirisame
+STAGE_INTRO_NAME_ELLEN           = \s\s\s\sEllen
+STAGE_INTRO_NAME_KOTOHIME        = \s\s\sKotohime
+STAGE_INTRO_NAME_KANA            = \s\sKana Anaberal
+STAGE_INTRO_NAME_RIKAKO          = \sRikako Asakura
+STAGE_INTRO_NAME_CHIYURI         = Chiyuri Kitashirakawa
+STAGE_INTRO_NAME_YUMEMI          = \sYumemi Okazaki
+MUSIC_ROOM_TRACK_1               = NO.1  Dream Transcending Spacetime
+MUSIC_ROOM_TRACK_2               = NO.2          Selection\s\s\s\s\s\s\s\s\s
+MUSIC_ROOM_TRACK_3               = NO.3  Eastern Strange Love Tale\s
+MUSIC_ROOM_TRACK_4               = NO.4        Reincarnation\s\s\s\s\s\s\s
+MUSIC_ROOM_TRACK_5               = NO.5          Dim. Dream\s\s\s\s\s\s\s\s
+MUSIC_ROOM_TRACK_6               = NO.6   Tabula rasa ~ Blank Girl\s
+MUSIC_ROOM_TRACK_7               = NO.7      Maniacal Princess\s\s\s\s\s
+MUSIC_ROOM_TRACK_8               = NO.8  Vanishing Dream ~ Lost Dream
+MUSIC_ROOM_TRACK_9               = NO.9   Dream Battle ~ Dream War\s
+MUSIC_ROOM_TRACK_10              = NO.10 Magic Duel! ~ Fight it out!
+MUSIC_ROOM_TRACK_11              = NO.11       Sailor of Time\s\s\s\s\s\s
+MUSIC_ROOM_TRACK_12              = NO.12    Strawberry Crisis!!\s\s\s\s
+MUSIC_ROOM_TRACK_13              = NO.13 Non-Unified Magic World Theory
+MUSIC_ROOM_TRACK_14              = NO.14       Beloved Magic\s\s\s\s\s\s\s
+MUSIC_ROOM_TRACK_15              = NO.15       Eternal Dream\s\s\s\s\s\s\s
+MUSIC_ROOM_TRACK_16              = NO.16      Eastern Blue Sky\s\s\s\s\s
+MUSIC_ROOM_TRACK_17              = NO.17     Eternal Full Moon\s\s\s\s\s
+MUSIC_ROOM_TRACK_18              = NO.18       Maple Dream...\s\s\s\s\s\s
+MUSIC_ROOM_TRACK_19              = NO.19 Holiday of the Spirit Folk
+MUSIC_ROOM_QUIT                  = \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sQuit\s\s\s\s\s\s\s\s\s\s\s
+HIGH_SCORES_NO_ENTRY             = \s\sNo Entry!\s
+HIGH_SCORES_CHARACTER_REIMU      = \s\s\sReimu\s\s\s\s
+HIGH_SCORES_CHARACTER_MIMA       = \s\s\s\sMima\s\s\s\s
+HIGH_SCORES_CHARACTER_MARISA     = \s\s\sMarisa\s\s\s
+HIGH_SCORES_CHARACTER_ELLEN      = \s\s\sEllen\s\s\s\s
+HIGH_SCORES_CHARACTER_KOTOHIME   = \s\sKotohime\s\s
+HIGH_SCORES_CHARACTER_KANA       = \s\s\s\sKana\s\s\s\s
+HIGH_SCORES_CHARACTER_RIKAKO     = \s\s\sRikako\s\s\s
+HIGH_SCORES_CHARACTER_CHIYURI    = \s\sChiyuri\s\s\s
+HIGH_SCORES_CHARACTER_YUMEMI     = \s\s\sYumemi\s\s\s
+ENDING_NAME_REIMU                = \s\sReimu Hakurei
+ENDING_NAME_MIMA                 = \s\s\s\s\s\sMima
+ENDING_NAME_MARISA               = Marisa Kirisame
+ENDING_NAME_ELLEN                = \s\s\s\sEllen
+ENDING_NAME_KOTOHIME             = \s\s\sKotohime
+ENDING_NAME_KANA                 = \s\sKana Anaberal
+ENDING_NAME_RIKAKO               = \sRikako Asakura
+ENDING_NAME_CHIYURI              = Chiyuri Kitashirakawa
+ENDING_NAME_YUMEMI               = \sYumemi Okazaki
+ENDING_DIFFICULTY_EASY           = \s\s\s\s\sEasy
+ENDING_DIFFICULTY_NORMAL         = \s\s\s\sNormal
+ENDING_DIFFICULTY_HARD           = \s\s\s\s\sHard
+ENDING_DIFFICULTY_LUNATIC        = \s\s\sLunatic
+
+# Reimu's story.
+[@00DM0.TXT]
+line 0  Reimu:  Well, I was the strongest after all.
+line 1  \s\s\s\s\s\s\s\sYep, now I can finally get into the ruins.
+line 2  Reimu:  ............ I wonder what's inside.
+line 3  Reimu:  ...Huh?
+line 4  \s\s\s\s\s\s\s\sWhat is all this?
+line 5  \s\s\s\s\s\s\s\sThere's so much weird stuff~.
+line 6  Reimu:  ...These are the ruins~?
+line 7  ??:     Don't move!!
+line 8  Reimu:  Eek?! What, what is this~??
+line 9  ??:     So you're the strongest magician, eh?
+line 10  \s\s\s\s\s\s\s\s...You're coming with us, right now.
+line 11  Reimu:  What are you going on about, all of a sudden!!
+line 12  ??:     It's small, but it's a deadly weapon.
+line 13  \s\s\s\s\s\s\s\sYou'd better not resist, for your own good.
+line 14  Reimu:  !
+line 15  Reimu:  ...What are these ruins, anyway?
+line 16  \s\s\s\s\s\s\s\s...Wait, are you, like, an ancient person or a mummy\n\s\s\s\s\s\s\s\sor something?
+line 17  ??:     As if!!
+line 18  ??:     Besides, how do you even look at this place and\n\s\s\s\s\s\s\s\sthink "ruins"?
+line 19  Reimu:  Well, uh...
+line 20  ??:     Anyway, you're coming with us.
+line 21  Reimu:  Hey, wai-
+line 22  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
+line 23  ??:     Who told you to welcome her like THAT?!
+line 24  ??:     But~ it's more fun this way.
+line 25  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
+line 26  ??:     You'll scare our precious guest!!
+line 27  Reimu:  Um, er~...
+line 28  ??:     Oh, pardon me. That was a strange welcome.
+line 29  Reimu:  Never mind that, who are you people?
+line 30  Yumemi: I am the captain of this ship, Yumemi Okazaki.
+line 31  \s\s\s\s\s\s\s\sA pleasure to meet you.
+line 32  Chiyuri: And I'm the crew, Chiyuri. Chiyuri Kitashirakawa.
+line 33  \s\s\s\s\s\s\s\s\sNice to meet ya.
+line 34  Reimu:  Hold on. Did you just say "ship"?
+line 35  \s\s\s\s\s\s\s\sWait, this thing is a ship?
+line 36  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or swarming\n\s\s\s\s\s\s\s\sthrough outer space.
+line 37  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
+line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that doesn't\n\s\s\s\s\s\s\s\sfit the Grand Unified Theory.
+line 39  Yumemi: And I've found one already~ That power of yours...
+line 40  Yumemi: Ahh, to see magic with my own eyes~
+line 41  Reimu:  It's not magic.
+line 42  Yumemi: Ahh, to see magic with my own eyes~
+line 43  Reimu:  I told you, it's Taoist arts.
+line 44  Yumemi: It's ma-gic, isn't it?!
+line 45  Reimu:  ..... Whatever, I don't care.
+line 46  Reimu:  Anyway, I don't really get it, but you're giving me\n\s\s\s\s\s\s\s\ssomething, right?
+line 47  Yumemi: What do you mean?
+line 48  Reimu:  It said so on this flyer!
+line 49  Chiyuri: Oh, I wrote that.
+line 50  Yumemi: A flyer? Let me see?
+line 51  Yumemi: Let's see...
+line 52  \s\s\s\s\s\s\s\s"Ancient ruins~
+line 53  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sThe Ruins of Dreams
+line 54  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sOpen today at 10:00
+line 55  \s\s\s\s\s\s\s\sEveryone who visits these ruins gets a present that\n\s\s\s\s\s\s\s\swill make them happy. We look forward to your\n\s\s\s\s\s\s\s\svisit."
+line 56  Yumemi: ........ What on earth is this.
+line 57  \s\s\s\s\s\s\s\sAnd you actually came here after reading a flyer\n\s\s\s\s\s\s\s\slike this?
+line 58  Reimu:  Ahahahahaha
+line 59  Reimu:  But you're giving me something, right?
+line 60  Yumemi: ...Well, since it's written here, I suppose I have\n\s\s\s\s\s\s\s\sno choice.
+line 61  \s\s\s\s\s\s\s\sI want to study your power. I'll research magic\n\s\s\s\s\s\s\s\sthoroughly and get my revenge on the academic\n\s\s\s\s\s\s\s\ssociety!
+line 62  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
+line 63  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
+line 64  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
+line 65  Chiyuri: And they laughed their heads off.
+line 66  Yumemi: ...Anyway, if your magic really is strong, I'll\n\s\s\s\s\s\s\s\sgrant you a wish, within my means.
+line 67  Chiyuri: But if it's weak, never mind.
+line 68  Yumemi: That's fine with you, right?
+line 69  Reimu:  If I get a wish out of it, then OK~
+line 70  Yumemi: Well then, Chiyuri. Do your best~
+line 71  \s\s\s\s\s\s\s\sMeanwhile, I'll be observing the world of magic.
+line 72  Chiyuri: Wait, by any chance...
+line 73  Yumemi: I'm telling you to fight that girl!?
+line 74  Chiyuri: Aaagh, I knew it~~~
+line 75  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!! BONK!!
+line 76  Yumemi: Stop grumbling and go fight her already!!
+line 77  \s\s\s\s\s\s\s\sYou've got the science magic I built, don't you?
+line 78  \s\s\s\s\s\s\s\sYou'll probably lose anyway, but don't you dare lose\n\s\s\s\s\s\s\s\squickly. I'm collecting valuable data in the\n\s\s\s\s\s\s\s\smeantime!
+line 79  Chiyuri: Oh, fine...
+line 80  Chiyuri: Let's go!!
+line 81  Reimu:  It's not magic, it's Taoist arts, though...
+
+[@00DM1.TXT]
+line 0  Yumemi: Chiyuri! You lost way too fast!!
+line 1  Chiyuri: But~.
+line 2  Yumemi: No buts!
+line 3  \s\s\s\s\s\s\s\sI couldn't get nearly enough data!!
+line 4  Yumemi: Honestly. If you'd won, we could have knocked her\n\s\s\s\s\s\s\s\sout
+line 5  \s\s\s\s\s\s\s\sand taken her home with us!!
+line 6  Reimu:  What did you say?!
+line 7  Yumemi: That's right. I found a wonderful power called magic\n\s\s\s\s\s\s\s\sin this world
+line 8  \s\s\s\s\s\s\s\s...I can't stand just observing it anymore.
+line 9  Yumemi: I'll take you home as a test subject, study your\n\s\s\s\s\s\s\s\spower down to the last detail, and make it mine!!
+line 10  Reimu:  I knew that "grant a wish" story sounded too good to\n\s\s\s\s\s\s\s\sbe true.
+line 11  Reimu:  But I beat the science magic you built.
+line 12  \s\s\s\s\s\s\s\sJust how do you plan to beat me?
+line 13  Yumemi: My science magic is only fake magic after all... It\n\s\s\s\s\s\s\s\scan't beat the real thing...
+line 14  \s\s\s\s\s\s\s\sIt used no magic power. It was just made from\n\s\s\s\s\s\s\s\spositive photons and light waves.
+line 15  Yumemi: I have no magic power, but I do have science.
+line 16  \s\s\s\s\s\s\s\sAnd while I'm at it, I'm well versed in the occult\n\s\s\s\s\s\s\s\stoo.
+line 17  Reimu:  What does the occult have to do with anything?
+line 18  Yumemi: Nothing. (flatly)
+line 19  Yumemi: Well, fine. Let's have a match. If you win, I'll\n\s\s\s\s\s\s\s\sgrant your wish as promised. But if I win, you're\n\s\s\s\s\s\s\s\scoming to my world. Agreed?
+line 20  Yumemi: Not that saying no would do you any good.
+line 21  Reimu:  I won't lose anyway! Here I come!
+line 22  Yumemi: Wait a moment. I'll go change into my battle\n\s\s\s\s\s\s\s\sclothes.
+line 23  Reimu:  So much for tension...
+line 24  Yumemi: All right, let's do this.
+line 25  Chiyuri: She just threw on a cape.....
+line 26  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sWHACK!!
+line 27  Yumemi: Give it your all! I can't take you home if you're\n\s\s\s\s\s\s\s\sdead.
+line 28  Reimu:  Same goes for you!!
+line 29  Yumemi: Here I come, for real!!
+line 30  Reimu:  It's not magic, it's Taoist arts, though.
+
+[@00ED.TXT]
+line 0  Yumemi: So I really can't beat a true magician, can I?
+line 1  Yumemi: That's so frustrating! Why wasn't I born in this\n\s\s\s\s\s\s\s\sworld too?!
+line 2  Yumemi: ...In that case, I'll show you all the true power of\n\s\s\s\s\s\s\s\sscience!
+line 3  Yumemi: Come forth, my planet-destroying four-dimensional\n\s\s\s\s\s\s\s\spositron bomb~~~!!
+line 4  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
+line 5  Chiyuri: Knock it off already!
+line 6  Chiyuri: If you did that, we'd go down in history as\n\s\s\s\s\s\s\s\s\scriminals.
+line 7  Yumemi: Folding chairs hu~rt~!
+line 8  Yumemi: Honestly, obviously I was joking!
+line 9  Yumemi: Well, it can't be helped. I'll give up on magic.
+line 10  Yumemi: But I got lots of data, so I'll put it together and\n\s\s\s\s\s\s\s\ssubmit it to the academy.
+line 11  Yumemi: "Magic is real! And it is closely tied to religion.\n\s\s\s\s\s\s\s\sIt is religion that will solve our energy and\n\s\s\s\s\s\s\s\senvironmental problems and save humankind..."
+line 12  Chiyuri: I think that's kinda off.
+line 13  Yumemi: Anyway, a promise is a promise. I'll grant your\n\s\s\s\s\s\s\s\swish.
+line 14  Reimu:  Really? Yay!
+line 15  Yumemi: ...Just so you know, I'm only human too, so nothing\n\s\s\s\s\s\s\s\scrazy.
+line 16  Reimu:  Okay then. Let's see...
+line 17  Reimu:  ...What CAN you do?
+line 18  Yumemi: Well, um, you know.
+line 19  Reimu:  Oh well. Cleaning the big shrine every day is a real\n\s\s\s\s\s\s\s\spain. So can't you make it so the cleaning gets\n\s\s\s\s\s\s\s\sdone, swish swish swish?
+line 20  Yumemi: Hmm! OK!
+line 21  \s\s\s\s\s\s\s\sLet's see, then I'll give you a housework android.
+line 22  Reimu:  Ooh~!
+line 23  Yumemi: Come forth, Mul*i~!
+line 24  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
+line 25  Chiyuri: Whoa, that one's trouble!
+line 26  Yumemi: Fine. Something safe, then.
+line 27  Yumemi: She does our housework, but I'll give her to you.
+line 28  Reimu:  Yes, yes, that's the idea! But are you sure?
+line 29  Yumemi: A promise is a promise. Besides, I'll have Chiyuri\n\s\s\s\s\s\s\s\sdo the cleaning, so it's fine.
+line 30  Chiyuri: Whaaat~.
+line 31  Yumemi: You've been whacking me on the head all day, haven't\n\s\s\s\s\s\s\s\syou?
+line 32  Yumemi: Now, her name is Rukoto. She runs semi-permanently,\n\s\s\s\s\s\s\s\sand besides cleaning she does cooking, laundry and\n\s\s\s\s\s\s\s\smore. An all-purpose android.
+line 33  Reimu:  Thank you, Dora*mon!
+line 34  Yumemi: Who are you calling that?!
+line 35  Yumemi: Well, we'll be going home. Take care~!
+line 36  \s\s\s\s\s\s\s\sSome time later.....
+line 37  Marisa: Heeey. I came to play~.
+line 38  \s\s\s\s\s\s\s\sHow's the cleaning robot working out?
+line 39  Marisa: ............
+line 40  Reimu:  Oh, Marisa. I'm just having some tea.
+line 41  \s\s\s\s\s\s\s\sWait, what are you doing, Marisa?
+line 42  Marisa: Well, I walked into the shrine and got hit with this\n\s\s\s\s\s\s\s\sright away.
+line 43  Reimu:  What's wrong?
+line 44  Marisa: It felt so much like a real shrine that I got a\n\s\s\s\s\s\s\s\slittle dizzy.
+line 45  Reimu:  Marisa, "dizzy"? You fell flat on your face...
+line 46  Marisa: Well, you know. Um.
+line 47  Marisa: Anyway, is the cleaning going well?
+line 48  Reimu:  About that. When I ask Rukoto to clean...
+line 49  \s\s\s\s\s\s\s\sshe starts cleaning with a really happy look.
+line 50  Reimu:  But she cleans with a broom, and she's super clumsy\n\s\s\s\s\s\s\s\sat it.
+line 51  Reimu:  It takes forever, and I end up having to help\n\s\s\s\s\s\s\s\sanyway.
+line 52  Reimu:  Honestly, they've got science good enough to build\n\s\s\s\s\s\s\s\san android, so why not make her actually useful?
+line 53  Marisa: Maybe it's a hobby.
+line 54  Rukoto: Um~. Where was I supposed to clean again?
+line 55  Reimu:  Clean anywhere you like.
+line 56  Rukoto: O~kay!
+line 57  Marisa: A-Anyway, what does Rukoto run on?
+line 58  Reimu:  That's the mystery.
+line 59  \s\s\s\s\s\s\s\sShe doesn't seem to eat anything, and she has no\n\s\s\s\s\s\s\s\sfuel cap anywhere,
+line 60  \s\s\s\s\s\s\s\sbut they said she runs semi-permanently.
+line 61  Marisa: Doesn't "semi-permanently" just mean longer than her\n\s\s\s\s\s\s\s\sowner will live? Otherwise it'd break the law of\n\s\s\s\s\s\s\s\sconservation of energy.
+line 62  Reimu:  True. Then maybe she has some kind of battery that\n\s\s\s\s\s\s\s\scan't be replaced.
+line 63  Marisa: Who knows~. Maybe she sucks out your life force\n\s\s\s\s\s\s\s\snight after night, Reimu~.
+line 64  Reimu:  Eww, don't scare me~. Jeez.
+line 65  Rukoto: ~~
+line 66  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
