@@ -113,8 +113,16 @@ line 33  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 34  Reimu:  Hold on. Did you just say "ship"?
 line 35  \s\s\s\s\s\s\s\sWait, this thing is a ship?
 line 36  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
-line 37  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
+line 37  Yumemi: This ship is what's called a\s
+  color 2
+  text  Possibility Space\n\s\s\s\s\s\s\s\sTraveler
+  color 1
+  text  .
+line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the\s
+  color 2
+  text  Grand Unified Theory
+  color 1
+  text  .
 line 39  Yumemi: And I've found one already～ That power of yours...
 line 40  Yumemi: Ahh, to see magic with my own eyes～
 line 41  Reimu:  It's not magic.
@@ -140,9 +148,9 @@ line 60  Yumemi: ...Well, since it's written here, I suppose I have\n\s\s\s\s\s\
 line 61  \s\s\s\s\s\s\s\sI want to study your power. I'll research magic\n\s\s\s\s\s\s\s\sthoroughly and get my revenge on the academic\n\s\s\s\s\s\s\s\ssociety!
 line 62  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
 line 63  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
-before 64
+line 64  \s\s\s\s\s\s\s\s\s
   color 4
-line 64  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
+  text  And she announced it to the whole academy.
 line 65  Chiyuri: And they laughed their heads off.
 line 66  Yumemi: ...Anyway, if your magic really is strong, I'll\n\s\s\s\s\s\s\s\sgrant you a wish, within my means.
 line 67  Chiyuri: But if it's weak, never mind.
@@ -302,8 +310,16 @@ line 33  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 34  Mima:   Hold on. Did you just say "ship"?
 line 35  \s\s\s\s\s\s\s\sWait, is this place a ship?
 line 36  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
-line 37  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
+line 37  Yumemi: This ship is what's called a\s
+  color 2
+  text  Possibility Space\n\s\s\s\s\s\s\s\sTraveler
+  color 1
+  text  .
+line 38  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the\s
+  color 2
+  text  Grand Unified Theory
+  color 1
+  text  .
 line 39  Yumemi: And I've found one already～ That power of yours...
 line 40  Yumemi: Ahh, to see magic with my own eyes～
 line 41  Mima:   While we're at it, I'm not human, you know.
@@ -319,9 +335,9 @@ line 50  \s\s\s\s\s\s\s\sI want to study your power. I'll research magic\n\s\s\s
 line 51  Mima:   The academic society?
 line 52  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
 line 53  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
-before 54
+line 54  \s\s\s\s\s\s\s\s\s
   color 4
-line 54  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
+  text  And she announced it to the whole academy.
 line 55  Chiyuri: And they laughed their heads off.
 line 56  Mima:   Heh, is that so.
 line 57  Yumemi: ...Anyway, if your magic power is really strong, my\n\s\s\s\s\s\s\s\sresearch will be complete.
@@ -457,8 +473,16 @@ line 29  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 30  Marisa: A ship?
 line 31  \s\s\s\s\s\s\s\sThis is a ship～?
 line 32  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
-line 33  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 34  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
+line 33  Yumemi: This ship is what's called a\s
+  color 2
+  text  Possibility Space\n\s\s\s\s\s\s\s\sTraveler
+  color 1
+  text  .
+line 34  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the\s
+  color 2
+  text  Grand Unified Theory
+  color 1
+  text  .
 line 35  Marisa: So it wasn't a mansion with a funny interior,
 line 36  \s\s\s\s\s\s\s\sit was a ship with a crazy interior.
 line 37  Yumemi: !? Anyway, I've found it～ That power of yours...
@@ -631,7 +655,11 @@ line 45  Ellen:  Ahahahahaha～
 line 46  Yumemi: Anyway, I can give you something, but there are\n\s\s\s\s\s\s\s\sconditions.
 line 47  Ellen:  What are they?
 line 48  Yumemi: First, you help me with my research.
-line 49  Yumemi: I've been searching for magic with this Possibility\n\s\s\s\s\s\s\s\sSpace Traveler. I want to prove magic power exists,\n\s\s\s\s\s\s\s\sso I want to see your power. And second,
+line 49  Yumemi: I've been searching for magic with this\s
+  color 2
+  text  Possibility\n\s\s\s\s\s\s\s\sSpace Traveler
+  color 1
+  text  . I want to prove magic power exists,\n\s\s\s\s\s\s\s\sso I want to see your power. And second,
 line 50  Yumemi: your magic power must be truly great.
 line 51  Yumemi: So, if you meet those two conditions, I'll grant\n\s\s\s\s\s\s\s\syou a wish, as long as it's within my means.
 line 52  Ellen:  You'll grant my wish～? Yaaay!
@@ -764,8 +792,16 @@ line 28  Chiyuri: And I'm the crew, Chiyuri. Chiyuri Kitashirakawa.
 line 29  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 30  Kotohime: A ship?
 line 31  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
-line 32  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 33  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
+line 32  Yumemi: This ship is what's called a\s
+  color 2
+  text  Possibility Space\n\s\s\s\s\s\s\s\sTraveler
+  color 1
+  text  .
+line 33  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the\s
+  color 2
+  text  Grand Unified Theory
+  color 1
+  text  .
 line 34  Kotohime: I see, so these are the ruins of a ship. (They\n\s\s\s\s\s\s\s\s\s\saren't.)
 line 35  Yumemi: Ahh, I'm so happy～
 line 36  \s\s\s\s\s\s\s\sTo see real magic with my own eyes～
@@ -782,9 +818,9 @@ line 46  Kotohime: You could say that.
 line 47  Yumemi: Honestly～. ...Anyway, I want to study your power.\n\s\s\s\s\s\s\s\sI want to research magic thoroughly.
 line 48  Chiyuri: The professor presented a theory to the academy,\n\s\s\s\s\s\s\s\s\sthat there's a power in this world outside the\n\s\s\s\s\s\s\s\s\sGrand Unified Theory, that is, magic:
 line 49  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s"Non-Unified Magic World Theory"
-before 50
+line 50  \s\s\s\s\s\s\s\s\s
   color 4
-line 50  \s\s\s\s\s\s\s\s\sAnd she announced it to the whole academy.
+  text  And she announced it to the whole academy.
 line 51  Chiyuri: And they laughed their heads off.
 line 52  Yumemi: ...Anyway, if your magic really is strong, I'll\n\s\s\s\s\s\s\s\sgrant you a wish, within my means.
 line 53  Chiyuri: But if it's weak, never mind.
@@ -921,8 +957,16 @@ line 36  \s\s\s\s\s\s\s\s\sNice to meet ya.
 line 37  Kana:   Wait a minute. Did you just say "ship"?
 line 38  \s\s\s\s\s\s\s\sDon't tell me this was a ship?
 line 39  Yumemi: Indeed it is. Though when I say ship, I don't mean\n\s\s\s\s\s\s\s\sbobbing on water, or floating on clouds, or\n\s\s\s\s\s\s\s\sswarming through outer space.
-line 40  Yumemi: This ship is what's called a Possibility Space\n\s\s\s\s\s\s\s\sTraveler.
-line 41  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
+line 40  Yumemi: This ship is what's called a\s
+  color 2
+  text  Possibility Space\n\s\s\s\s\s\s\s\sTraveler
+  color 1
+  text  .
+line 41  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the\s
+  color 2
+  text  Grand Unified Theory
+  color 1
+  text  .
 line 42  Yumemi: This place is full of magic. What a comparative\n\s\s\s\s\s\s\s\sphysicist lives for～
 line 43  Kana:   Anyway, I don't really get it, but where did you\n\s\s\s\s\s\s\s\speople spring up from? Like mosquito larvae.
 line 44  Yumemi: Why would we "spring up"?
@@ -1066,8 +1110,16 @@ line 30  \s\s\s\s\s\s\s\sI'm a professor of comparative physics.
 line 31  Chiyuri: I'm Chiyuri, Chiyuri Kitashirakawa.
 line 32  \s\s\s\s\s\s\s\s\sMiss Yumemi's assistant.
 line 33  Rikako: Oh, excuse me. I'm Rikako Asakura.
-line 34  Yumemi: As for your question, this is what's called a\n\s\s\s\s\s\s\s\sPossibility Space Traveler.
-line 35  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the Grand Unified Theory.
+line 34  Yumemi: As for your question, this is what's called a\n\s\s\s\s\s\s\s\s
+  color 2
+  text  Possibility Space Traveler
+  color 1
+  text  .
+line 35  \s\s\s\s\s\s\s\sI came here with it to look for a power that\n\s\s\s\s\s\s\s\sdoesn't fit the\s
+  color 2
+  text  Grand Unified Theory
+  color 1
+  text  .
 line 36  Rikako: Too many words I don't understand. Like Chiyuri\n\s\s\s\s\s\s\s\ssaid earlier, you mean you came from another world?
 line 37  Yumemi: That's right. You catch on quick.
 line 38  Rikako: May I ask one thing? What on earth is this place's\n\s\s\s\s\s\s\s\spower source?
