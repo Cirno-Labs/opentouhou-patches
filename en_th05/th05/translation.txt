@@ -268,3 +268,1100 @@ ALL_CAST_44                    = \s\s\s\sP.M.D. Program                         
 ALL_CAST_45                    = \s\s\s\sSpecial Thanks                             Aotaka
 ALL_CAST_46                    = \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sAmusement Makers
 ALL_CAST_47                    = \s\s\s\s\s\s\s\s\s\s\s\s\sand all test player and you ...\s
+
+[main/_DM00.TX2]
+line 0.0.0   Reimu: Umm~ Is this the right
+line 0.0.1   \s\s\s\s\s\s\sspot?
+line 0.1.0   Reimu: So how do you open the
+line 0.1.1   \s\s\s\s\s\s\sgate to Makai,\n\s\s\s\s\s\s\sanyway?
+after 0.1.1
+  gaiji 9
+line 0.2.0   ??: Hold it right there!!
+line 0.3.0   Reimu: ?!
+line 0.4.0   Sara: Thinking of going to\n\s\s\s\s\s\sMakai, are we?
+line 0.5.0   Reimu: That's the plan...
+line 0.6.0   Sara: Naturally, I won't let\n\s\s\s\s\s\syou through.
+after 0.6.0
+  gaiji 19
+line 0.7.0   Reimu: Is that so.
+line 0.8.0   Sara: ...
+after 0.8.0
+  gaiji 5
+line 0.9.0   Sara: Wait, are you ignoring\n\s\s\s\s\s\sme?
+line 0.10.0  Reimu: No way~ I just have to
+line 0.10.1  \s\s\s\s\s\s\sbeat you, right?
+after 0.10.1
+  gaiji 3
+line 0.11.0  Sara: Who said anything like
+line 0.11.1  \s\s\s\s\s\sthat?!
+after 0.11.1
+  gaiji 5
+line 0.12.0  Sara: Well, you're my first
+line 0.12.1  \s\s\s\s\s\sprey in quite a while...
+line 0.13.0  Reimu: You sure love this,\n\s\s\s\s\s\s\shuh~
+after 0.13.0
+  gaiji 9
+line 0.14.0  Sara: Now then, shall we?
+line 0.15.0  Reimu: If I win, I really get
+line 0.15.1  \s\s\s\s\s\s\sinto Makai, right?
+after 0.15.1
+  gaiji 9
+line 0.16.0  Sara: Fighting was fun, but
+line 0.16.1  \s\s\s\s\s\slosing is no fun at\n\s\s\s\s\s\sall.
+after 0.16.1
+  gaiji 9
+line 0.17.0  Reimu: Well, can't argue with\n\s\s\s\s\s\s\sthat.
+line 1.0.0   Marisa: I've always wanted to
+line 1.0.1   \s\s\s\s\s\s\s\ssee Makai just once~
+after 1.0.1
+  gaiji 6
+line 1.1.0   Marisa: So, how do I get
+line 1.1.1   \s\s\s\s\s\s\s\sthere?
+after 1.1.1
+  gaiji 9
+line 1.2.0   ??: Hold it right there!!
+line 1.3.0   Marisa: ?!
+line 1.4.0   Sara: I won't let you into\n\s\s\s\s\s\sMakai!
+line 1.5.0   Marisa: Oh, thank goodness~
+after 1.5.0
+  gaiji 6
+line 1.6.0   Sara: ?!
+line 1.7.0   Marisa: Someone who looks like
+line 1.7.1   \s\s\s\s\s\s\s\sshe knows the way to\n\s\s\s\s\s\s\s\sMakai!
+line 1.8.0   Sara: You seem awfully
+line 1.8.1   \s\s\s\s\s\srelaxed. Looking for a\n\s\s\s\s\s\sfight?
+line 1.9.0   Marisa: Would you tell me even
+line 1.9.1   \s\s\s\s\s\s\s\sif we didn't fight?
+after 1.9.1
+  gaiji 3
+line 1.10.0  Sara: Not a chance.
+line 1.11.0  Marisa: Then I won't hold\n\s\s\s\s\s\s\s\sback.
+after 1.11.0
+  gaiji 19
+line 1.12.0  Marisa: Well then, I'm off~
+after 1.12.0
+  gaiji 6
+line 1.13.0  Sara: Ugh~
+after 1.13.0
+  gaiji 9
+line 2.0.0   Mima: Now, who could be hiding
+line 2.0.1   \s\s\s\s\s\sover there~
+after 2.0.1
+  gaiji 18
+line 2.1.0   ??: ?!
+line 2.2.0   Sara: I won't let you into\n\s\s\s\s\s\sMakai!
+line 2.3.0   Mima: And?
+line 2.4.0   Sara: ?!
+line 2.5.0   Mima: I can get to Makai
+line 2.5.1   \s\s\s\s\s\swithout you anyway. (A\n\s\s\s\s\s\slie)
+line 2.6.0   Sara: Urk...
+after 2.6.0
+  gaiji 9
+line 2.7.0   Sara: Anyway, I said you're
+line 2.7.1   \s\s\s\s\s\snot getting through!!
+line 2.8.0   Mima: Anyway, you're in my\n\s\s\s\s\s\sway.
+line 2.9.0   Sara: Pretty cocky, aren't\n\s\s\s\s\s\syou?
+after 2.9.0
+  gaiji 18
+line 2.10.0  Mima: Sure am.
+after 2.10.0
+  gaiji 3
+line 2.11.0  Sara: You'll regret this!!
+line 2.12.0  Mima: So, regret fighting me?
+line 2.13.0  Sara: Waaah~
+after 2.13.0
+  gaiji 9
+line 3.0.0   Yuuka: I smell something weak
+line 3.0.1   \s\s\s\s\s\s\saround here~
+line 3.1.0   ??: What's that supposed to\n\s\s\s\smean?
+line 3.2.0   Yuuka: See?
+after 3.2.0
+  gaiji 6
+line 3.3.0   Sara: Are you making fun of\n\s\s\s\s\s\sme?
+line 3.4.0   Yuuka: Well...
+after 3.4.0
+  gaiji 6
+line 3.5.0   Yuuka: By the way, you're in\n\s\s\s\s\s\s\smy way.
+line 3.6.0   Sara: That's the point! I'm in\n\s\s\s\s\s\syour way!!
+line 3.7.0   Yuuka: You've got some nerve.
+line 3.7.1   \s\s\s\s\s\s\sI'll finish you in an\n\s\s\s\s\s\s\sinstant.
+after 3.7.1
+  gaiji 6
+line 3.8.0   Sara: Try it!
+after 3.8.0
+  gaiji 19
+line 3.9.0   Yuuka: Oops, that took longer
+line 3.9.1   \s\s\s\s\s\s\sthan I thought.
+after 3.9.1
+  gaiji 9
+line 3.10.0  Sara: At least it wasn't an
+line 3.10.1  \s\s\s\s\s\sinstant... *sniff sniff*
+
+[main/_DM01.TX2]
+line 0.0.0   Reimu: Well, looks like this\n\s\s\s\s\s\s\sis it.
+line 0.1.0   ??: My, how unusual.
+after 0.1.0
+  gaiji 3
+line 0.2.0   Luize: Don't tell me... a\n\s\s\s\s\s\s\shuman?
+line 0.3.0   Reimu: That's right! Got a
+line 0.3.1   \s\s\s\s\s\s\sproblem with that?
+line 0.4.0   Luize: Oh no, I don't mind at\n\s\s\s\s\s\s\sall.
+after 0.4.0
+  gaiji 18
+line 0.5.0   Luize: It's just that people
+line 0.5.1   \s\s\s\s\s\s\sfrom your world hardly
+line 0.5.2   \s\s\s\s\s\s\sever come here...
+line 0.6.0   Reimu: I suppose not.
+after 0.6.0
+  gaiji 9
+line 0.7.0   Luize: Well, Makai is a lovely
+line 0.7.1   \s\s\s\s\s\s\splace. Do enjoy the
+line 0.7.2   \s\s\s\s\s\s\ssights.
+after 0.7.2
+  gaiji 19
+line 0.8.0   Reimu: Hold on a second...
+line 0.9.0   Luize: Yes?
+line 0.10.0  Reimu: You're trying to go to
+line 0.10.1  \s\s\s\s\s\s\sthe human world, aren't\n\s\s\s\s\s\s\syou?
+after 0.10.1
+  gaiji 5
+line 0.11.0  Luize: Whatever do you\n\s\s\s\s\s\s\smean...
+after 0.11.0
+  gaiji 9
+line 0.12.0  Reimu: While I'm at it, I'll
+line 0.12.1  \s\s\s\s\s\s\sbeat you up too!!
+line 0.13.0  Luize: That's just cruel!!
+line 0.14.0  Reimu: No arguments.
+after 0.14.0
+  gaiji 6
+line 0.15.0  Luize: Ooh...
+after 0.15.0
+  gaiji 9
+line 0.16.0  Luize: How frustrating. I
+line 0.16.1  \s\s\s\s\s\s\swanted to go to the\n\s\s\s\s\s\s\shuman world...
+after 0.16.1
+  gaiji 9
+line 0.17.0  Reimu: Bye-bye~
+after 0.17.0
+  gaiji 19
+line 1.0.0   Marisa: So, am I there yet~?
+line 1.1.0   ??: My, how unusual.
+after 1.1.0
+  gaiji 3
+line 1.2.0   Luize: Would you be a human,\n\s\s\s\s\s\s\sperhaps?
+line 1.3.0   Marisa: What do you want?
+line 1.4.0   Luize: Oh, nothing. I just
+line 1.4.1   \s\s\s\s\s\s\sthought how rare that\n\s\s\s\s\s\s\sis.
+after 1.4.1
+  gaiji 9
+line 1.5.0   Marisa: Hmm.
+after 1.5.0
+  gaiji 9
+line 1.6.0   Luize: But you're a human and
+line 1.6.1   \s\s\s\s\s\s\sa magician at once?
+after 1.6.1
+  gaiji 3
+line 1.7.0   Marisa: Yeah, so what...
+line 1.8.0   Luize: How interesting! I'd
+line 1.8.1   \s\s\s\s\s\s\slove to have a match
+line 1.8.2   \s\s\s\s\s\s\swith you.
+after 1.8.2
+  gaiji 6
+line 1.9.0   Marisa: Makai folks sure are a\n\s\s\s\s\s\s\s\shassle.
+after 1.9.0
+  gaiji 9
+line 1.10.0  Luize: Then I won't hold\n\s\s\s\s\s\s\sback.
+after 1.10.0
+  gaiji 6
+line 1.11.0  Luize: Ooh, you're strong~
+after 1.11.0
+  gaiji 9
+line 1.12.0  Marisa: I wouldn't come to a
+line 1.12.1  \s\s\s\s\s\s\s\splace like this if I\n\s\s\s\s\s\s\s\swasn't.
+line 2.0.0   Mima: Oh? Almost there?
+line 2.0.1   \s\s\s\s\s\sThere's a local over\n\s\s\s\s\s\sthere.
+line 2.1.0   Luize: My, and who might you
+line 2.1.1   \s\s\s\s\s\s\sbe? You don't seem\n\s\s\s\s\s\s\shuman.
+after 2.1.1
+  gaiji 18
+line 2.2.0   Mima: I'm human. (A lie)
+after 2.2.0
+  gaiji 6
+line 2.3.0   Luize: I-I see?
+line 2.4.0   Mima: What, want a fight?
+line 2.5.0   Luize: Well, I suppose so.
+after 2.5.0
+  gaiji 6
+line 2.6.0   Mima: Oh, r-really?
+line 2.7.0   Luize: Then I won't hold\n\s\s\s\s\s\s\sback.
+after 2.7.0
+  gaiji 6
+line 2.8.0   Luize: I shouldn't have done\n\s\s\s\s\s\s\sthat.
+after 2.8.0
+  gaiji 9
+line 2.9.0   Mima: What was that all\n\s\s\s\s\s\sabout...
+line 3.0.0   Yuuka: We're here~
+after 3.0.0
+  gaiji 6
+line 3.1.0   ??: My, and who might you be?
+line 3.2.0   Yuuka: Oh my, what to do? It's
+line 3.2.1   \s\s\s\s\s\s\sfirst contact.
+line 3.3.0   Luize: What am I, an alien...?
+line 3.4.0   Yuuka: A Makai native, right?
+line 3.5.0   Luize: Something about you
+line 3.5.1   \s\s\s\s\s\s\srubs me the wrong\n\s\s\s\s\s\s\sway.
+after 3.5.1
+  gaiji 5
+line 3.6.0   Yuuka: The wrong way?
+line 3.7.0   Luize: Like this!!
+line 3.8.0   Yuuka: Now then, on to\n\s\s\s\s\s\s\sMakai.
+after 3.8.0
+  gaiji 19
+line 3.9.0   Luize: She's not even paying\n\s\s\s\s\s\s\sattention to me...
+after 3.9.0
+  gaiji 9
+
+[main/_DM02.TX2]
+line 0.0.0   Reimu: Where on earth am I
+line 0.0.1   \s\s\s\s\s\s\ssupposed to go?
+after 0.0.1
+  gaiji 9
+line 0.1.0   ??: That's far enough!
+line 0.2.0   Alice: You're overdoing it a
+line 0.2.1   \s\s\s\s\s\s\sbit. Can't you behave a
+line 0.2.2   \s\s\s\s\s\s\slittle more?
+line 0.3.0   Reimu: I'm the one getting
+line 0.3.1   \s\s\s\s\s\s\sattacked here! (Not
+line 0.3.2   \s\s\s\s\s\s\sreally)
+line 0.4.0   Alice: A human coming here
+line 0.4.1   \s\s\s\s\s\s\smust be ready for the
+line 0.4.2   \s\s\s\s\s\s\sworst!!
+line 0.5.0   Reimu: Well, I guess I'm\n\s\s\s\s\s\s\sready.
+after 0.5.0
+  gaiji 9
+line 0.6.0   Alice: What kind of
+line 0.6.1   \s\s\s\s\s\s\shalf-hearted answer is\n\s\s\s\s\s\s\sthat?
+after 0.6.1
+  gaiji 9
+line 0.7.0   Reimu: I mean I'm not ready to
+line 0.7.1   \s\s\s\s\s\s\slose.
+after 0.7.1
+  gaiji 6
+line 0.8.0   Alice: Where does all that
+line 0.8.1   \s\s\s\s\s\s\sconfidence come from?
+line 0.9.0   Alice: Anyway, here I come!!
+line 0.10.0  Alice: Who... who are you...
+line 0.11.0  Reimu: Now, where to next?
+after 0.11.0
+  gaiji 6
+line 1.0.0   Marisa: These Makai folks
+line 1.0.1   \s\s\s\s\s\s\s\saren't so tough after\n\s\s\s\s\s\s\s\sall~...
+line 1.1.0   ??: That's far enough!
+line 1.2.0   Alice: You're overdoing it a
+line 1.2.1   \s\s\s\s\s\s\sbit. Can't you behave a
+line 1.2.2   \s\s\s\s\s\s\slittle more?
+line 1.3.0   Marisa: What? Don't get cheeky\n\s\s\s\s\s\s\s\swith me.
+after 1.3.0
+  gaiji 5
+line 1.4.0   Alice: Don't act tough when
+line 1.4.1   \s\s\s\s\s\s\syou can't even use any
+line 1.4.2   \s\s\s\s\s\s\sreal magic!!
+line 1.5.0   Marisa: Wanna try me?
+line 1.6.0   Alice: Unforgivable!!
+line 1.7.0   Alice: *sniff sniff sniff*
+after 1.7.0
+  gaiji 9
+line 1.8.0   Marisa: Practice harder.
+line 2.0.0   Mima: Isn't there anyone\n\s\s\s\s\s\sstronger?
+line 2.1.0   ??: That's far enough!
+line 2.2.0   Alice: So you're the one who's
+line 2.2.1   \s\s\s\s\s\s\sbeen causing trouble\n\s\s\s\s\s\s\saround here!
+line 2.3.0   Mima: What a defiant attitude.
+line 2.3.1   \s\s\s\s\s\sWant to fight?
+after 2.3.1
+  gaiji 6
+line 2.4.0   Alice: Of course I do! I want
+line 2.4.1   \s\s\s\s\s\s\syou to keep it down!!
+delete 2.4.2
+line 2.5.0   Mima: Then let's begin.
+line 2.6.0   Alice: Unforgivable!!
+line 2.7.0   Alice: *sniff sniff sniff*
+after 2.7.0
+  gaiji 9
+line 2.8.0   Mima: What did you even come\n\s\s\s\s\s\shere for...
+line 3.0.0   Yuuka: This might be rather\n\s\s\s\s\s\s\srefreshing.
+line 3.1.0   ??: That's far enough!
+line 3.2.0   Alice: So you're the one who's
+line 3.2.1   \s\s\s\s\s\s\sbeen causing trouble\n\s\s\s\s\s\s\saround here!
+line 3.3.0   Yuuka: Indeed I am.
+after 3.3.0
+  gaiji 6
+line 3.4.0   Alice: What did you come here
+line 3.4.1   \s\s\s\s\s\s\sfor? I want you to keep
+line 3.4.2   \s\s\s\s\s\s\sit down!!
+line 3.5.0   Yuuka: To play, obviously.
+delete 3.5.1
+line 3.6.0   Alice: When you play here, it
+line 3.6.1   \s\s\s\s\s\s\sbothers everyone. Go
+line 3.6.2   \s\s\s\s\s\s\splay somewhere else...
+line 3.7.0   Yuuka: No way. Right?
+line 3.8.0   Alice: Fine... It's a shame,
+line 3.8.1   \s\s\s\s\s\s\ssort of, but this is
+line 3.8.2   \s\s\s\s\s\s\sgoodbye!
+line 3.9.0   Yuuka: Oh, you'll play with
+line 3.9.1   \s\s\s\s\s\s\sme? How lovely.
+after 3.9.1
+  gaiji 6
+line 3.10.0  Alice: *sniff sniff sniff*
+after 3.10.0
+  gaiji 9
+line 3.11.0  Yuuka: Okay, onward~
+after 3.11.0
+  gaiji 6
+
+[main/_DM03.TX2]
+line 0.0.0   Reimu: Hmm, something feels\n\s\s\s\s\s\s\sfishy here...
+line 0.1.0   ??: You're finally here!
+line 0.2.0   Yuki: We've been waiting,
+line 0.2.1   \s\s\s\s\s\sguest from another\n\s\s\s\s\s\sworld.
+after 0.2.1
+  gaiji 6
+line 0.3.0   Mai: ......?
+line 0.4.0   Yuki: We'll be your
+line 0.4.1   \s\s\s\s\s\sopponents.
+after 0.4.1
+  gaiji 6
+line 0.5.0   Reimu: In what?
+after 0.5.0
+  gaiji 9
+line 0.6.0   Mai: ...Anyway, you're not
+line 0.6.1   \s\s\s\s\sgetting past here...
+line 0.7.0   Reimu: Hmm, so there's
+line 0.7.1   \s\s\s\s\s\s\ssomething up ahead.
+after 0.7.1
+  gaiji 6
+line 0.8.0   Yuki: You think you can beat
+line 0.8.1   \s\s\s\s\s\sthe two of us?
+line 0.9.0   Mai: ......
+line 0.10.0  Reimu: I wonder how I'd even
+line 0.10.1  \s\s\s\s\s\s\smanage to lose.
+after 0.10.1
+  gaiji 3
+line 0.11.0  Yuki: That ticks me off~
+after 0.11.0
+  gaiji 20
+line 0.11.1  \s\s\s\s\s\sMai, let's take her\n\s\s\s\s\s\sdown!!
+line 0.12.0  Mai: .....
+after 0.12.0
+  gaiji 6
+line 1.0.0   Marisa: Ugh, I've got no idea
+line 1.0.1   \s\s\s\s\s\s\s\swhere I'm supposed to\n\s\s\s\s\s\s\s\sgo...
+line 1.1.0   ??: No need to worry!
+line 1.2.0   Yuki: We'll guide you from\n\s\s\s\s\s\shere on.
+line 1.3.0   Marisa: "We"?
+line 1.4.0   Mai: ......
+line 1.5.0   Marisa: I see.
+line 1.6.0   Marisa: So, where are you
+line 1.6.1   \s\s\s\s\s\s\s\sguiding me to?
+line 1.7.0   Yuki: Why, to the place where
+line 1.7.1   \s\s\s\s\s\syour soul rests forever,\n\s\s\s\s\s\sof course.
+after 1.7.1
+  gaiji 6
+line 1.8.0   Marisa: Oh, how nice.
+line 1.9.0   Mai: ......
+after 1.9.0
+  gaiji 6
+line 1.10.0  Marisa: I'll catch up later,
+line 1.10.1  \s\s\s\s\s\s\s\sso go on ahead.
+after 1.10.1
+  gaiji 6
+line 1.11.0  Yuki: Aw, but it's such a nice\n\s\s\s\s\s\splace.
+after 1.11.0
+  gaiji 6
+line 1.12.0  Mai: I'll do the guiding...
+line 1.13.0  Yuki: Mai, let's take her\n\s\s\s\s\s\sdown!!
+line 1.14.0  Mai: .....
+after 1.14.0
+  gaiji 6
+line 2.0.0   Mima: I might be getting a\n\s\s\s\s\s\slittle tired.
+line 2.1.0   ??: Why not take a rest~?
+line 2.2.0   Yuki: Nice to meet you, guest
+line 2.2.1   \s\s\s\s\s\sfrom another world.
+after 2.2.1
+  gaiji 6
+line 2.3.0   Mai: ......!
+line 2.4.0   Yuki: I'll guide you to a
+line 2.4.1   \s\s\s\s\s\sworld where you can rest\n\s\s\s\s\s\sforever.
+after 2.4.1
+  gaiji 6
+line 2.5.0   Mima: Sorry to say, that's the
+line 2.5.1   \s\s\s\s\s\sworld I came from...
+line 2.6.0   Mai: ...?!
+line 2.6.1   \s\s\s\s\sI see, so that's why...
+line 2.7.0   Yuki: ?
+line 2.8.0   Mima: So instead, I'll be the
+line 2.8.1   \s\s\s\s\s\sone taking you there.
+line 2.9.0   Mai: Yuki, stop babbling. I'll
+line 2.9.1   \s\s\s\s\stake care of her...
+delete 2.9.2
+line 2.10.0  Yuki: Mai?
+line 2.11.0  Mima: Looks like you mean\n\s\s\s\s\s\sbusiness.
+line 2.12.0  Yuki: That ticks me off~
+after 2.12.0
+  gaiji 20
+line 2.12.1  \s\s\s\s\s\sMai, let's take her\n\s\s\s\s\s\sdown!!
+line 2.13.0  Mai: Understood...
+after 2.13.0
+  gaiji 6
+line 3.0.0   Yuuka: You're all too weak.
+after 3.0.0
+  gaiji 6
+line 3.0.1   \s\s\s\s\s\s\sAnyone stronger around?
+delete 3.0.2
+line 3.1.0   ??: Oh, do you mean me?
+line 3.2.0   Yuki: Nice to meet you, guest
+line 3.2.1   \s\s\s\s\s\sfrom another world.
+after 3.2.1
+  gaiji 6
+line 3.3.0   Yuuka: Are you really strong~?
+line 3.4.0   ??: ...
+line 3.5.0   Mai: ......?
+line 3.6.0   Yuki: We'll be your
+line 3.6.1   \s\s\s\s\s\sopponents.
+after 3.6.1
+  gaiji 6
+line 3.7.0   Yuuka: I see, two at once.
+line 3.7.1   \s\s\s\s\s\s\sThis might be fun.
+after 3.7.1
+  gaiji 6
+line 3.8.0   Yuki: Whether it's fun depends
+line 3.8.1   \s\s\s\s\s\son your skill.
+after 3.8.1
+  gaiji 6
+line 3.9.0   Yuki: I really hope you make\n\s\s\s\s\s\sit fun.
+line 3.10.0  Yuuka: Well, go ahead and\n\s\s\s\s\s\s\stry.
+after 3.10.0
+  gaiji 6
+line 3.11.0  Yuki: Mai, let's take her\n\s\s\s\s\s\sdown!!
+line 3.12.0  Mai: .....
+after 3.12.0
+  gaiji 6
+
+[main/_DM04.TX2]
+line 0.0.0   ??: So you've finally come.
+line 0.1.0   Reimu: Who's there?!
+line 0.2.0   Shinki: I knew you would come.
+delete 0.2.1
+line 0.3.0   Reimu: I was pretty much just
+line 0.3.1   \s\s\s\s\s\s\swandering around\n\s\s\s\s\s\s\saimlessly, though...
+after 0.3.1
+  gaiji 9
+line 0.4.0   Shinki: So, what is your\n\s\s\s\s\s\s\s\spurpose here?
+line 0.5.0   Reimu: Right! Your folks keep
+line 0.5.1   \s\s\s\s\s\s\sflooding into the human
+line 0.5.2   \s\s\s\s\s\s\sworld lately!
+line 0.6.0   Reimu: Anyway, it's a
+line 0.6.1   \s\s\s\s\s\s\snuisance. Can't you do\n\s\s\s\s\s\s\ssomething about it?!
+line 0.7.0   Shinki: That's just private
+line 0.7.1   \s\s\s\s\s\s\s\stravel agencies
+line 0.7.2   \s\s\s\s\s\s\s\srunning tours...
+line 0.8.0   Shinki: I'm afraid it's not my
+line 0.8.1   \s\s\s\s\s\s\s\splace to say anything\n\s\s\s\s\s\s\s\sabout it.
+line 0.9.0   Reimu: What kind of answer is\n\s\s\s\s\s\s\sthat?
+after 0.9.0
+  gaiji 9
+line 0.10.0  Reimu: Wait, "private"...?
+line 0.10.1  \s\s\s\s\s\s\sJust who are you,\n\s\s\s\s\s\s\sanyway?
+line 0.11.0  Shinki: Well, I...
+line 0.12.0  ??: Lady Shinki!
+line 0.13.0  Yumeko: There's no need to
+line 0.13.1  \s\s\s\s\s\s\s\slisten to the likes of\n\s\s\s\s\s\s\s\sher!
+line 0.14.0  Reimu: "The likes of her"?
+after 0.14.0
+  gaiji 9
+line 0.15.0  Yumeko: I'll dispose of her
+line 0.15.1  \s\s\s\s\s\s\s\squickly. Please step
+line 0.15.2  \s\s\s\s\s\s\s\sback, Lady Shinki.
+line 0.16.0  Shinki: I don't think there's
+line 0.16.1  \s\s\s\s\s\s\s\sany need for you to\n\s\s\s\s\s\s\s\sstep in, Yumeko...
+line 0.17.0  Yumeko: ...
+line 0.18.0  Shinki: Well, I'll leave it to\n\s\s\s\s\s\s\s\syou.
+line 0.19.0  Yumeko: Yes, my lady!
+line 0.20.0  Reimu: You're sure saying
+line 0.20.1  \s\s\s\s\s\s\swhatever you like about\n\s\s\s\s\s\s\sme.
+after 0.20.1
+  gaiji 5
+line 0.21.0  Yumeko: Now, what shall I do\n\s\s\s\s\s\s\s\swith you?
+line 0.22.0  Reimu: If you want a fight,
+line 0.22.1  \s\s\s\s\s\s\syou've got one!\n\s\s\s\s\s\s\sBring it on!!
+line 0.23.0  Yumeko: Heh heh heh.
+after 0.23.0
+  gaiji 6
+line 0.24.0  Yumeko: Lady Shinki~
+after 0.24.0
+  gaiji 9
+line 0.24.1  \s\s\s\s\s\s\s\sI'm so sorry~
+after 0.24.1
+  gaiji 9
+  gaiji 9
+line 0.25.0  Reimu: Now she's next! I'll
+line 0.25.1  \s\s\s\s\s\s\stake her down!! (The
+line 0.25.2  \s\s\s\s\s\s\sgoal's drifted a bit)
+line 0.26.0  Yumeko: *sniff sniff sniff*
+after 0.26.0
+  gaiji 9
+line 1.0.0   ??: So you've finally come.
+line 1.1.0   Marisa: Who's there?!
+line 1.2.0   Shinki: I knew you would come.
+delete 1.2.1
+line 1.3.0   Marisa: I see...
+line 1.3.1   \s\s\s\s\s\s\s\sAnd?
+line 1.4.0   Shinki: What is your purpose\n\s\s\s\s\s\s\s\shere?
+line 1.5.0   Marisa: Well, uh...\n\s\s\s\s\s\s\s\ssightseeing, I\n\s\s\s\s\s\s\s\sguess?
+after 1.5.0
+  gaiji 9
+line 1.6.0   Shinki: If so, you've been
+line 1.6.1   \s\s\s\s\s\s\s\scausing a bit too much\n\s\s\s\s\s\s\s\strouble.
+line 1.7.0   Shinki: I'm afraid I'll have
+line 1.7.1   \s\s\s\s\s\s\s\sto ask you to go home
+line 1.7.2   \s\s\s\s\s\s\s\squietly.
+line 1.8.0   Marisa: Well, I was thinking
+line 1.8.1   \s\s\s\s\s\s\s\sof heading home soon\n\s\s\s\s\s\s\s\sanyway...
+line 1.9.0   ??: Lady Shinki!
+line 1.10.0  Yumeko: Why let the likes of
+line 1.10.1  \s\s\s\s\s\s\s\sher go home quietly?!
+line 1.11.0  Marisa: "The likes of her"?
+after 1.11.0
+  gaiji 9
+line 1.12.0  Yumeko: She's been running
+line 1.12.1  \s\s\s\s\s\s\s\swild all over! I won't\n\s\s\s\s\s\s\s\sforgive her!
+line 1.13.0  Shinki: Oh, Yumeko. I meant to
+line 1.13.1  \s\s\s\s\s\s\s\sbeat her once she
+line 1.13.2  \s\s\s\s\s\s\s\sslipped up...
+line 1.14.0  Yumeko: Oh, is that so?
+after 1.14.0
+  gaiji 9
+line 1.14.1  \s\s\s\s\s\s\s\sForgive me!
+line 1.15.0  Yumeko: But there's no need to
+line 1.15.1  \s\s\s\s\s\s\s\strouble yourself with
+line 1.15.2  \s\s\s\s\s\s\s\sthis, Lady Shinki.
+line 1.16.0  Yumeko: Please, go rest in the
+line 1.16.1  \s\s\s\s\s\s\s\sback.
+line 1.17.0  Shinki: Well, I'll leave it to\n\s\s\s\s\s\s\s\syou.
+line 1.18.0  Yumeko: Yes, my lady!
+line 1.19.0  Marisa: Hey, hey! You're
+line 1.19.1  \s\s\s\s\s\s\s\signoring me and saying
+line 1.19.2  \s\s\s\s\s\s\s\swhatever you please!
+after 1.19.2
+  gaiji 5
+line 1.20.0  Marisa: I hope you're ready
+line 1.20.1  \s\s\s\s\s\s\s\sfor what's coming!!
+line 1.21.0  Yumeko: I'm not ready at\n\s\s\s\s\s\s\s\sall.
+after 1.21.0
+  gaiji 6
+line 1.22.0  Yumeko: But maybe you'd better
+line 1.22.1  \s\s\s\s\s\s\s\sget ready yourself?
+line 1.23.0  Yumeko: Lady Shinki~
+after 1.23.0
+  gaiji 9
+line 1.23.1  \s\s\s\s\s\s\s\sI'm so sorry~
+after 1.23.1
+  gaiji 9
+  gaiji 9
+line 1.24.0  Marisa: Time to beat that
+line 1.24.1  \s\s\s\s\s\s\s\scheeky one over\n\s\s\s\s\s\s\s\sthere!!
+line 1.25.0  Yumeko: *sniff sniff sniff*
+after 1.25.0
+  gaiji 9
+line 2.0.0   ??: So you've finally come.
+line 2.1.0   Mima: Who's there?!
+line 2.2.0   Shinki: I knew you would come.
+delete 2.2.1
+line 2.3.0   Mima: Be that as it may, where
+line 2.3.1   \s\s\s\s\s\sis this place?
+line 2.4.0   Shinki: This is my world.
+line 2.5.0   Shinki: So, what is your\n\s\s\s\s\s\s\s\spurpose here?
+line 2.6.0   Mima: Lately, Makai folk keep
+line 2.6.1   \s\s\s\s\s\sshowing up in the human\n\s\s\s\s\s\sworld.
+line 2.7.0   Mima: The human world is mine,
+line 2.7.1   \s\s\s\s\s\sso I thought I'd file a
+line 2.7.2   \s\s\s\s\s\slittle complaint.
+after 2.7.2
+  gaiji 6
+line 2.8.0   Shinki: Oh my, I'm sorry.
+after 2.8.0
+  gaiji 9
+line 2.8.1   \s\s\s\s\s\s\s\sI haven't been keeping
+line 2.8.2   \s\s\s\s\s\s\s\san eye on them...
+line 2.9.0   Shinki: I'll have a word with\n\s\s\s\s\s\s\s\sthem.
+line 2.10.0  Mima: Wait,
+line 2.10.1  \s\s\s\s\s\sjust who are you,\n\s\s\s\s\s\sanyway?
+line 2.11.0  Shinki: Well, I...
+line 2.12.0  ??: Lady Shinki!
+line 2.13.0  Yumeko: There's no need to
+line 2.13.1  \s\s\s\s\s\s\s\slisten to the likes of\n\s\s\s\s\s\s\s\sher!
+line 2.14.0  Yumeko: Running wild in Makai
+line 2.14.1  \s\s\s\s\s\s\s\sis a grave crime!
+line 2.14.2  \s\s\s\s\s\s\s\sI can't forgive it!!
+line 2.15.0  Shinki: Yumeko...
+line 2.15.1  \s\s\s\s\s\s\s\sWell, if you can't
+line 2.15.2  \s\s\s\s\s\s\s\sforgive her...
+line 2.16.0  Yumeko: ...
+line 2.17.0  Shinki: Well, I'll leave it to\n\s\s\s\s\s\s\s\syou.
+line 2.18.0  Yumeko: Yes, my lady!
+line 2.19.0  Mima: What's this?
+line 2.19.1  \s\s\s\s\s\sI get to run wild some
+line 2.19.2  \s\s\s\s\s\smore?
+line 2.20.0  Yumeko: You will atone for\n\s\s\s\s\s\s\s\syour crimes so far.
+line 2.21.0  Mima: I might just add a few
+line 2.21.1  \s\s\s\s\s\smore right here.
+line 2.22.0  Yumeko: Heh heh heh.
+after 2.22.0
+  gaiji 6
+line 2.23.0  Yumeko: Lady Shinki~
+after 2.23.0
+  gaiji 9
+line 2.23.1  \s\s\s\s\s\s\s\sI'm so sorry~
+after 2.23.1
+  gaiji 9
+  gaiji 9
+line 2.24.0  Mima: Phew. Putting me through
+line 2.24.1  \s\s\s\s\s\sthat... I can't let it
+line 2.24.2  \s\s\s\s\s\sslide.
+line 2.25.0  Yumeko: *sniff sniff sniff*
+after 2.25.0
+  gaiji 9
+line 3.0.0   ??: So you've finally come.
+line 3.1.0   Yuuka: Who's there?!
+line 3.2.0   Shinki: I knew you would come.
+delete 3.2.1
+line 3.3.0   Yuuka: Is something going\n\s\s\s\s\s\s\son?
+after 3.3.0
+  gaiji 6
+line 3.4.0   Shinki: Who knows?
+line 3.4.1   \s\s\s\s\s\s\s\sSo, what is your\n\s\s\s\s\s\s\s\spurpose?
+line 3.5.0   Yuuka: I just came to play.
+line 3.5.1   \s\s\s\s\s\s\sI was bored.
+line 3.6.0   Shinki: But aren't you causing
+line 3.6.1   \s\s\s\s\s\s\s\sa bit too much\n\s\s\s\s\s\s\s\strouble?
+line 3.7.0   Yuuka: Mass slaughter is a
+line 3.7.1   \s\s\s\s\s\s\sgame too. Against Makai
+line 3.7.2   \s\s\s\s\s\s\sfolk or humans alike.
+line 3.8.0   Shinki: Are you mocking the
+line 3.8.1   \s\s\s\s\s\s\s\sMakai folk I created?
+line 3.9.0   Yuuka: Well, compared to\n\s\s\s\s\s\s\sme...
+after 3.9.0
+  gaiji 6
+line 3.10.0  Shinki: Now that is something
+line 3.10.1  \s\s\s\s\s\s\s\sI can't forgive.
+line 3.11.0  ??: Lady Shinki!
+line 3.12.0  Yumeko: There's no need for
+line 3.12.1  \s\s\s\s\s\s\s\syou to trouble\n\s\s\s\s\s\s\s\syourself with her!
+line 3.13.0  Yumeko: I'll dispose of her
+line 3.13.1  \s\s\s\s\s\s\s\squickly. Please step
+line 3.13.2  \s\s\s\s\s\s\s\sback, Lady Shinki.
+line 3.14.0  Shinki: I don't think there's
+line 3.14.1  \s\s\s\s\s\s\s\sany need for you to\n\s\s\s\s\s\s\s\sstep in, Yumeko...
+line 3.15.0  Yumeko: ...
+line 3.16.0  Shinki: Well, I'll leave it to\n\s\s\s\s\s\s\s\syou.
+line 3.17.0  Yumeko: Yes, my lady!
+line 3.18.0  Yuuka: Oh, so you'll play with\n\s\s\s\s\s\s\sme.
+line 3.19.0  Yumeko: Oh yes, I'll play with\n\s\s\s\s\s\s\s\syou!!
+line 3.20.0  Yuuka: Hmph, how cheeky.
+line 3.21.0  Yumeko: The crime of insulting
+line 3.21.1  \s\s\s\s\s\s\s\sus can only be paid\n\s\s\s\s\s\s\s\sfor with death!!
+line 3.22.0  Yumeko: Lady Shinki~
+after 3.22.0
+  gaiji 9
+line 3.22.1  \s\s\s\s\s\s\s\sI'm so sorry~
+after 3.22.1
+  gaiji 9
+  gaiji 9
+line 3.23.0  Yuuka: The other one's
+line 3.23.1  \s\s\s\s\s\s\sstronger, right?
+line 3.23.2  \s\s\s\s\s\s\sThis could be fun!!
+line 3.24.0  Yumeko: *sniff sniff sniff*
+after 3.24.0
+  gaiji 9
+
+[main/_DM05.TX2]
+line 0.0.0   Shinki: My? To think Yumeko
+line 0.0.1   \s\s\s\s\s\s\s\swould lose...
+line 0.1.0   Reimu: Come on out!
+line 0.2.0   Shinki: Of all I've made,
+line 0.2.1   \s\s\s\s\s\s\s\sYumeko was among the
+line 0.2.2   \s\s\s\s\s\s\s\svery strongest...
+line 0.3.0   Shinki: And yet you beat her.
+line 0.3.1   \s\s\s\s\s\s\s\sYou're not half bad,
+line 0.3.2   \s\s\s\s\s\s\s\sare you?
+line 0.4.0   Reimu: You keep saying you
+line 0.4.1   \s\s\s\s\s\s\s"made" things. Think
+line 0.4.2   \s\s\s\s\s\s\syou're a god?
+line 0.5.0   Shinki: Forgive me for not\n\s\s\s\s\s\s\s\sintroducing myself.
+line 0.6.0   Shinki: Yes, I am a god.
+line 0.6.1   \s\s\s\s\s\s\s\sI created this Makai.
+line 0.7.0   Reimu: O-oh, really?
+after 0.7.0
+  gaiji 9
+line 0.8.0   Reimu: Then this'll be quick.
+line 0.8.1   \s\s\s\s\s\s\sPass a message on to\n\s\s\s\s\s\s\syour Makai folk.
+line 0.9.0   Shinki: What message?
+line 0.10.0  Reimu: To stop coming to the
+line 0.10.1  \s\s\s\s\s\s\shuman world so much!
+line 0.11.0  Shinki: Very well.
+line 0.11.1  \s\s\s\s\s\s\s\sI'll tell them later.
+line 0.12.0  Reimu: Not later, right now!
+line 0.13.0  Shinki: Well, it may well be
+line 0.13.1  \s\s\s\s\s\s\s\sright now.
+after 0.13.1
+  gaiji 6
+line 0.14.0  Reimu: ?!
+line 0.15.0  Shinki: I'll tell them right
+line 0.15.1  \s\s\s\s\s\s\s\safter you're gone.
+line 0.16.0  Reimu: You want a fight?!
+line 0.17.0  Shinki: Running wild in my
+line 0.17.1  \s\s\s\s\s\s\s\sworld is a grave
+line 0.17.2  \s\s\s\s\s\s\s\scrime. Unforgivable.
+line 0.18.0  Reimu: Fine. But if I win, you
+line 0.18.1  \s\s\s\s\s\s\skeep your promise!
+delete 0.18.2
+line 0.19.0  Shinki: Beat me? Cheeky!! A
+line 0.19.1  \s\s\s\s\s\s\s\sshrine maiden is just
+line 0.19.2  \s\s\s\s\s\s\s\sa god's dog.
+line 0.20.0  Reimu: Well, um...
+after 0.20.0
+  gaiji 9
+line 0.21.0  Shinki: Here I come!!
+line 1.0.0   Shinki: My? To think Yumeko
+line 1.0.1   \s\s\s\s\s\s\s\swould lose...
+line 1.1.0   Marisa: Come on out!
+line 1.2.0   Shinki: If you beat Yumeko,
+line 1.2.1   \s\s\s\s\s\s\s\syou're not half bad,
+line 1.2.2   \s\s\s\s\s\s\s\sare you?
+line 1.3.0   Marisa: While I'm at it, I'll
+line 1.3.1   \s\s\s\s\s\s\s\sbeat you too.
+line 1.4.0   Shinki: And where does that
+line 1.4.1   \s\s\s\s\s\s\s\sconfidence come from?
+line 1.5.0   Marisa: I just don't feel like\n\s\s\s\s\s\s\s\sI could lose.
+line 1.6.0   Shinki: Hmm.
+line 1.7.0   Marisa: Let's get started.
+after 1.7.0
+  gaiji 6
+line 1.7.1   \s\s\s\s\s\s\s\sAfter I beat you, I'm
+line 1.7.2   \s\s\s\s\s\s\s\smoving on.
+line 1.8.0   Shinki: I'm sorry, but there\n\s\s\s\s\s\s\s\sis no "on."
+line 1.9.0   Shinki: I created Makai.
+line 1.9.1   \s\s\s\s\s\s\s\sNo one is stronger\n\s\s\s\s\s\s\s\sthan me.
+line 1.10.0  Marisa: !!
+line 1.11.0  Marisa: ...
+line 1.11.1  \s\s\s\s\s\s\s\sOh, too bad.
+line 1.12.0  Shinki: You think your human
+line 1.12.1  \s\s\s\s\s\s\s\ssham magic stands a\n\s\s\s\s\s\s\s\schance against me?
+line 1.13.0  Marisa: Isn't crying "sham"
+line 1.13.1  \s\s\s\s\s\s\s\sjust a loser's excuse?
+delete 1.13.2
+line 1.14.0  Shinki: Hmph, how cheeky!!
+line 1.14.1  \s\s\s\s\s\s\s\sI'll show you real
+line 1.14.2  \s\s\s\s\s\s\s\smagic.
+line 1.15.0  Marisa: Oh, I'd love that.
+after 1.15.0
+  gaiji 6
+line 1.16.0  Shinki: Here I come!!
+line 2.0.0   Shinki: My? To think Yumeko
+line 2.0.1   \s\s\s\s\s\s\s\swould lose...
+line 2.1.0   Mima: Come on out.
+line 2.2.0   Shinki: Of all I've made,
+line 2.2.1   \s\s\s\s\s\s\s\sYumeko was among the
+line 2.2.2   \s\s\s\s\s\s\s\svery strongest...
+line 2.3.0   Shinki: And yet you beat her.
+line 2.3.1   \s\s\s\s\s\s\s\sJust who are you?
+line 2.4.0   Mima: So that girl just now
+line 2.4.1   \s\s\s\s\s\swas something you made?
+line 2.5.0   Shinki: Forgive me for not\n\s\s\s\s\s\s\s\sintroducing myself.
+line 2.6.0   Shinki: I created this Makai.
+line 2.6.1   \s\s\s\s\s\s\s\sI am its god.
+line 2.7.0   Shinki: So Yumeko is no golem.
+line 2.7.1   \s\s\s\s\s\s\s\sShe's an ordinary
+line 2.7.2   \s\s\s\s\s\s\s\sMakai native.
+line 2.8.0   Mima: I see. Well, I'm the god
+line 2.8.1   \s\s\s\s\s\sof the human world. (A
+line 2.8.2   \s\s\s\s\s\slie)
+line 2.9.0   Mima: Anyway, way too many
+line 2.9.1   \s\s\s\s\s\sMakai folk are coming to\n\s\s\s\s\s\sthe human world.
+line 2.10.0  Shinki: Very well.
+line 2.10.1  \s\s\s\s\s\s\s\sIf you can beat me,\n\s\s\s\s\s\s\s\sI'll do something.
+line 2.11.0  Mima: Good. Then let's begin.
+line 2.12.0  Shinki: I hope you'll
+line 2.12.1  \s\s\s\s\s\s\s\sentertain me at least\n\s\s\s\s\s\s\s\sa little.
+line 2.13.0  Mima: I doubt it'll be much
+line 2.13.1  \s\s\s\s\s\sfun for you!!
+line 2.14.0  Shinki: Hmph, how cheeky!!
+line 2.15.0  Shinki: Here I come!!
+line 3.0.0   Shinki: My? To think Yumeko
+line 3.0.1   \s\s\s\s\s\s\s\swould lose...
+line 3.1.0   Yuuka: Come on out.
+line 3.2.0   Shinki: Of all I've made,
+line 3.2.1   \s\s\s\s\s\s\s\sYumeko was among the
+line 3.2.2   \s\s\s\s\s\s\s\svery strongest...
+line 3.3.0   Shinki: And yet you beat her.
+line 3.3.1   \s\s\s\s\s\s\s\sYou're not half bad,
+line 3.3.2   \s\s\s\s\s\s\s\sare you?
+line 3.4.0   Yuuka: Hmph. Think you're a
+line 3.4.1   \s\s\s\s\s\s\sgod or something?
+line 3.5.0   Shinki: Forgive me for not\n\s\s\s\s\s\s\s\sintroducing myself.
+line 3.6.0   Shinki: Yes, I am a god.
+line 3.6.1   \s\s\s\s\s\s\s\sEverything in this
+line 3.6.2   \s\s\s\s\s\s\s\sMakai, I created.
+line 3.7.0   Yuuka: Oh, is that so?
+after 3.7.0
+  gaiji 9
+line 3.8.0   Shinki: You've ravaged Makai a
+line 3.8.1   \s\s\s\s\s\s\s\sbit too much.
+line 3.9.0   Shinki: It's unusual, but I
+line 3.9.1   \s\s\s\s\s\s\s\swill judge you myself.
+line 3.9.2   \s\s\s\s\s\s\s\sPrepare yourself.
+line 3.10.0  Yuuka: You're cheeky too. God
+line 3.10.1  \s\s\s\s\s\s\sor not, power is
+line 3.10.2  \s\s\s\s\s\s\severything!
+line 3.11.0  Shinki: Very well.
+line 3.11.1  \s\s\s\s\s\s\s\sLet's see which of us
+line 3.11.2  \s\s\s\s\s\s\s\shas more.
+line 3.12.0  Yuuka: You'd better not be
+line 3.12.1  \s\s\s\s\s\s\sweak!
+line 3.13.0  Shinki: You're the cheeky one!
+line 3.13.1  \s\s\s\s\s\s\s\sYou're only human!!
+line 3.14.0  Yuuka: Don't lump me in with
+line 3.14.1  \s\s\s\s\s\s\shumans!!
+line 3.15.0  Shinki: Whatever you say!
+line 3.16.0  Shinki: Here I come!!
+
+[main/_DM06.TX2]
+line 0.0.0   Alice: So you've finally come.
+line 0.1.0   Reimu: ?!
+line 0.2.0   Alice: Long time no see.
+line 0.3.0   Reimu: Have we met somewhere?
+line 0.4.0   Alice: I came all the way here
+line 0.4.1   \s\s\s\s\s\s\sjust to beat you!
+delete 0.4.2
+line 0.5.0   Reimu: Well, thanks for the\n\s\s\s\s\s\s\strouble.
+line 0.6.0   Alice: And for that, I've
+line 0.6.1   \s\s\s\s\s\s\slearned all kinds of\n\s\s\s\s\s\s\smagic.
+line 0.7.0   Reimu: You're reading it out\n\s\s\s\s\s\s\sof a book right now.
+line 0.8.0   Alice: It's sooo amazing I
+line 0.8.1   \s\s\s\s\s\s\scan't cast it without
+line 0.8.2   \s\s\s\s\s\s\sreading it!!
+line 0.9.0   Reimu: Amazing?
+line 0.10.0  Alice: That's right, I'll show
+line 0.10.1  \s\s\s\s\s\s\syou right now!!
+line 0.11.0  Reimu: Like I told you~ You
+line 0.11.1  \s\s\s\s\s\s\scan't beat me.
+after 0.11.1
+  gaiji 6
+line 0.12.0  Alice: Ugh~ I'm never fighting
+line 0.12.1  \s\s\s\s\s\s\syou again.
+after 0.12.1
+  gaiji 9
+line 1.0.0   Alice: So you've finally come.
+line 1.1.0   Marisa: ?!
+line 1.2.0   Alice: Long time no see.
+line 1.3.0   Marisa: Has it been that long?
+line 1.4.0   Alice: This time I won't\n\s\s\s\s\s\s\slose!!
+line 1.5.0   Marisa: You seem oddly\n\s\s\s\s\s\s\s\sconfident.
+line 1.6.0   Alice: I got my hands on a
+line 1.6.1   \s\s\s\s\s\s\sbook of the ultimate\n\s\s\s\s\s\s\smagic.
+line 1.7.0   Marisa: Ooh, I want that.
+line 1.8.0   Alice: It's magic you humans
+line 1.8.1   \s\s\s\s\s\s\scould never master.
+line 1.9.0   Marisa: Really?
+line 1.9.1   \s\s\s\s\s\s\s\sThen just letting me\n\s\s\s\s\s\s\s\slook is fine.
+line 1.10.0  Alice: Oh, you'll get a taste
+line 1.10.1  \s\s\s\s\s\s\sof it whether you like\n\s\s\s\s\s\s\sit or not!!
+line 1.11.0  Marisa: Guess I really
+line 1.11.1  \s\s\s\s\s\s\s\scouldn't master that\n\s\s\s\s\s\s\s\smagic.
+after 1.11.1
+  gaiji 9
+line 1.12.0  Alice: Why can't I beat you~
+after 1.12.0
+  gaiji 9
+line 2.0.0   Alice: So you've finally come.
+line 2.1.0   Mima: ?!
+line 2.2.0   Alice: Long time no see.
+line 2.3.0   Mima: Who are you?
+line 2.4.0   Alice: I came all the way here
+line 2.4.1   \s\s\s\s\s\s\sjust to beat you!
+delete 2.4.2
+line 2.5.0   Mima: Ahh, I can't be bothered
+line 2.5.1   \s\s\s\s\s\sto remember every small\n\s\s\s\s\s\sfry's face.
+after 2.5.1
+  gaiji 6
+line 2.6.0   Alice: Whatever. I'm not
+line 2.6.1   \s\s\s\s\s\s\sletting you leave in\n\s\s\s\s\s\s\sone piece anyway.
+line 2.7.0   Alice: I'll crush you with the
+line 2.7.1   \s\s\s\s\s\s\sultimate magic!!
+line 2.8.0   Mima: Can you even fight while\n\s\s\s\s\s\sreading a book?
+line 2.9.0   Alice: No need to worry! I'll
+line 2.9.1   \s\s\s\s\s\s\sshow you right now!!
+line 2.10.0  Mima: Not bad at all.
+after 2.10.0
+  gaiji 6
+line 2.10.1  \s\s\s\s\s\sLet's do this again.
+line 2.11.0  Alice: I'm never fighting you
+line 2.11.1  \s\s\s\s\s\s\sagain.
+after 2.11.1
+  gaiji 9
+line 3.0.0   Alice: So you've finally come.
+line 3.1.0   Yuuka: ?!
+line 3.2.0   Alice: Long time no see.
+line 3.3.0   Yuuka: Long time~
+after 3.3.0
+  gaiji 6
+line 3.3.1   \s\s\s\s\s\s\sWhat brings you all the
+line 3.3.2   \s\s\s\s\s\s\sway here?
+line 3.4.0   Alice: What? I came all the
+line 3.4.1   \s\s\s\s\s\s\sway here just to beat
+line 3.4.2   \s\s\s\s\s\s\syou!
+line 3.5.0   Yuuka: By the way, who are\n\s\s\s\s\s\s\syou?
+line 3.6.0   Alice: (Ignoring that) And for
+line 3.6.1   \s\s\s\s\s\s\sthat, I've learned all
+line 3.6.2   \s\s\s\s\s\s\skinds of magic.
+line 3.7.0   Yuuka: So you'll play with me?
+line 3.8.0   Alice: Oh, I'll play with you!
+line 3.8.1   \s\s\s\s\s\s\sWith the ultimate\n\s\s\s\s\s\s\smagic!!
+line 3.9.0   Yuuka: Ultimate?
+line 3.10.0  Alice: That's right, I'll show
+line 3.10.1  \s\s\s\s\s\s\syou right now!!
+line 3.11.0  Yuuka: You were a little
+line 3.11.1  \s\s\s\s\s\s\sstrong, but not as\n\s\s\s\s\s\s\sstrong as me.
+after 3.11.1
+  gaiji 6
+line 3.12.0  Alice: You're way too\n\s\s\s\s\s\s\sstrong~
+after 3.12.0
+  gaiji 9
+  gaiji 9
+
+[main/_DM08.TX2]
+line 0.0.0   Mai: ......
+line 0.1.0   Mai: Not bad, you.
+line 0.2.0   Reimu: ?!
+line 0.3.0   Mai: Now that the dead
+line 0.3.1   \s\s\s\s\sweight's gone, I can\n\s\s\s\s\sfinally get serious.
+line 0.4.0   Mai: This time I'll take you\n\s\s\s\s\sdown!!
+line 0.5.0   Reimu: Well, looks like it's
+line 0.5.1   \s\s\s\s\s\s\sno contest either way.
+line 0.6.0   Mai: What's with that strength\n\s\s\s\s\sof yours?
+after 0.6.0
+  gaiji 9
+line 0.7.0   Reimu: Next, I'd like to see
+line 0.7.1   \s\s\s\s\s\s\swhere the bigwigs of\n\s\s\s\s\s\s\sMakai hang out~
+after 0.7.1
+  gaiji 6
+line 0.8.0   Mai: I'll show you the way~
+after 0.8.0
+  gaiji 9
+line 1.0.0   Mai: ......
+line 1.1.0   Mai: Not bad, you.
+line 1.2.0   Marisa: ?!
+line 1.3.0   Mai: Now that the dead
+line 1.3.1   \s\s\s\s\sweight's gone, I can\n\s\s\s\s\sfinally get serious.
+line 1.4.0   Mai: This time I'll take you\n\s\s\s\s\sdown!!
+line 1.5.0   Marisa: All bark and no bite.
+line 1.6.0   Mai: What's with that strength\n\s\s\s\s\sof yours?
+after 1.6.0
+  gaiji 9
+line 1.7.0   Marisa: Where on earth do I go
+line 1.7.1   \s\s\s\s\s\s\s\sto find someone\n\s\s\s\s\s\s\s\sstrong?
+line 1.8.0   Mai: *sniff sniff*
+after 1.8.0
+  gaiji 9
+line 2.0.0   Mai: ......
+line 2.1.0   Mai: Not bad, you.
+line 2.2.0   Mima: Ready to get serious\n\s\s\s\s\s\syet?
+line 2.3.0   Mai: The dead weight's gone
+line 2.3.1   \s\s\s\s\snow, after all.
+line 2.4.0   Mai: This time I'll take you\n\s\s\s\s\sdown!!
+line 2.5.0   Mima: About as strong as I
+line 2.5.1   \s\s\s\s\s\sexpected.\n\s\s\s\s\s\sStill a long way to go.
+line 2.6.0   Mai: You're too strong...
+after 2.6.0
+  gaiji 9
+line 2.7.0   Mima: Let's just leave the\n\s\s\s\s\s\sweaklings be.
+line 2.8.0   Mai: That's sooo\n\s\s\s\s\sfrustrating~
+after 2.8.0
+  gaiji 9
+line 3.0.0   Mai: ......
+line 3.1.0   Mai: Not bad, you.
+line 3.2.0   Yuuka: ?!
+line 3.3.0   Mai: Now that the dead
+line 3.3.1   \s\s\s\s\sweight's gone, I can\n\s\s\s\s\sfinally get serious.
+line 3.4.0   Mai: This time I'll take you\n\s\s\s\s\sdown!!
+line 3.5.0   Yuuka: That was fairly fun.
+after 3.5.0
+  gaiji 6
+line 3.6.0   Mai: Just what are you~?
+after 3.6.0
+  gaiji 9
+line 3.7.0   Yuuka: Me?
+line 3.7.1   \s\s\s\s\s\s\sI wonder what I am~
+line 3.8.0   Mai: I lost to someone like\n\s\s\s\s\sthis~
+after 3.8.0
+  gaiji 9
+
+[main/_DM09.TX2]
+line 0.0.0   Yuki: You~!
+line 0.1.0   Yuki: ......
+line 0.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
+line 0.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
+line 0.4.0   Reimu: Even two on one, you've\n\s\s\s\s\s\s\sgot a long way to go.
+line 0.5.0   Yuki: This is sooo\n\s\s\s\s\s\sfrustrating...
+after 0.5.0
+  gaiji 9
+line 0.6.0   Reimu: Now then, how about you
+line 0.6.1   \s\s\s\s\s\s\sshow me the way ahead?
+line 0.7.0   Yuki: Waaah~
+after 0.7.0
+  gaiji 9
+line 1.0.0   Yuki: You~!
+line 1.1.0   Yuki: ......
+line 1.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
+line 1.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
+line 1.4.0   Marisa: Don't keep me waiting
+line 1.4.1   \s\s\s\s\s\s\s\sso much.
+line 1.5.0   Yuki: Why are you so strong~
+after 1.5.0
+  gaiji 9
+delete 1.5.1
+line 1.6.0   Marisa: Now, next stop's up\n\s\s\s\s\s\s\s\sahead, I guess~
+line 1.7.0   Yuki: Waaah~
+after 1.7.0
+  gaiji 9
+line 2.0.0   Yuki: You~!
+line 2.1.0   Yuki: ......
+line 2.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
+line 2.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
+line 2.4.0   Mima: As promised, I'll guide
+line 2.4.1   \s\s\s\s\s\syou to the afterlife.
+line 2.5.0   Yuki: Have mercy~
+after 2.5.0
+  gaiji 9
+line 2.6.0   Mima: Your friend's already
+line 2.6.1   \s\s\s\s\s\swaiting for you, after\n\s\s\s\s\s\sall~
+after 2.6.1
+  gaiji 6
+line 2.7.0   Yuki: Waaah~
+after 2.7.0
+  gaiji 9
+line 3.0.0   Yuki: You~!
+line 3.1.0   Yuki: ......
+line 3.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
+line 3.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
+line 3.4.0   Yuuka: Thanks.
+after 3.4.0
+  gaiji 6
+line 3.4.1   \s\s\s\s\s\s\sThat was fun enough.
+line 3.5.0   Yuki: Just who are you?
+after 3.5.0
+  gaiji 9
+line 3.6.0   Yuuka: I've come pretty deep
+line 3.6.1   \s\s\s\s\s\s\sinto Makai. I wonder if
+line 3.6.2   \s\s\s\s\s\s\sthere's more ahead...
+line 3.7.0   Yuki: Up ahead is...
