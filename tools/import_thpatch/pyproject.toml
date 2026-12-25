@@ -1,0 +1,19 @@
+[project]
+name = "import-thpatch"
+version = "0.1.0"
+description = "Turns thpatch's lang_en into the opentouhou patch format for th06-th10"
+requires-python = ">=3.12"
+dependencies = ["json5>=0.9"]
+
+[project.scripts]
+import-thpatch = "import_thpatch.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
