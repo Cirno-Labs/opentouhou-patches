@@ -1,0 +1,29 @@
+[lines]
+0  = "Shinki: Heh heh heh..."
+1  = "        Did you really think that was enough to beat me?"
+2  = "Yuuka:  Oh my."
+3  = "Shinki: Long way to go yet. Come back when you're ready!!"
+4  = "        ......And after that"
+5  = "Yuuka:  Huh?"
+6  = "Yuuka:  Now why did I lose...?"
+7  = "Yuuka:  ......Hmmm."
+8  = "Yuuka:  Hmm, I see."
+9  = "Yuuka:  You must have been tired today."
+10 = "        Probably."
+11 = "Yuuka:  I mean you, of course. (Talking to whom?"
+12 = "Yuuka:  I'll just go play there another day..."
+13 = "Yuuka:  Pick me when you're in better shape, okay?"
+14 = "        (I said, who are you talking to?"
+15 = "Yuuka:  Haah."
+16 = "        Anyway, off she went to Makai, no goal in mind."
+17 = "        ---------------------------------------------"
+18 = "        BAD END 4"
+19 = "        Aim for a no-continue clear!"
+20 = "        ---------------------------------------------"
+
+[after]
+2  = [{gaiji = 9}, {gaiji = 9}]
+11 = [{gaiji = 9}, {gaiji = 9}, ")"]
+13 = [{gaiji = 19}]
+14 = [{gaiji = 9}, {gaiji = 9}, ")"]
+16 = [{gaiji = 9}]

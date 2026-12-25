@@ -1,0 +1,41 @@
+[lines]
+"0.0"  = "Marisa: Where's\n        the entrance..."
+"1.0"  = "??: Oh my, humans shouldn't"
+"1.1"  = "    come to a place like this."
+"2.0"  = "Marisa: !! Who's there?"
+"3.0"  = "??: Me? I'm Elly, I keep watch"
+"3.1"  = "    over this place."
+"4.0"  = "Marisa: Perfect timing."
+"4.1"  = "        Where's the entrance?"
+"5.0"  = "Elly: I'm the one who keeps"
+"5.1"  = "      watch here, you know!!"
+"6.0"  = "Elly: Honestly, first that"
+"6.1"  = "      shrine maiden and now"
+"6.2"  = "      you. Humans, I swear."
+"7.0"  = "Marisa: Shrine maiden?!"
+"7.1"  = "        That's gotta be Reimu."
+"8.0"  = "Marisa: And you lost\n        to that shrine"
+"8.1"  = "        maiden, didn't you?"
+"9.0"  = "Elly: Don't be silly～\n      As if I'd ever"
+"9.1"  = "      lose to a human～"
+"10.0" = "Marisa: Oh, reeeally?"
+"10.1" = "        Is thaaat so?"
+"11.0" = "Elly: I couldn't help it!"
+"11.1" = "      I couldn't help it!"
+"12.0" = "Elly: It's been ages since"
+"12.1" = "      I've had a real fight!"
+"14.0" = "Elly: A-anyway."
+"14.1" = "      I can't lose to you!!"
+"15.0" = "Elly: This time I'm serious!!"
+"17.0" = "Elly: Lost again～"
+"18.0" = "Marisa: After Reimu!"
+"19.0" = "Marisa: She's not beating\n        me there!!"
+
+[after]
+"9.1"  = [{gaiji = 9}]
+"10.0" = [{gaiji = 18}]
+"10.1" = [{gaiji = 18}]
+"11.0" = [{gaiji = 9}]
+"11.1" = [{gaiji = 9}]
+"12.1" = [{gaiji = 9}]
+"17.0" = [{gaiji = 9}]

@@ -1,0 +1,209 @@
+[0]
+title  = "No.1 <Mystic Square>"
+rows.3 = " Title theme, as usual"
+rows.4 = " This is the tune that set the"
+rows.5 = " direction for this game's music. Not"
+rows.6 = " bad, I think (^^;;;"
+
+[1]
+title  = "No.2 <Dream Express>"
+rows.2 = " Stage 1 theme"
+rows.3 = " A slightly brisk tune this time. For"
+rows.4 = " once (^^;; I wrote it with \"Touhou\""
+rows.5 = " in mind. \"Dream Express\", so enjoy"
+rows.6 = " the rush of the chorus."
+rows.7 = false
+
+[2]
+title  = "No.3 <Magic Square>"
+rows.1 = " Sara's theme"
+rows.2 = " This tune pretty much decided the"
+rows.3 = " image of all the music this time. A"
+rows.4 = " touch of austerity (^^; plus"
+rows.5 = " cuteness. (I hope) The melody feels a"
+rows.6 = " bit Gensokyo-colored, though..."
+rows.7 = false
+rows.8 = false
+
+[3]
+title  = "No.4 <Dream Space-Time>"
+rows.2 = " Stage 2 theme"
+rows.3 = " I meant it to be all groove, but..."
+rows.4 = " listen closely and the melody might"
+rows.5 = " be cool. Brisk enough to rival Stage"
+rows.6 = " 1? I wanted speed in Stage 2, so,"
+rows.7 = " well, here it is."
+
+[4]
+title  = "No.5 <Spiritual Heaven>"
+rows.2 = " Luize's theme"
+rows.3 = " The theme of a boss whose reason for"
+rows.4 = " existing is a mystery (^^;; This"
+rows.5 = " one's way too austere (lol) I"
+rows.6 = " could've done more..."
+rows.7 = false
+
+[5]
+title  = "No.6 <Romantic Children>"
+rows.2 = " Stage 3 theme"
+rows.3 = " Came out nicely Makai-ish, I think?"
+rows.4 = " Stages 1, 2 and 3 all have pretty"
+rows.5 = " fast tunes. Makai-ish meaning"
+rows.6 = " Western-style, I guess. Hmm."
+rows.7 = false
+rows.8 = false
+
+[6]
+title  = "No.7 <Plastic Mind>"
+rows.1 = " Alice's theme"
+rows.2 = " Heard seriously(?), maybe it's a dark"
+rows.3 = " tune (^^; A shooter's Stage 3 boss is"
+rows.4 = " a turning point, so I put in extra"
+rows.5 = " effort. (Not that I slacked on the"
+rows.6 = " others...(^^;;; )"
+rows.7 = false
+rows.8 = false
+
+[7]
+title  = "No.8 <Maple Wise>"
+rows.2 = " Stage 4 theme"
+rows.3 = " Suddenly a calm tune. (Is it?) This"
+rows.4 = " one was a real struggle. It paid off,"
+rows.5 = " and it came out cool. (Right?)"
+rows.6 = false
+rows.7 = false
+
+[8]
+title  = "No.9 <Forbidden Magic>"
+rows.2 = " Yuki & Mai's theme"
+rows.3 = " I aimed for a very easy-to-grasp"
+rows.4 = " coolness. Probably the closest to my"
+rows.5 = " earlier games. Way easier than"
+rows.6 = " \"Maple Wise\" (^^;;"
+rows.7 = false
+
+[9]
+title  = "No.10 <Crimson Dead!!>"
+rows.3 = " Yuki's theme"
+rows.4 = " Somehow the melody sounds like"
+rows.5 = " Fuumaroku. All I remember is it was"
+rows.6 = " done in no time. Maybe it's like"
+rows.7 = " music from old games."
+
+[10]
+title  = "No.11 <Judas Kiss>"
+rows.3 = " Mai's theme"
+rows.4 = " It's a pair with \"Crimson Dead!!\"."
+rows.5 = " This one is a bit more song-like."
+rows.6 = " It's Stage 4, so I wanted a tough"
+rows.7 = " foe, and the tune went that way."
+rows.8 = " (What way?)"
+
+[11]
+title  = "No.12 <the Last Judgement>"
+rows.3 = " Stage 5 theme"
+rows.4 = " I think it came out feeling very near"
+rows.5 = " the end. Hmm, it's pretty cool."
+rows.6 = " I quite like it (^^)"
+rows.7 = false
+
+[12]
+title  = "No.13 <Doll of Misery>"
+rows.1 = " Yumeko's theme"
+rows.2 = " This was hard work. I made the chords"
+rows.3 = " more complex than ever. Maybe my"
+rows.4 = " first tune to take more than a day."
+rows.5 = " I meant it to be darkish. I like it a"
+rows.6 = " lot, so give it a listen."
+rows.7 = false
+rows.8 = false
+
+[13]
+title  = "No.14 <World's End>"
+rows.2 = " Final stage theme"
+rows.3 = " That stage is just for collecting"
+rows.4 = " items before the final boss, so it's"
+rows.5 = " short. I'd love to try only a"
+rows.6 = " heartbeat, or silence, but it's not"
+rows.7 = " that kind of game (lol)"
+
+[14]
+title  = "No.15 <Infinite Being>"
+rows.1 = " Shinki's theme"
+rows.2 = " The final boss theme. Of course, I"
+rows.3 = " put a lot into it. I aimed to blend"
+rows.4 = " cool and cute. The main melody is"
+rows.5 = " very catchy, so I think it works. I"
+rows.6 = " mostly like it."
+rows.7 = false
+rows.8 = false
+
+[15]
+title  = "No.16 <Alice in Wonderland>"
+rows.2 = " Extra Stage theme"
+rows.3 = " I aimed for a fairy-tale feel that's"
+rows.4 = " also cool. It isn't very fairy-tale"
+rows.5 = " in the end, but it's cool～ In game"
+rows.6 = " you're busy dodging, so you may not"
+rows.7 = " get to listen (lol)"
+rows.8 = false
+
+[16]
+title  = "No.17 <the Grimoire of Alice>"
+rows.2 = " Alice's theme 2"
+rows.3 = " More groove-focused than my past"
+rows.4 = " Extra boss themes. Her attacks look"
+rows.5 = " like total cheating, but beat her in"
+rows.6 = " good rhythm (^^;;"
+rows.7 = false
+
+[17]
+title  = "No.18 <Shrine>"
+rows.3 = " Bad ending theme"
+rows.4 = " Sounds like my past good ending"
+rows.5 = " tunes, but it's the bad end (lol)"
+rows.6 = " Well, my past good ending tunes were"
+rows.7 = " just dark."
+
+[18]
+title  = "No.19 <Endless>"
+rows.3 = " Good ending theme 1"
+rows.4 = " An oddly intense ending theme (lol)"
+rows.5 = " But it feels like a shrine, right?"
+rows.6 = " (^^;;"
+rows.7 = false
+
+[19]
+title  = "No.20 <Eternal Paradise>"
+rows.3 = " Good ending theme 2"
+rows.4 = " I tried making it like a piano solo,"
+rows.5 = " but hmm (lol) The tune ends"
+rows.6 = " completely halfway through..."
+rows.7 = false
+
+[20]
+title  = "No.21 <Mystic Dream>"
+rows.2 = " Staff roll theme"
+rows.3 = " Pretty short. That's because I wanted"
+rows.4 = " to time the tune to the screen."
+rows.5 = " In other words, there's little staff"
+rows.6 = " (the staff roll is short)"
+rows.7 = " (lol)"
+
+[21]
+title  = "No.22 <Peaceful Romancer>"
+rows.2 = " Extra ending theme"
+rows.3 = " I meant to write a light"
+rows.4 = " Japanese-style tune as rehab. Rehab"
+rows.5 = " failed (lol) But I love the tune"
+rows.6 = " (^^) Seems I like this kind of tune."
+rows.7 = " (It's all I can write)"
+rows.8 = false
+
+[22]
+title  = "No.23 <Resting Place of Souls>"
+rows.3 = " Name registration theme"
+rows.4 = " I made it very Japanese-style."
+rows.5 = " Honestly, this game could've had many"
+rows.6 = " more Japanese-style tunes..."
+rows.7 = " (lol)"

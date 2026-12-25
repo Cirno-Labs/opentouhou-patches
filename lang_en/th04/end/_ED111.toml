@@ -1,0 +1,29 @@
+[lines]
+0  = "        ..........."
+1  = "        That was careless of me."
+2  = "        Who knew she'd be that strong..."
+3  = "        Hmmm."
+4  = "        I should've trained a little more before going."
+5  = "        Oh well"
+6  = "Reimu:  ......."
+7  = "Reimu:  You! You went and did whatever you liked, and now"
+8  = "        my shrine's been wrecked!"
+9  = "Marisa: Ahahahahahaha"
+10 = "Reimu:  Don't \"ahaha\" me!!"
+11 = "Marisa: Same old, same old"
+12 = "Reimu:  Shut up, shut up"
+13 = "        ......................"
+14 = "        Time to train"
+15 = "        ---------------------------------------------"
+16 = "        BAD END 4"
+17 = "        Aim for a no-continue clear on Normal or higher!"
+18 = "        ---------------------------------------------"
+
+[after]
+5  = [{gaiji = 6}, " I'll go bug Reimu (<- the optimist)"]
+6  = [{gaiji = 5}]
+8  = [{gaiji = 5}]
+9  = [{gaiji = 4}]
+11 = [{gaiji = 6}]
+12 = [{gaiji = 9}]
+14 = [{gaiji = 4}, " (in magic, that is)"]

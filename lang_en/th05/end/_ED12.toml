@@ -1,0 +1,62 @@
+[lines]
+0  = "Shinki: I lost..."
+1  = "Mima:   Makai's god is only so-so after all."
+2  = "Shinki: What ARE you～?"
+3  = "Mima:   Like I said～ I'm the human world's god. (A lie)"
+4  = "Shinki: Hmmm."
+5  = "Shinki: But your world has eight million gods, right?"
+6  = "Mima:   Well, um..."
+7  = "Shinki: Why would one god in eight million come here～"
+8  = "Mima:   Maybe I'd built up a little stress?"
+9  = "Shinki: What's that supposed to mean?"
+10 = "Mima:   Well, I'm done here anyway."
+11 = "Shinki: Huh?"
+12 = "Mima:   Well, so long."
+13 = "Shinki: Please never come back..."
+14 = "        ...And so, before anyone knew it,"
+15 = "Mima:   First real fight in ages. Maybe I'm a bit tired～"
+16 = "Mima:   But..."
+17 = "Mima:   If a weakling like that is a god, why not me too?"
+18 = "Mima:   One in eight million."
+19 = "Mima:   Hmmm..."
+20 = "Mima:   ...So, how does one become a god, anyway?"
+21 = "Mima:   Was she really even a god in the first place?"
+22 = "Mima:   Reimu would've made a much better one."
+23 = "Mima:   ..."
+24 = "Mima:   Staying a ghost does seem like more fun."
+25 = "Mima:   ...Still, hmmm..."
+26 = "        I feel like I'm forgetting something..."
+27 = "Mima:   Hmm, what was it?"
+28 = "Mima:   Well, for now, I'll go to the shrine."
+29 = "        ...After that"
+30 = "Mima:   And so, I tried giving off a proper ghostly air."
+31 = "Reimu:  What's that supposed to be?"
+32 = "Mima:   Well, um..."
+33 = "Reimu:  A bedsheet?"
+34 = "Mima:   I'm a ghost, after all."
+35 = "Reimu:  Honestly, and here I am busy～"
+36 = "Mima:   Huh, busy with what?"
+37 = "Reimu:  There've been so many monsters lately～"
+38 = "Mima:   Ah..."
+39 = "Reimu:  If you're bored, exterminate some for me～"
+40 = "Mima:   That's it, that's what I forgot to tell you..."
+41 = "Reimu:  Huh, what? You'll help me?"
+42 = "Mima:   No, I won't help."
+43 = "        In the end, monsters still fill the shrine, but"
+44 = "        Mima's happy while the fights are fun. Well, um."
+45 = "        ---------------------------------------------"
+46 = "        GOOD END 3"
+47 = "        Well done!!"
+48 = "        ---------------------------------------------"
+
+[after]
+2  = [{gaiji = 9}]
+4  = [{gaiji = 9}]
+6  = [{gaiji = 9}]
+7  = [{gaiji = 9}]
+18 = [{gaiji = 9}]
+21 = [{gaiji = 9}]
+24 = [{gaiji = 19}]
+31 = [{gaiji = 9}]
+32 = [{gaiji = 9}]
+39 = [{gaiji = 9}]

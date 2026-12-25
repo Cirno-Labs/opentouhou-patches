@@ -1,0 +1,48 @@
+[lines]
+"0.0"  = "Marisa: Amazing. This is..."
+"1.0"  = "Marisa: ?! Who's there?!"
+"2.0"  = "??: \"Who's there?!\"\n    is my line..."
+"3.0"  = "??: Ugh, so noisy..."
+"3.1"  = "    At this hour..."
+"4.0"  = "Marisa: Ah, sorry about that."
+"5.0"  = "Marisa: But you're gonna have"
+"5.1"  = "        to put up with me\n        a bit longer."
+"6.0"  = "??: Good night..."
+"7.0"  = "Marisa: Don't you dare\n        fall asleep!"
+"8.0"  = "??: And?"
+"9.0"  = "Marisa: I'm gonna beat you and"
+"9.1"  = "        make your power mine!"
+"10.0" = "Marisa: Though beating\n        you would be easy"
+"10.1" = "        while you're asleep"
+"11.0" = "??: How rude."
+"11.1" = "    I am NOT asleep."
+"12.0" = "Marisa: Uh-huh."
+"13.0" = "??: I haven't introduced\n    myself yet."
+"14.0" = "Yuuka: I'm Yuuka, mistress\n       of this mansion."
+"14.1" = "       Pleased to meet you."
+"15.0" = "Marisa: C'mon, c'mon,\n        let's do this"
+"16.0" = "Yuuka: You humans are\n       awfully cheeky."
+"17.0" = "Yuuka: If you want\n       to live long, I'd"
+"17.1" = "       suggest you behave."
+"18.0" = "Marisa: I'd rather die than"
+"18.1" = "        live a boring life!"
+"18.2" = false
+"19.0" = "Yuuka: Hmmm..."
+"21.0" = "Yuuka: Uh-oh, I'm the one who"
+"21.1" = "       underestimated YOU!"
+"22.0" = "Yuuka: Retreat for now!!"
+"24.0" = "Marisa: Think you can run?"
+"25.0" = "Yuuka: Bye-byeee～"
+"26.0" = "Marisa: That way!"
+"27.0" = "Marisa: Ufu, ufu..."
+"27.1" = "        Ufufufufufufufufu"
+"28.0" = "Yuuka: "
+
+[after]
+"10.1" = [{gaiji = 6}]
+"11.0" = [{gaiji = 5}]
+"14.1" = [{gaiji = 6}]
+"15.0" = [{gaiji = 6}]
+"19.0" = [{gaiji = 9}, {gaiji = 9}]
+"25.0" = [{gaiji = 6}]
+"28.0" = [{gaiji = 9}, {gaiji = 9}]

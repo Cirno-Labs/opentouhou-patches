@@ -1,0 +1,32 @@
+[lines]
+"0.0"  = "Marisa: It's pitch black..."
+"1.0"  = "Reimu: Marisa?!"
+"1.1"  = "       What are you doing in a"
+"1.2"  = "       place like this?!"
+"2.0"  = "Marisa: Hehe"
+"3.0"  = "Marisa: Anyway, it's none of"
+"3.1"  = "        your business, Reimu."
+"4.0"  = "Reimu: Oh, it's my business!"
+"4.1"  = "       You're up to no good"
+"4.2"  = "       again, I bet."
+"5.0"  = "Marisa: I wouldn't call it"
+"5.1"  = "        \"no good\"..."
+"6.0"  = "Reimu: Anyway, it's dangerous"
+"6.1"  = "       here. Turn back, now!!"
+"7.0"  = "Marisa: No can do. Not"
+"7.1"  = "        till this place's"
+"7.2"  = "        magic is mine too."
+"8.0"  = "Reimu: So you want a fight."
+"9.0"  = "Marisa: Ufufufufu"
+"10.0" = "Marisa: Farewell, Reimu."
+"10.1" = "        May you rest in peace."
+"11.0" = "Reimu: Don't kill me off!"
+"12.0" = "Marisa: Oh my"
+
+[after]
+"2.0"  = [{gaiji = 6}]
+"4.0"  = [{gaiji = 5}]
+"8.0"  = [{gaiji = 5}]
+"9.0"  = [{gaiji = 6}]
+"11.0" = [{gaiji = 5}]
+"12.0" = [{gaiji = 6}]

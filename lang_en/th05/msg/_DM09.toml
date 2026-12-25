@@ -1,0 +1,52 @@
+[lines]
+"0.0.0" = "Yuki: You～!"
+"0.1.0" = "Yuki: ......"
+"0.2.0" = "Yuki: How dare you do that to\n      her!!"
+"0.3.0" = "Yuki: Now I'm getting\n      serious!!"
+"0.4.0" = "Reimu: Even two on one, you've\n       got a long way to go."
+"0.5.0" = "Yuki: This is sooo\n      frustrating..."
+"0.6.0" = "Reimu: Now then, how about you"
+"0.6.1" = "       show me the way ahead?"
+"0.7.0" = "Yuki: Waaah～"
+"1.0.0" = "Yuki: You～!"
+"1.1.0" = "Yuki: ......"
+"1.2.0" = "Yuki: How dare you do that to\n      her!!"
+"1.3.0" = "Yuki: Now I'm getting\n      serious!!"
+"1.4.0" = "Marisa: Don't keep me waiting"
+"1.4.1" = "        so much."
+"1.5.0" = "Yuki: Why're you so strong～"
+"1.5.1" = false
+"1.6.0" = "Marisa: Now, next stop's up\n        ahead, I guess～"
+"1.7.0" = "Yuki: Waaah～"
+"2.0.0" = "Yuki: You～!"
+"2.1.0" = "Yuki: ......"
+"2.2.0" = "Yuki: How dare you do that to\n      her!!"
+"2.3.0" = "Yuki: Now I'm getting\n      serious!!"
+"2.4.0" = "Mima: As promised, I'll guide"
+"2.4.1" = "      you to the afterlife."
+"2.5.0" = "Yuki: Have mercy～"
+"2.6.0" = "Mima: Your friend's already"
+"2.6.1" = "      waiting for you, after\n      all～"
+"2.7.0" = "Yuki: Waaah～"
+"3.0.0" = "Yuki: You～!"
+"3.1.0" = "Yuki: ......"
+"3.2.0" = "Yuki: How dare you do that to\n      her!!"
+"3.3.0" = "Yuki: Now I'm getting\n      serious!!"
+"3.4.0" = "Yuuka: Thanks."
+"3.4.1" = "       That was fun enough."
+"3.5.0" = "Yuki: Just who are you?"
+"3.6.0" = "Yuuka: I've come pretty deep"
+"3.6.1" = "       into Makai. I wonder if"
+"3.6.2" = "       there's more ahead..."
+"3.7.0" = "Yuki: Up ahead is..."
+
+[after]
+"0.5.0" = [{gaiji = 9}]
+"0.7.0" = [{gaiji = 9}]
+"1.5.0" = [{gaiji = 9}]
+"1.7.0" = [{gaiji = 9}]
+"2.5.0" = [{gaiji = 9}]
+"2.6.1" = [{gaiji = 6}]
+"2.7.0" = [{gaiji = 9}]
+"3.4.0" = [{gaiji = 6}]
+"3.5.0" = [{gaiji = 9}]

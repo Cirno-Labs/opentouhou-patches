@@ -1,0 +1,26 @@
+[lines]
+0  = "        ......And after that"
+1  = "Marisa: I'll be taking this book."
+2  = "Alice:  Hey～ Let me down～"
+3  = "Marisa: You can hang there and think about what you did."
+4  = "Alice:  Don't \"you can\" me!"
+5  = "Alice:  How long are you going to leave me hanging～"
+6  = "Marisa: Until I learn this magic."
+7  = "Alice:  Like I said～ Humans can't use that magic～"
+8  = "Marisa: Then you'll stay like that forever."
+9  = "Alice:  Heeey～"
+10 = "        Will Marisa ever learn the ultimate magic?"
+11 = "        ---------------------------------------------"
+12 = "        EXTRA END 2"
+13 = "        Congratulations!!"
+14 = "        ---------------------------------------------"
+
+[after]
+1 = [{gaiji = 6}]
+2 = [{gaiji = 9}]
+3 = [{gaiji = 6}]
+4 = [{gaiji = 20}]
+5 = [{gaiji = 9}]
+7 = [{gaiji = 9}]
+8 = [{gaiji = 19}]
+9 = [{gaiji = 9}]

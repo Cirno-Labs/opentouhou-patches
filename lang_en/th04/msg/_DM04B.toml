@@ -1,0 +1,26 @@
+[lines]
+"1.0"  = "Yuuka: Uh-oh, I'm the one who"
+"1.1"  = "       underestimated YOU!"
+"2.0"  = "Yuuka: Retreat for now!!"
+"4.0"  = "Reimu: ?! Ngh,"
+"5.0"  = "Reimu: W-where did she go?"
+"6.0"  = "Yuuka: Hee hee hee"
+"7.0"  = "Yuuka: Bye-byeee～"
+"8.0"  = "Reimu: Argh, so frustrating!"
+"8.1"  = "       I can't give up"
+"8.2"  = "       now!!"
+"9.0"  = "Yuuka: Oh, just turn back"
+"9.1"  = "       already."
+"10.0" = "Reimu: Where are you?!"
+"11.0" = "Yuuka: With power that puny,"
+"11.1" = "       you're no match for me."
+"12.0" = "Reimu: Shut up!!"
+"13.0" = "Yuuka: You're the noisy one."
+"13.1" = "       Toodle-oo～"
+"14.0" = "Reimu: Eek!!"
+
+[after]
+"6.0"  = [{gaiji = 6}]
+"7.0"  = [{gaiji = 3}]
+"8.0"  = [{gaiji = 9}]
+"13.1" = [{gaiji = 3}]

@@ -1,0 +1,160 @@
+[0]
+title  = "No.1 <Dreams Beyond Space-Time>"
+rows.4 = " Touhou Yumejikuu - Title theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[1]
+title  = "No.2 <Selection>"
+rows.4 = " Touhou Yumejikuu -"
+rows.5 = " Character select theme"
+rows.6 = " *For 86-compatible sound only"
+
+[2]
+title  = "No.3 <Eastern Youkai Romance>"
+rows.4 = " Touhou Yumejikuu -"
+rows.5 = " Reimu Hakurei's theme"
+rows.6 = " *For 86-compatible sound only"
+
+[3]
+title  = "No.4 <Reincarnation>"
+rows.4 = " Touhou Yumejikuu - Mima's theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[4]
+title  = "No.5 <Dim. Dream>"
+rows.4 = " Touhou Yumejikuu -"
+rows.5 = " Marisa Kirisame's theme"
+rows.6 = " *For 86-compatible sound only"
+
+[5]
+title  = "No.6 <Tabula rasa ～ Empty Girl>"
+rows.4 = " Touhou Yumejikuu - Ellen's theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[6]
+title  = "No.7 <Maniacal Princess>"
+rows.4 = " Touhou Yumejikuu - Kotohime's theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[7]
+title  = "No.8 <Vanishing Dream ～ Lost Dream>"
+rows.3 = " Touhou Yumejikuu -"
+rows.4 = " Kana Anaberal's theme"
+rows.5 = " *For 86-compatible sound only"
+rows.6 = false
+
+[8]
+title  = "No.9 <Dream Game ～ Dream War>"
+rows.4 = " Touhou Yumejikuu -"
+rows.5 = " Rikako Asakura's theme"
+rows.6 = " *For 86-compatible sound only"
+
+[9]
+title  = "No.10 <Showdown! ～ Fight it out!>"
+rows.4 = " Touhou Yumejikuu -"
+rows.5 = " 7th CPU opponent's theme"
+rows.6 = " *For 86-compatible sound only"
+
+[10]
+title  = "No.11 <Sailor of Time>"
+rows.4 = " Touhou Yumejikuu -"
+rows.5 = " Chiyuri Kitashirakawa's theme"
+rows.6 = " *For 86-compatible sound only"
+
+[11]
+title  = "No.12 <Strawberry Crisis!!>"
+rows.4 = " Touhou Yumejikuu -"
+rows.5 = " Yumemi Okazaki's theme"
+rows.6 = " *For 86-compatible sound only"
+
+[12]
+title  = "No.13 <Non-Unified Magic Worlds>"
+rows.4 = " Touhou Yumejikuu - Midboss demo theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+rows.7 = false
+
+[13]
+title  = "No.14 <Beloved Magic>"
+rows.4 = " Touhou Yumejikuu - Yumemi demo theme"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[14]
+title  = "No.15 <Eternal Dream>"
+rows.4 = " Touhou Yumejikuu - Common ending"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[15]
+title  = "No.16 <Blue Sky of the East>"
+rows.4 = " Touhou Yumejikuu - Daytime ending"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[16]
+title  = "No.17 <Eternal Full Moon>"
+rows.4 = " Touhou Yumejikuu - Night ending"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[17]
+title  = "No.18 <Maple Dream...>"
+rows.4 = " Touhou Yumejikuu - Staff roll"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[18]
+title  = "No.19 <The Spirits' Holiday>"
+rows.4 = " Touhou Yumejikuu - Name registration"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[19]
+title  = "No.20 <Victory Demo>"
+rows.4 = " Touhou Yumejikuu - Victory demo"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[20]
+title  = "No.21 <Game Over>"
+rows.4 = " Touhou Yumejikuu - Game over"
+rows.5 = false
+rows.6 = " *For 86-compatible sound only"
+
+[21]
+title  = "No.22 <Wind of Time>"
+rows.2 = " Touhou Yumejikuu - Unused tune 1"
+rows.3 = false
+rows.4 = " I used it while building the system,"
+rows.5 = " before making the characters. In the"
+rows.6 = " end no character fit this tune, so it"
+rows.7 = " was scrapped."
+rows.8 = " *For 86-compatible sound only"
+rows.9 = false
+
+[22]
+title  = "No.23 <Starbow Dream>"
+rows.2 = " Touhou Yumejikuu - Unused tune 2"
+rows.3 = " A spacey? tune, very rare for me."
+rows.4 = " It's the only one that seemed to suit"
+rows.5 = " a shooter, yet (or because of that?)"
+rows.6 = " it was scrapped. (No character fit"
+rows.7 = " it, okay?)"
+rows.8 = " *For 86-compatible sound only"
+rows.9 = false
+
+[23]
+title  = "No.24 <Phantasmagoria>"
+rows.2 = " Touhou Yumejikuu - Unused tune 3"
+rows.3 = false
+rows.4 = " For some reason this tune smells"
+rows.5 = " faintly of pyramids, and it got"
+rows.6 = " scrapped too. What kind of character"
+rows.7 = " would fit it?"
+rows.8 = " *For 86-compatible sound only"
+rows.9 = false

@@ -1,0 +1,73 @@
+[lines]
+0  = "        And then........"
+1  = "        Ahh, that was fun"
+2  = "        Nothing beats cutting loose with magic～"
+3  = "        Phew"
+4  = "        But what was this whole ruckus about, anyway..."
+5  = "        Those guys (the evil spirits), why did they come"
+6  = "        here (to the human world)..."
+7  = "        ...Could it be..."
+8  = "        Called up by a shady ritual of shady people,"
+9  = "        or they came to spread some shady religion,"
+10 = "        or to drive humans crazy with some shady virus,"
+11 = "        or something shady, shady, um..."
+12 = "        (...They were just bored, though...)"
+13 = "        ........."
+14 = "        Anyway, I'm bored again, so I'll drag Reimu out"
+15 = "        to have some fun."
+16 = "Marisa: Yooo"
+17 = "        Reimu, you home?"
+18 = "Reimu:  Huh, Marisa? What is it?"
+19 = "Marisa: I'm bored, let's go somewhere, 'cause I'm bored."
+20 = "Reimu:  Bored, huh. Okay. Let's go. 'Cause I'm bored too."
+21 = "Reimu:  Hang on, I'll go change."
+22 = "Reimu:  Okay, sorry for the wait～"
+23 = "        Did I keep you?"
+24 = "Marisa: You did."
+25 = "Reimu:  ..."
+26 = "Marisa: So, let's go～"
+27 = "Reimu:  Wait, where are you even planning to go?"
+28 = "Marisa: Isn't it obvious?"
+29 = "Reimu:  Is it, now?"
+30 = "Marisa: C'mon, off we gooo"
+31 = "Reimu:  Hmmm."
+32 = "Marisa: Well, anyway, anyway～"
+33 = "Reimu:  Hmmm."
+34 = "Reimu:  It worked out this time, but don't keep getting in"
+35 = "        the way of my job (exterminating evil spirits)."
+36 = "Marisa: Ahahahahaha"
+37 = "Reimu:  It's dangerous, you know?"
+38 = "Marisa: Well, y'know"
+39 = "Reimu:  So"
+40 = "Marisa: Hmm, let's see～ In a word: a weirdo."
+41 = "        (......"
+42 = "Marisa: And weak, too～"
+43 = "        (......"
+44 = "Marisa: Anyway, lots and lots of stuff happened."
+45 = "Reimu:  Huh, so that's how it was."
+46 = "        I wanted to fight too～ (<- she loves it, really)"
+47 = "Marisa: We're here."
+48 = "Reimu:  ......Wait."
+49 = "Reimu:  Where on earth ARE we?!"
+50 = "Marisa: Well, y'know, um"
+51 = "        Anyway, peaceful-world folks are mostly at peace."
+52 = "        Hmmm......"
+53 = "        ---------------------------------------------"
+54 = "        GOOD END 3"
+55 = "        Congratulations!!"
+56 = "        ---------------------------------------------"
+
+[after]
+1  = [{gaiji = 6}]
+3  = [{gaiji = 19}]
+16 = [{gaiji = 19}]
+25 = [{gaiji = 5}]
+27 = [{gaiji = 9}]
+29 = [{gaiji = 9}]
+30 = [{gaiji = 6}]
+36 = [{gaiji = 19}]
+38 = [{gaiji = 9}]
+39 = [{gaiji = 6}, " what was the big boss like this time?"]
+41 = [{gaiji = 4}, ")"]
+43 = [{gaiji = 5}, ")"]
+50 = [{gaiji = 9}]

@@ -1,0 +1,23 @@
+[lines]
+0  = "        ......And after that"
+1  = "Reimu:  Done cleaning there? Then do this side too."
+2  = "Alice:  *sniff sniff*"
+3  = "Reimu:  Well? Answer me."
+4  = "Alice:  Why do I have to do this～"
+5  = "Reimu:  Got a problem with it? You're so weak, though."
+6  = "Alice:  I'm sorry."
+7  = "Reimu:  Running wild here? You'll work for me a while."
+8  = "Alice:  *sniff sniff sniff*～"
+9  = "        So even Makai's magician was no match for Reimu."
+10 = "        ---------------------------------------------"
+11 = "        EXTRA END 1"
+12 = "        Congratulations!!"
+13 = "        ---------------------------------------------"
+
+[after]
+1 = [{gaiji = 6}]
+2 = [{gaiji = 9}]
+4 = [{gaiji = 9}]
+6 = [{gaiji = 9}]
+7 = [{gaiji = 6}]
+8 = [{gaiji = 9}]

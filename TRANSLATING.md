@@ -1,8 +1,9 @@
 # Translating a PC-98 game
 
 How th04 in lang_en was made, as the recipe for the other PC-98 games. The
-format of translation.txt is in the port's docs/TRANSLATIONS.md; the keys
-each data file takes are in src/thNN/assets/translator/.
+TOML files of a translation are described in the port's
+docs/TRANSLATIONS.md; the keys each data file takes are in
+src/thNN/assets/translator/.
 
 ## Never commit the original
 
@@ -17,11 +18,11 @@ English text and tools that hold no game text get committed.
    writes one file per data file, `KEY<tab>text`, keyed the way the
    port's translator keys it. Copy it for the next game and change the
    archive and file lists; the keying is per game.
-2. Take the [strings] defaults from src/thNN/strings.h.
-3. Translate everything: [strings], dialogue, endings, music room
+2. Take the strings.toml defaults from src/thNN/strings.h.
+3. Translate everything: strings, dialogue, endings, music room
    comments, verdict lines. Write English in small source files of your
-   own (one line per key) and generate the sections from them, so
-   indentation, `\s` and `gaiji` blocks come out the same everywhere.
+   own (one line per key) and generate the TOML files from them, so
+   indentation and `gaiji` blocks come out the same everywhere.
 4. Read the whole translation through once more for names, terms, voice
    and typos.
 5. Check it mechanically: `tools/th04_text.py check TRANSLATION GAME_DIR
@@ -31,10 +32,17 @@ English text and tools that hold no game text get committed.
 
 ## Layout
 
-- [strings]: pad each line with `\s` to the default's width (a
+- strings.toml: keys in lowercase, in a table per family, the first
+  word of the id. Pad each text with spaces to the default's width (a
   full-width character counts as two) and keep its alignment (left,
   right or centered), so menus and tables stay in their columns. A
   printf conversion stays exactly as in the default.
+
+  ```toml
+  [main]
+  menu_help_start = "Start the game"
+  menu_help_quit  = "Return to DOS"
+  ```
 - Dialogue: `Name: text`; a continuation line is indented by as many
   spaces as `Name: ` is long. Speakers the player does not know yet are
   `??`.
@@ -43,7 +51,14 @@ English text and tools that hold no game text get committed.
   hyphens. Fixed lines: `GOOD END n`, `BAD END n`, `Congratulations!!`,
   `Aim for a no-continue clear on Normal or higher!`.
 - Music room: `No.n <Title>`, a blank line, then the comment, wrapped
-  under 38 characters; th04 shows at most 20 lines a track.
+  under 38 characters; th04 shows at most 20 lines a track. The file
+  holds a table per track, numbered from 0:
+
+  ```toml
+  [0]
+  title  = "No.1 <Gensokyo ～ Lotus Land Story>"
+  rows.2 = "   The title theme."
+  ```
 - Printable ASCII only: no curly quotes, dashes or accents. A star or
   other mark the font lacks becomes `*`.
 
@@ -60,7 +75,7 @@ original has them.
 Pictures with Japanese drawn into them (logos, select portraits, staff
 cards, HUD gaiji, handwriting in endings) get English patches: PNGs
 drawn by a script in tools/ (tools/th01_images.py, tools/th02_images.py,
-tools/th04_images.py, tools/th05_images.py), applied with `image` edits. Not one pixel of a
+tools/th04_images.py, tools/th05_images.py), applied through images.toml. Not one pixel of a
 patch may come from an original picture, not even cropped or recoloured:
 draw the lettering and the background under it ourselves.
 
@@ -76,13 +91,14 @@ draw the lettering and the background under it ourselves.
 3. Draw. A patch is a box covering all of the Japanese: our own
    background, then our own English over it, in the palette's colours
    (opaque pixels map to the nearest palette colour). Names and titles
-   come from translation.txt, so they match the text. Match the
+   come from the translation's text files, so they match the text. Match the
    lettering's size, colour and outline; shorten the English before
    shrinking it into unreadability. Draw by palette index when the same
    frame comes in two palettes (th05's ExED pictures are sepia copies of
    the ED ones) and colour each copy with its own palette.
-4. Write the edits. `image PATH X Y` goes in the section named after
-   the file, X and Y being where the PNG's top left lands. On a PI a
+4. Write the edits. images.toml lists the PNGs under the data file's
+   path, `"op/slb1.pi" = [{path = "images/slb1.png", x = 32, y = 200}]`,
+   x and y being where the PNG's top left lands. On a PI a
    transparent pixel keeps the original; on a CDG sprite or a gaiji
    sheet it clears the pixel, so CDG patches are opaque boxes. A
    multi-image file (CDG, BFT) is one sheet with its images side by

@@ -1,0 +1,57 @@
+[lines]
+"0.0"  = "Marisa: ...That was one\n        tough enemy."
+"1.0"  = "Marisa: And now there's\n        someone here?!"
+"2.0"  = "??: Who might you be?"
+"3.0"  = "Marisa: Oh, who might YOU be?"
+"4.0"  = "??: ..."
+"5.0"  = "Mugetsu: I'm Mugetsu."
+"5.1"  = "         And this is my world."
+"6.0"  = "Mugetsu: Looks like you barged"
+"6.1"  = "         in here without"
+"6.2"  = "         asking, though..."
+"7.0"  = "Marisa: I'm killing time."
+"8.0"  = "Mugetsu: ..."
+"9.0"  = "Marisa: So how about you"
+"9.1"  = "        play with me too?"
+"10.0" = "Mugetsu: What an odd human."
+"10.1" = "         Of all people,\n         you pick me?"
+"11.0" = "Mugetsu: Human lives\n         mean nothing"
+"11.1" = "         to me, you know."
+"12.0" = "Marisa: Then maybe I'll pass."
+"13.0" = "Mugetsu: Not that I plan\n         to let you"
+"13.1" = "         leave either way."
+"14.0" = "Mugetsu: So do your best."
+"16.0" = "Marisa: That's it?"
+"17.0" = "Mugetsu: Ugh..."
+"18.0" = "Mugetsu: So, yeah,\n         I'll leave the rest"
+"18.1" = "         to my sister."
+"19.0" = "Marisa: Sister?"
+"21.0" = "??: Hey, why'd you\n    go and lose?!"
+"22.0" = "Marisa: Geez, one\n        after another."
+"23.0" = "??: What a way\n    to greet someone!"
+"24.0" = "Gengetsu: Well, I'm Gengetsu.\n          Mugetsu's"
+"24.1" = "          big sister."
+"25.0" = "Gengetsu: Dunno, but Mugetsu"
+"25.1" = "          left you to me, so"
+"25.2" = "          I beat you, right?"
+"26.0" = "Marisa: I'm just killing\n        time, though."
+"27.0" = "Gengetsu: Hmmm..."
+"28.0" = "Gengetsu: Well then,\n          here I come."
+"30.0" = "Gengetsu: Waaah"
+"31.0" = "Marisa: That was fun～"
+"31.1" = "        Let's play\n        again sometime."
+"32.0" = "Gengetsu: You were just\n          playing with me?"
+"33.0" = "Marisa: Yuuup"
+
+[after]
+"4.0"  = [{gaiji = 5}]
+"8.0"  = [{gaiji = 5}]
+"18.1" = [{gaiji = 9}]
+"21.0" = [{gaiji = 5}]
+"23.0" = [{gaiji = 5}]
+"26.0" = [{gaiji = 9}]
+"27.0" = [{gaiji = 9}]
+"30.0" = [{gaiji = 9}, " Too strong."]
+"31.0" = [{gaiji = 19}]
+"32.0" = [{gaiji = 9}]
+"33.0" = [{gaiji = 19}]
