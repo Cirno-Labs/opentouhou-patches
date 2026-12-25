@@ -33,6 +33,11 @@ MUSIC_LINE_SIZE = 40
 # holds 3 rows.
 DIALOGUE_LINE_WIDTH = 30
 DIALOGUE_BOX_ROWS = 3
+# The columns of an ending row: the text runs from x 80 in 16-pixel
+# cells and wraps when the next cell would start at x 560, so a row of
+# 30 cells wraps onto the next row and pushes the rest down. 29 cells
+# of two columns stay on their own row.
+ENDING_LINE_WIDTH = 58
 # The menu's help line is right-aligned at x 624: a full-width glyph leaves
 # its cell's right edge blank, a half-width one inks it, so ours end in a
 # blank column.
@@ -467,7 +472,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 if width > limit:
                     print(f"{where}: music row {words[1]} is {width} columns, over {limit}")
                     problems += 1
-            if section.startswith("main/_dm") and words[0] != "delete" and len(words) > 1:
+            if section.startswith(("main/_dm", "op/_ed")) and words[0] != "delete" and len(words) > 1:
                 row_key = (section, words[1])
                 where_row, row = rows.get(row_key, (where, ""))
                 if words[0] == "line" and len(words) > 2:
@@ -476,13 +481,19 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         elif section in keys:
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
-    for (_, key), (where, row) in rows.items():
+    for (section, key), (where, row) in rows.items():
         width = max(row_widths(row))
-        if width > DIALOGUE_LINE_WIDTH:
+        if section.startswith("op/_ed"):
+            if width > ENDING_LINE_WIDTH:
+                print(f"{where}: ending line {key} is {width} columns, over {ENDING_LINE_WIDTH}")
+                problems += 1
+        elif width > DIALOGUE_LINE_WIDTH:
             print(f"{where}: dialogue row {key} is {width} columns, over {DIALOGUE_LINE_WIDTH}")
             problems += 1
     boxes: dict[tuple[str, str], list[tuple[int, int, str]]] = {}
     for (section, key), (where, row) in rows.items():
+        if section.startswith("op/_ed"):
+            continue
         box, _, number = key.rpartition(".")
         breaks = len(row_widths(row)) - 1
         boxes.setdefault((section, box), []).append((int(number), breaks, where))
