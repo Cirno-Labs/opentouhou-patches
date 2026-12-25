@@ -55,6 +55,46 @@ drops, 5 anger vein, 6 heart, 7 `!`, 8 `?`, 9 swoosh, 10 `!!`, 11 `?!`,
 ASCII; keep the pictures as `gaiji N` in an `after` block, where the
 original has them.
 
+## Images
+
+Pictures with Japanese drawn into them (logos, select portraits, staff
+cards, HUD gaiji, handwriting in endings) get English patches: PNGs
+drawn by a script in tools/ (tools/th05_images.py for th05), applied
+with `image` edits. Not one pixel of a patch may come from an original
+picture, not even cropped or recoloured: draw the lettering and the
+background under it ourselves.
+
+1. Find the pictures. The port's IMAGE_FILES.md lists every file with
+   baked-in text. Decode each into the scratch directory and look at
+   it; a PI often holds several frames, and only some carry text.
+2. Measure. From the decoded picture read, by palette index: the
+   bounding box of the Japanese, the colours of its fill and outline,
+   its stroke width and height, and how the background around it is
+   made (a flat colour, an ordered dither, noise of some density, a
+   shape such as a torii leg or the moon's rim to redraw as geometry).
+   Write down numbers, never pixels.
+3. Draw. A patch is a box covering all of the Japanese: our own
+   background, then our own English over it, in the palette's colours
+   (opaque pixels map to the nearest palette colour). Match the
+   lettering's size, colour and outline; shorten the English before
+   shrinking it into unreadability. Draw by palette index when the same
+   frame comes in two palettes (th05's ExED pictures are sepia copies of
+   the ED ones) and colour each copy with its own palette.
+4. Write the edits. `image PATH X Y` goes in the section named after
+   the file, X and Y being where the PNG's top left lands. On a PI a
+   transparent pixel keeps the original; on a CDG sprite or a gaiji
+   sheet it clears the pixel, so CDG patches are opaque boxes. A gaiji
+   sheet is addressed as one row of 16x16 glyphs: glyph N at x = N*16.
+5. Composite-check. Paste every patch over the decoded original in the
+   scratch directory, as the game would (nearest palette colour, alpha
+   rules above), scale it up and look at it: no Japanese left showing,
+   nothing clipped, no seam between the box and the picture, English
+   readable at 1x. Fix and redraw until it is. The composites stay in
+   scratch.
+6. Run the check (`tools/th05_text.py check` for th05): it reports
+   image edits in a file it does not know, malformed ones and missing
+   PNGs. It does not look at the pixels; step 5 does.
+
 ## Style
 
 - In the spirit of thpatch: lively English that sounds like the
