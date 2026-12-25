@@ -341,6 +341,70 @@ def staff_cards() -> dict[str, Image.Image]:
     }
 
 
+# A thin pixel font for the gaiji: capitals and ascenders 10 rows tall,
+# lowercase 7, descenders 2 more, all standing on the same baseline.
+LETTERS = {
+    "B": ["####.", "#...#", "#...#", "#...#", "####.", "#...#", "#...#", "#...#", "#...#", "####."],
+    "D": ["####.", "#...#", "#...#", "#...#", "#...#", "#...#", "#...#", "#...#", "#...#", "####."],
+    "G": [".###.", "#...#", "#....", "#....", "#....", "#.###", "#...#", "#...#", "#...#", ".###."],
+    "P": ["####.", "#...#", "#...#", "#...#", "####.", "#....", "#....", "#....", "#....", "#...."],
+    "Q": [".###.", "#...#", "#...#", "#...#", "#...#", "#...#", "#...#", "#.#.#", "#..#.", ".##.#"],
+    "R": ["####.", "#...#", "#...#", "#...#", "####.", "#.#..", "#..#.", "#..#.", "#...#", "#...#"],
+    "S": [".###.", "#...#", "#....", "#....", ".###.", "....#", "....#", "....#", "#...#", ".###."],
+    "T": ["#####"] + ["..#.."] * 9,
+    "a": [".##.", "...#", ".###", "#..#", "#..#", "#..#", ".###"],
+    "b": ["#..."] * 3 + ["###."] + ["#..#"] * 5 + ["###."],
+    "e": [".##.", "#..#", "#..#", "####", "#...", "#...", ".###"],
+    "i": ["#", ".", ".", "#", "#", "#", "#", "#", "#", "#"],
+    "l": ["#."] * 9 + [".#"],
+    "m": ["##.#.", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#"],
+    "o": [".##.", "#..#", "#..#", "#..#", "#..#", "#..#", ".##."],
+    "r": ["#.##", "##..", "#...", "#...", "#...", "#...", "#..."],
+    "s": [".###", "#...", "#...", ".##.", "...#", "...#", "###."],
+    "t": ["...", ".#.", ".#.", "###", ".#.", ".#.", ".#.", ".#.", ".#.", "..#"],
+    "u": ["#..#"] * 6 + [".###"],
+    "w": ["#...#", "#...#", "#...#", "#.#.#", "#.#.#", "#.#.#", ".#.#."],
+    "y": ["#..#"] * 6 + [".###", "...#", ".##."],
+}
+DESCENDERS = {"y": 2}
+
+
+def pixel_word(text: str, width: int) -> Image.Image:
+    """A word centered on gaiji cells: white where set, clear elsewhere."""
+    image = Image.new("RGBA", (width, 16), (0, 0, 0, 0))
+    advance = sum(len(LETTERS[c][0]) for c in text) + len(text) - 1
+    x = (width - advance) // 2
+    baseline = 12
+    for c in text:
+        rows = LETTERS[c]
+        top = baseline + 1 + DESCENDERS.get(c, 0) - len(rows)
+        for dy, row in enumerate(rows):
+            for dx, bit in enumerate(row):
+                if bit == "#":
+                    image.putpixel((x + dx, top + dy), (255, 255, 255, 255))
+        x += len(rows[0]) + 1
+    return image
+
+
+# The Japanese gaiji of ZUN.COM: first cell, English. The HUD shows
+# Reimu's labels in kanji (霊撃 霊夢 霊力); they become the others' labels.
+GAIJI = {
+    0x70: "Pt", 0x71: "Dr", 0x72: "Gr",
+    0xDA: "Bomb", 0xDC: "Player", 0xDE: "Power",
+    0xE6: "Pt", 0xE7: "Dr", 0xE8: "Gr",
+    0xED: "Total",
+    0xF0: "Pause", 0xF2: "Resume", 0xF4: "Quit",
+    0xFB: "Total", 0xFD: "Sum",
+}
+
+
+def gaiji() -> dict[str, Image.Image]:
+    return {
+        f"GAIJI_{cell:02X}": pixel_word(text, 16 if len(text) <= 3 else 32)
+        for cell, text in GAIJI.items()
+    }
+
+
 # Groups of PNGs, by the name given on the command line.
 PICTURES = {
     "OP1": lambda: {"OP1": op1()},
@@ -348,6 +412,7 @@ PICTURES = {
     "SL": portrait_labels,
     "EYE": lambda: {"EYE": eye()},
     "STF": staff_cards,
+    "GAIJI": gaiji,
 }
 
 

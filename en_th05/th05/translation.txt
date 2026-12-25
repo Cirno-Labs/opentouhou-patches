@@ -2678,3 +2678,20 @@ image images/STF07.png
 
 [op/stf08.cdg]
 image images/STF08.png
+
+[ZUN.COM]
+image images/GAIJI_70.png 1792 0
+image images/GAIJI_71.png 1808 0
+image images/GAIJI_72.png 1824 0
+image images/GAIJI_DA.png 3488 0
+image images/GAIJI_DC.png 3520 0
+image images/GAIJI_DE.png 3552 0
+image images/GAIJI_E6.png 3680 0
+image images/GAIJI_E7.png 3696 0
+image images/GAIJI_E8.png 3712 0
+image images/GAIJI_ED.png 3792 0
+image images/GAIJI_F0.png 3840 0
+image images/GAIJI_F2.png 3872 0
+image images/GAIJI_F4.png 3904 0
+image images/GAIJI_FB.png 4016 0
+image images/GAIJI_FD.png 4048 0
