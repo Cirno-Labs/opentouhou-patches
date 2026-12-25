@@ -55,8 +55,34 @@ def read_strings(header: pathlib.Path) -> dict[str, str]:
     }
 
 
-def conversions(value: str) -> list[str]:
-    return re.findall(r"%[-+ #0]*\d*(?:\.\d+)?[hlLzjt]*[diouxXeEfgGcspn%]", value)
+CONVERSION = re.compile(
+    r"%(?:%|[-+ #0']*(\*|\d*)(?:\.(\*|\d*))?([hlLqjzt]*)([diouxXeEfFgGaAcspn]))"
+)
+
+
+def conversions(text: str) -> list[tuple[int, str, str]] | None:
+    """The printf conversions of text, or None for a malformed one
+    (Str_TakesSameArguments in src/core/base/string.c)."""
+    found = []
+    at = text.find("%")
+    while at >= 0:
+        match = CONVERSION.match(text, at)
+        if match is None:
+            return None
+        if match.group(4):
+            stars = (match.group(1) == "*") + (match.group(2) == "*")
+            found.append((stars, match.group(3), match.group(4)))
+        at = text.find("%", match.end())
+    return found
+
+
+def same_conversions(text: str, default: str) -> bool:
+    """Whether the port takes text in place of default: a malformed
+    conversion in either passes only as the default itself."""
+    ours, theirs = conversions(text), conversions(default)
+    if ours is None or theirs is None:
+        return text == default
+    return ours == theirs
 
 
 def unescape(value: str) -> str:
@@ -137,7 +163,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             print(f"{where}: string {key} given twice")
             problems += 1
         seen.add(key)
-        if conversions(value) != conversions(strings[key]):
+        if not same_conversions(value, strings[key]):
             print(f"{where}: {key} changes its conversions")
             problems += 1
         # The route select copies strlen / 3 * 16 pixels of each line, as
