@@ -840,3 +840,553 @@ line 11.1 \s\s\s\s\s\s\sa little stronger~
 after 11.1
   gaiji 6
 line 12.0 Marisa: Hmph...
+
+[op/_ED000.TXT]
+line 0  \s\s\s\s\s\s\s\sAnd then........
+line 1  \s\s\s\s\s\s\s\sEasy-peasy, easy-peasy!
+line 2  \s\s\s\s\s\s\s\sAhaha, exterminating evil spirits is a breeze for a shrine maiden. Naturally!
+line 3  \s\s\s\s\s\s\s\sNaturally, but...
+line 4  \s\s\s\s\s\s\s\s...still, it's my job, and I don't get paid
+line 5  \s\s\s\s\s\s\s\sa thing for it...
+line 6  \s\s\s\s\s\s\s\sHmmm...
+line 7  \s\s\s\s\s\s\s\sI wonder if the gods up in heaven would give me something?
+line 8  \s\s\s\s\s\s\s\sI am doing good work, after all...
+line 9  \s\s\s\s\s\s\s\s...Oh, it's Marisa. Heeey!
+line 10 Marisa: Yo, I came to hang out.
+line 11 Reimu:  Perfect timing.
+line 12 Marisa: ?
+line 13 Reimu:  Marisa, give me something.
+after 13
+  gaiji 6
+line 14 Reimu:  Huh?
+line 15 Marisa: What's that supposed to mean?
+after 15
+  gaiji 9
+line 16 Reimu:  Just kiddiiing, just kidding.
+after 16
+  gaiji 6
+line 17 Marisa: ...Well, anyway, uh.
+line 18 Marisa: So what did those guys come over here (to the human world) for,
+line 19 \s\s\s\s\s\s\s\sanyway?
+line 20 Reimu:  That's just what evil spirits do.
+line 21 Marisa: O-oh, is that so.
+after 21
+  gaiji 9
+line 22 Marisa: Either way, it's no fun that the shrine didn't get wrecked.
+line 23 \s\s\s\s\s\s\s\sWant me to wreck it for you?
+line 24 Reimu:  What's that supposed to mean?
+after 24
+  gaiji 5
+line 25 Marisa: Just kiddiiing, just kidding.
+after 25
+  gaiji 6
+line 26 Reimu:  ......
+line 27 Marisa: ..Hm? Reimu, what's that bottle in your hand?
+line 28 Reimu:  Oh, this?
+line 29 Reimu:  This holds all the evil spirits from this time.
+after 29
+  gaiji 6
+line 30 Marisa: What's that supposed to mean?
+after 30
+  gaiji 9
+line 31 \s\s\s\s\s\s\s\sWhat on earth would you use that for?
+line 32 Reimu:  I thought I'd put them to work for me.
+after 32
+  gaiji 6
+line 33 Marisa: Hey!
+line 34 \s\s\s\s\s\s\s\sAre you a shrine maiden or an evil spirit tamer?!
+line 35 Reimu:  I'm kiddiiing~
+after 35
+  gaiji 6
+line 36 Reimu:  ...Actually, it's for my collection.
+after 36
+  gaiji 3
+line 37 Marisa: ......
+line 38 Marisa: Collecting stuff like that is why your shrine keeps getting wrecked.
+line 39 Reimu:  Well, y'know...
+after 39
+  gaiji 9
+line 40 Marisa: Hmm.
+line 41 \s\s\s\s\s\s\s\sAnd then, that night...
+line 42 Reimu:  Mmm...
+after 42
+  gaiji 6
+line 43 Marisa: ...See, I just have to know.
+line 44 \s\s\s\s\s\s\s\sWhat's in that bottle.
+line 45 Marisa: You didn't think the shrine would get off scot-free, did you?
+line 46 Marisa: That's right, shrines exist to get wrecked.
+after 46
+  gaiji 6
+line 47 \s\s\s\s\s\s\s\s(Th-they do?
+after 47
+  gaiji 9
+  text  )
+line 48 Marisa: Here goes,
+line 49 \s\s\s\s\s\s\s\s(click)
+line 50 \s\s\s\s\s\s\s\s(tiptoe tiptoe)
+line 51 \s\s\s\s\s\s\s\s(Ehehe~ I'm gonna open it~)
+line 52 \s\s\s\s\s\s\s\s(Bye-bye~, Reimu. Now you get to do your job (exterminate evil
+line 53 \s\s\s\s\s\s\s\sspirits) all over again. Lucky you.
+after 53
+  gaiji 6
+  text  )
+line 54 Reimu:  ...Ugh, mmm...?
+line 55 Reimu:  ...I-isn't it kind of chilly?
+line 56 \s\s\s\s\s\s\s\sNo way, it's still summer, isn't it?
+line 57 Reimu:  ...Wait.
+after 57
+  gaiji 9
+line 58 \s\s\s\s\s\s\s\sKyaaaaaaaaaaaaaaaaaaaah!
+after 58
+  gaiji 14
+  gaiji 14
+  gaiji 14
+line 59 \s\s\s\s\s\s\s\sAnyway, the folks of a peaceful world are always at peace.
+line 60 \s\s\s\s\s\s\s\sOh, dear me......
+line 61 \s\s\s\s\s\s\s\s---------------------------------------------
+line 62 \s\s\s\s\s\s\s\sGOOD END 1
+line 63 \s\s\s\s\s\s\s\sCongratulations!!
+line 64 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED001.TXT]
+line 0  \s\s\s\s\s\s\s\s*gloom*
+after 0
+  gaiji 4
+line 1  \s\s\s\s\s\s\s\s.....*gloooom*
+after 1
+  gaiji 4
+  gaiji 4
+line 2  \s\s\s\s\s\s\s\sSo she got away in the end...........
+line 3  \s\s\s\s\s\s\s\sHow pathetic...
+line 4  \s\s\s\s\s\s\s\sAnd me a shrine maiden...
+line 5  \s\s\s\s\s\s\s\s...........
+line 6  \s\s\s\s\s\s\s\sHmmm.
+line 7  \s\s\s\s\s\s\s\s...........
+line 8  \s\s\s\s\s\s\s\s.....?
+line 9  \s\s\s\s\s\s\s\sCome to think of it, what did they come over here (to the human world)
+line 10 \s\s\s\s\s\s\s\sfor, anyway?
+line 11 \s\s\s\s\s\s\s\s...........
+line 12 \s\s\s\s\s\s\s\sHmmm
+after 12
+  gaiji 9
+line 13 \s\s\s\s\s\s\s\s......................
+line 14 \s\s\s\s\s\s\s\sI've got a reeeally bad feeling about this
+after 14
+  gaiji 4
+line 15 \s\s\s\s\s\s\s\sHmmm
+after 15
+  gaiji 9
+line 16 \s\s\s\s\s\s\s\s......................
+line 17 \s\s\s\s\s\s\s\sI knew it
+after 17
+  gaiji 9
+line 18 \s\s\s\s\s\s\s\sWaaah
+after 18
+  gaiji 9
+line 19 \s\s\s\s\s\s\s\s---------------------------------------------
+line 20 \s\s\s\s\s\s\s\sBAD END 1
+line 21 \s\s\s\s\s\s\s\sAim for a no-continue clear on Normal or higher!
+line 22 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED010.TXT]
+line 0  \s\s\s\s\s\s\s\sAnd then........
+line 1  \s\s\s\s\s\s\s\sEasy-peasy, easy-peasy!
+line 2  \s\s\s\s\s\s\s\sAhaha, exterminating evil spirits is a breeze for a shrine maiden. Naturally!
+line 3  \s\s\s\s\s\s\s\sNaturally, but...
+line 4  \s\s\s\s\s\s\s\s...still, it's my job, and I don't get paid
+line 5  \s\s\s\s\s\s\s\sa thing for it...
+line 6  \s\s\s\s\s\s\s\sHmmm...
+line 7  \s\s\s\s\s\s\s\sI wonder if the gods up in heaven would give me something?
+line 8  \s\s\s\s\s\s\s\sI am doing good work, after all...
+line 9  \s\s\s\s\s\s\s\s...Oh, it's Marisa. Heeey!
+line 10 Marisa: Yo, I came to hang out.
+line 11 Reimu:  Perfect timing.
+line 12 Marisa: ?
+line 13 Reimu:  Marisa, give me something.
+after 13
+  gaiji 6
+line 14 Reimu:  Huh?
+line 15 Marisa: What's that supposed to mean?
+after 15
+  gaiji 9
+line 16 Reimu:  Just kiddiiing, just kidding.
+after 16
+  gaiji 6
+line 17 Marisa: ...Well, anyway, uh.
+line 18 Marisa: So what did those guys come over here (to the human world) for,
+line 19 \s\s\s\s\s\s\s\sanyway?
+line 20 Reimu:  That's just what evil spirits do.
+line 21 Marisa: O-oh, is that so.
+after 21
+  gaiji 9
+line 22 Marisa: Either way, it's no fun that the shrine didn't get wrecked.
+line 23 \s\s\s\s\s\s\s\sWant me to wreck it for you?
+line 24 Reimu:  What's that supposed to mean?
+after 24
+  gaiji 5
+line 25 Marisa: Just kiddiiing, just kidding.
+after 25
+  gaiji 6
+line 26 Reimu:  ......
+line 27 Marisa: ..Hm? Reimu, what's that bottle in your hand?
+line 28 Reimu:  Oh, this?
+line 29 Reimu:  This holds all the evil spirits from this time.
+after 29
+  gaiji 6
+line 30 Marisa: What's that supposed to mean?
+after 30
+  gaiji 9
+line 31 \s\s\s\s\s\s\s\sWhat on earth would you use that for?
+line 32 Reimu:  I thought I'd put them to work for me.
+after 32
+  gaiji 6
+line 33 Marisa: Hey!
+line 34 \s\s\s\s\s\s\s\sAre you a shrine maiden or an evil spirit tamer?!
+line 35 Reimu:  I'm kiddiiing~
+after 35
+  gaiji 6
+line 36 Reimu:  ...Actually, it's for my collection.
+after 36
+  gaiji 3
+line 37 Marisa: ......
+line 38 Marisa: Wait, that's the first I've heard of it. Since when do you collect?
+line 39 Reimu:  Well, y'know...
+after 39
+  gaiji 9
+line 40 Marisa: Hmm?
+line 41 \s\s\s\s\s\s\s\sAnd then, that night...
+line 42 Reimu:  Mmm...
+after 42
+  gaiji 6
+line 43 Marisa: ...Something's definitely off.
+line 44 \s\s\s\s\s\s\s\sWho brings evil spirits home in a bottle like that?
+line 45 \s\s\s\s\s\s\s\sNobody normal.
+line 46 Marisa: ...Well, she's not exactly normal
+after 46
+  gaiji 9
+line 47 Marisa: Either way, that bottle's suspicious...
+line 48 Marisa: Here goes,
+line 49 \s\s\s\s\s\s\s\s(click)
+line 50 \s\s\s\s\s\s\s\s(tiptoe tiptoe)
+line 51 \s\s\s\s\s\s\s\s(Ehehe~ sound asleep, aren't we~)
+line 52 \s\s\s\s\s\s\s\s(Bye-bye~, Reimu. I'll just borrow this to check what it
+line 53 \s\s\s\s\s\s\s\sis. Sweet dreams.
+after 53
+  gaiji 6
+  text  )
+line 54 Marisa: Hmm, actually opening it is kinda scary...
+line 55 Marisa: It's weirdly cold, huh.
+line 56 Marisa: Hmm, looks like there really are evil spirits or something in here...
+line 57 Marisa: But why'd Reimu bring a thing like this home?
+line 58 \s\s\s\s\s\s\s\s(Why are you stealing it, then?
+after 58
+  gaiji 9
+  text  )
+line 59 Marisa: Well, whatever, I don't need it. I'll just put it back~
+line 60 Marisa: !! Did the bottle just move?!
+line 61 Marisa: ...No, wait!!
+line 62 \s\s\s\s\s\s\s\sAaah...
+line 63 \s\s\s\s\s\s\s\s(CRASH)
+line 64 Marisa: Ahh. ......
+line 65 Marisa: ...Oh well, whatever
+after 65
+  gaiji 9
+line 66 \s\s\s\s\s\s\s\s(Not whatever, not whatever.)
+line 67 Marisa: Oh, my, look, the bluebird of happiness, over there
+after 67
+  gaiji 9
+line 68 \s\s\s\s\s\s\s\sG-gotta chase it
+after 68
+  gaiji 9
+line 69 \s\s\s\s\s\s\s\sThe next morning...
+line 70 Reimu:  Hmm, where did I put that bottle?
+line 71 Reimu:  This is bad~ I sealed up the spirits I couldn't finish off there
+line 72 \s\s\s\s\s\s\s\sand brought them home to deal with them
+line 73 \s\s\s\s\s\s\s\slater...
+line 74 Reimu:  If the lid ever came off, that'd be trouble~
+line 75 Marisa: Ahahahahahaha
+after 75
+  gaiji 9
+line 76 \s\s\s\s\s\s\s\sAnyway, the folks of a peaceful world are, as ever, at peace.
+line 77 \s\s\s\s\s\s\s\sHonestly......
+line 78 \s\s\s\s\s\s\s\s---------------------------------------------
+line 79 \s\s\s\s\s\s\s\sGOOD END 2
+line 80 \s\s\s\s\s\s\s\sCongratulations!!
+line 81 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED011.TXT]
+line 0  \s\s\s\s\s\s\s\s*gloom*
+after 0
+  gaiji 4
+line 1  \s\s\s\s\s\s\s\s.....*gloooom*
+after 1
+  gaiji 4
+  gaiji 4
+line 2  \s\s\s\s\s\s\s\sSo she got away in the end...........
+line 3  \s\s\s\s\s\s\s\sHow pathetic...
+line 4  \s\s\s\s\s\s\s\sAnd me a shrine maiden...
+line 5  \s\s\s\s\s\s\s\s...........
+line 6  \s\s\s\s\s\s\s\sHmmm.
+line 7  \s\s\s\s\s\s\s\s...........
+line 8  \s\s\s\s\s\s\s\s.....?
+line 9  \s\s\s\s\s\s\s\sCome to think of it, what did they come over here (to the human world)
+line 10 \s\s\s\s\s\s\s\sfor, anyway?
+line 11 \s\s\s\s\s\s\s\s...........
+line 12 \s\s\s\s\s\s\s\sHmmm
+after 12
+  gaiji 9
+line 13 \s\s\s\s\s\s\s\s......................
+line 14 \s\s\s\s\s\s\s\sI've got a reeeally bad feeling about this
+after 14
+  gaiji 4
+line 15 \s\s\s\s\s\s\s\sHmmm
+after 15
+  gaiji 9
+line 16 \s\s\s\s\s\s\s\s......................
+line 17 \s\s\s\s\s\s\s\sI knew it
+after 17
+  gaiji 9
+line 18 \s\s\s\s\s\s\s\sWaaah
+after 18
+  gaiji 9
+line 19 \s\s\s\s\s\s\s\s---------------------------------------------
+line 20 \s\s\s\s\s\s\s\sBAD END 2
+line 21 \s\s\s\s\s\s\s\sAim for a no-continue clear on Normal or higher!
+line 22 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED100.TXT]
+line 0  \s\s\s\s\s\s\s\sAnd then........
+line 1  \s\s\s\s\s\s\s\sAhh, that was fun
+after 1
+  gaiji 6
+line 2  \s\s\s\s\s\s\s\sNothing feels better than cutting loose with magic~
+line 3  \s\s\s\s\s\s\s\sPhew
+after 3
+  gaiji 19
+line 4  \s\s\s\s\s\s\s\sBut what was this whole ruckus about, anyway...
+line 5  \s\s\s\s\s\s\s\sThose guys (the evil spirits), what did they come over here (to the human
+line 6  \s\s\s\s\s\s\s\sworld) for...
+line 7  \s\s\s\s\s\s\s\s...Could it be...
+line 8  \s\s\s\s\s\s\s\sThey were summoned by a shady ritual of shady people,
+line 9  \s\s\s\s\s\s\s\sor they came to spread some shady religion,
+line 10 \s\s\s\s\s\s\s\sor to drive humans crazy with some shady virus,
+line 11 \s\s\s\s\s\s\s\sor something shady, shady, um...
+line 12 \s\s\s\s\s\s\s\s(...But she was just bored...)
+line 13 \s\s\s\s\s\s\s\s.........
+line 14 \s\s\s\s\s\s\s\sAnyway, I'm bored again, so I'll drag Reimu along and go
+line 15 \s\s\s\s\s\s\s\shave some fun.
+line 16 Marisa: Yooo
+after 16
+  gaiji 19
+line 17 \s\s\s\s\s\s\s\sReimu, you home?
+line 18 Reimu:  Huh, Marisa? What is it?
+line 19 Marisa: I'm bored, so let's go somewhere, 'cause I'm bored.
+line 20 Reimu:  'Cause you're bored. Yeah. Okay. Let's go. 'Cause I'm bored.
+line 21 Reimu:  Hang on, I'll go change.
+line 22 Reimu:  Okay, sorry for the wait~
+line 23 \s\s\s\s\s\s\s\sDid I keep you?
+line 24 Marisa: You did.
+line 25 Reimu:  ...
+after 25
+  gaiji 5
+line 26 Marisa: So, let's go~
+line 27 Reimu:  Wait, where are you even planning to go?
+after 27
+  gaiji 9
+line 28 Marisa: Isn't it obvious?
+line 29 Reimu:  Is it, now?
+after 29
+  gaiji 9
+line 30 Marisa: C'mon, off we gooo
+after 30
+  gaiji 6
+line 31 Reimu:  Hmmm.
+line 32 Marisa: Well, anyway, anyway~
+line 33 Reimu:  Hmmm.
+line 34 Reimu:  By the way, it all worked out this time, but don't go getting in the way
+line 35 \s\s\s\s\s\s\s\sof my job (exterminating evil spirits) too much.
+line 36 Marisa: Ahahahahaha
+after 36
+  gaiji 19
+line 37 Reimu:  It's dangerous, you know?
+line 38 Marisa: Well, y'know
+after 38
+  gaiji 9
+line 39 Reimu:  So
+after 39
+  gaiji 6
+  text  \swhat was the big boss like this time?
+line 40 Marisa: Hmm, let's see~ In a word: a weirdo.
+line 41 \s\s\s\s\s\s\s\s(......
+after 41
+  gaiji 4
+  text  )
+line 42 Marisa: And weak, too~
+line 43 \s\s\s\s\s\s\s\s(......
+after 43
+  gaiji 5
+  text  )
+line 44 Marisa: Anyway, lots and lots of stuff happened.
+line 45 Reimu:  Huh, so that's how it was.
+line 46 \s\s\s\s\s\s\s\sI wish I'd gotten to fight too~ (<- she loves it, really)
+line 47 Marisa: We're here.
+line 48 Reimu:  ......Wait.
+line 49 Reimu:  Where on earth ARE we?!
+line 50 Marisa: Well, y'know, um
+after 50
+  gaiji 9
+line 51 \s\s\s\s\s\s\s\sAnyway, the folks of a peaceful world are, for the most part, at peace.
+line 52 \s\s\s\s\s\s\s\sHmmm......
+line 53 \s\s\s\s\s\s\s\s---------------------------------------------
+line 54 \s\s\s\s\s\s\s\sGOOD END 3
+line 55 \s\s\s\s\s\s\s\sCongratulations!!
+line 56 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED101.TXT]
+line 0  \s\s\s\s\s\s\s\s...........
+line 1  \s\s\s\s\s\s\s\sThat was careless of me.
+line 2  \s\s\s\s\s\s\s\sWho knew she'd be that strong...
+line 3  \s\s\s\s\s\s\s\sHmmm.
+line 4  \s\s\s\s\s\s\s\sI should've trained a little more before going.
+line 5  \s\s\s\s\s\s\s\sOh well
+after 5
+  gaiji 6
+  text  \sI'll go pick on Reimu instead (<- the optimist)
+line 6  Reimu:  .......
+after 6
+  gaiji 5
+line 7  Reimu:  You, you know what? Because you went and did as you pleased, my shrine
+line 8  \s\s\s\s\s\s\s\sgot wrecked!
+after 8
+  gaiji 5
+line 9  Marisa: Ahahahahahaha
+after 9
+  gaiji 4
+line 10 Reimu:  Don't "ahaha" me!!
+line 11 Marisa: Same old, same old
+after 11
+  gaiji 6
+line 12 Reimu:  Shut up, shut up
+after 12
+  gaiji 9
+line 13 \s\s\s\s\s\s\s\s......................
+line 14 \s\s\s\s\s\s\s\sTime to study
+after 14
+  gaiji 4
+  text  \s(magic, that is)
+line 15 \s\s\s\s\s\s\s\s---------------------------------------------
+line 16 \s\s\s\s\s\s\s\sBAD END 3
+line 17 \s\s\s\s\s\s\s\sAim for a no-continue clear on Normal or higher!
+line 18 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED111.TXT]
+line 0  \s\s\s\s\s\s\s\s...........
+line 1  \s\s\s\s\s\s\s\sThat was careless of me.
+line 2  \s\s\s\s\s\s\s\sWho knew she'd be that strong...
+line 3  \s\s\s\s\s\s\s\sHmmm.
+line 4  \s\s\s\s\s\s\s\sI should've trained a little more before going.
+line 5  \s\s\s\s\s\s\s\sOh well
+after 5
+  gaiji 6
+  text  \sI'll go pick on Reimu instead (<- the optimist)
+line 6  Reimu:  .......
+after 6
+  gaiji 5
+line 7  Reimu:  You, you know what? Because you went and did as you pleased, my shrine
+line 8  \s\s\s\s\s\s\s\sgot wrecked!
+after 8
+  gaiji 5
+line 9  Marisa: Ahahahahahaha
+after 9
+  gaiji 4
+line 10 Reimu:  Don't "ahaha" me!!
+line 11 Marisa: Same old, same old
+after 11
+  gaiji 6
+line 12 Reimu:  Shut up, shut up
+after 12
+  gaiji 9
+line 13 \s\s\s\s\s\s\s\s......................
+line 14 \s\s\s\s\s\s\s\sTime to train
+after 14
+  gaiji 4
+  text  \s(in magic, that is)
+line 15 \s\s\s\s\s\s\s\s---------------------------------------------
+line 16 \s\s\s\s\s\s\s\sBAD END 4
+line 17 \s\s\s\s\s\s\s\sAim for a no-continue clear on Normal or higher!
+line 18 \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED110.TXT]
+line 0  \s\s\s\s\s\s\s\sAnd then........
+line 1  \s\s\s\s\s\s\s\sAhh, that was fun
+after 1
+  gaiji 6
+line 2  \s\s\s\s\s\s\s\sNothing feels better than cutting loose with magic~
+line 3  \s\s\s\s\s\s\s\sPhew
+after 3
+  gaiji 19
+line 4  \s\s\s\s\s\s\s\sBut what was this whole ruckus about, anyway...
+line 5  \s\s\s\s\s\s\s\sThose guys (the evil spirits), what did they come over here (to the human
+line 6  \s\s\s\s\s\s\s\sworld) for...
+line 7  \s\s\s\s\s\s\s\s...Could it be...
+line 8  \s\s\s\s\s\s\s\sThey were summoned by a shady ritual of shady people,
+line 9  \s\s\s\s\s\s\s\sor they came to spread some shady religion,
+line 10 \s\s\s\s\s\s\s\sor to drive humans crazy with some shady virus,
+line 11 \s\s\s\s\s\s\s\sor something shady, shady, um...
+line 12 \s\s\s\s\s\s\s\s(...But she was just bored...)
+line 13 \s\s\s\s\s\s\s\s.........
+line 14 \s\s\s\s\s\s\s\sAnyway, I'm bored again, so I'll drag Reimu along and go
+line 15 \s\s\s\s\s\s\s\shave some fun.
+line 16 Marisa: Yooo
+after 16
+  gaiji 19
+line 17 \s\s\s\s\s\s\s\sReimu, you home?
+line 18 \s\s\s\s\s\s\s\s......
+line 19 Marisa: Huh, nobody home~?
+line 20 \s\s\s\s\s\s\s\s......
+line 21 Marisa: Nobody home. I see~ Nobody home, huh.
+line 22 Marisa: Hmmm.
+line 23 Marisa: Guess I'll leave a bomb as a souvenir~
+after 23
+  gaiji 19
+line 24 Reimu:  Hey, hey, hold it
+after 24
+  gaiji 9
+line 25 Marisa: So you ARE here.
+line 26 Reimu:  I'm busy right now.
+line 27 Marisa: With what?
+line 28 Reimu:  Work, work (sweeping the shrine grounds and such).
+line 29 Marisa: Huh, work (exterminating evil spirits)...
+line 30 Marisa: ...
+after 30
+  gaiji 6
+line 31 Reimu:  ...What?
+line 32 Marisa: Want me to help you out?
+after 32
+  gaiji 6
+line 33 Reimu:  Eh?
+after 33
+  gaiji 6
+  text  \sWhy?
+line 34 Marisa: 'Cause it's fun~
+line 35 Reimu:  R-really? All right.
+line 36 \s\s\s\s\s\s\s\sThen go tidy up the archives
+after 36
+  gaiji 6
+line 37 Marisa: Huh?
+after 37
+  gaiji 9
+line 38 Marisa: Hmmm.
+line 39 Marisa: Oh well. I'm curious about the shrine's records anyway.
+line 40 Marisa: Maybe I'll pick up some divine hermit power while I'm at it.
+line 41 Marisa: Huh...
+line 42 Marisa: I see.
+line 43 \s\s\s\s\s\s\s\sSo that's how she can seal evil spirits away instead of destroying them...
+line 44 Reimu:  Marisaaa. Are you doing it properly?
+line 45 Marisa: Yup.
+line 46 \s\s\s\s\s\s\s\sAnyway, the folks of a peaceful world are, more or less, at peace.
+line 47 \s\s\s\s\s\s\s\sWell, y'know......
+line 48 \s\s\s\s\s\s\s\s---------------------------------------------
+line 49 \s\s\s\s\s\s\s\sGOOD END 4
+line 50 \s\s\s\s\s\s\s\sCongratulations!!
+line 51 \s\s\s\s\s\s\s\s---------------------------------------------
