@@ -155,7 +155,7 @@ def tl02() -> Image.Image:
     mask = text_mask(image.size, [("© " + SUBTITLE + "...", face, 18, 44)])
     paint(image, ring(mask), TL_MAROON)
     paint(image, mask, TL_ROSE)
-    title_words(image, (110, 135), (24, 235), (40, 335))
+    title_words(image, (110, 100), (24, 175), (40, 248))
     return image
 
 
