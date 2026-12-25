@@ -6,8 +6,9 @@
     th01_text.py check TRANSLATION GAME_DIR HEADER
         Reports missing, unknown and repeated keys, strings that change
         their conversions or outgrow their place on screen, text that is
-        not printable ASCII, and image edits on pictures the port does not
-        patch, malformed ones, missing or oversized PNGs.
+        not printable ASCII, a ~ (the font draws an overline), and image
+        edits on pictures the port does not patch, malformed ones, missing
+        or oversized PNGs.
 
 th01 keeps all its text in the executable, so the port's strings.h is the
 only text source; the pictures are the GRP files of the game directory.
@@ -143,6 +144,9 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             continue
         if not line.isascii():
             print(f"{where}: not printable ASCII")
+            problems += 1
+        if "~" in line:
+            print(f"{where}: ~ draws as an overline")
             problems += 1
         if section != "strings":
             words = line.split()
