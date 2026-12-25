@@ -166,10 +166,8 @@ def notes_section(settings: Json) -> list[str]:
     return lines
 
 
-def layout_section(stack: PatchStack, settings: Json) -> list[str]:
+def layout_section(settings: Json) -> list[str]:
     lines = ["[layout]"]
-    if stack.has(BASE_TSA):
-        lines.append("latin = yes")
     font = settings.get("font") if isinstance(settings, dict) else None
     if isinstance(font, str):
         lines.append(_entry("font", font))
@@ -261,7 +259,16 @@ def translation(game: Game, stack: PatchStack, source: str) -> str:
         stages_section(stack),
         music_section(game, stack),
         notes_section(settings),
-        layout_section(stack, settings),
+        layout_section(settings),
     ]
     blocks = ["\n".join(part) for part in parts if len(part) > 1]
     return "\n\n".join(blocks) + "\n" + "\n".join(script_sections(game, stack)) + "\n"
+
+
+def latin_translation(game: Game, stack: PatchStack, source: str) -> str | None:
+    """Returns the translation.txt of game in the patch latin, which lays
+    the text out for Latin letters as nmlgc/base_tsa's binhacks do, or None
+    when the stack has no base_tsa."""
+    if not stack.has(BASE_TSA):
+        return None
+    return f"# Imported from thpatch's {BASE_TSA} at {source}; do not edit.\ngame {game.id}\n\n[layout]\nlatin = yes\n"

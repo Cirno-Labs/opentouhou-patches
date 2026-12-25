@@ -72,13 +72,30 @@ def test_import_writes_the_patch(tmp_path: pathlib.Path) -> None:
     assert "[spells]\n0 = Sign A\n" in text
     assert "1.title = Theme One\n1.2 = No.1 Theme One\n1.3 = Line\n1.4 =\n" in text
     assert "reference_width = 1280\nreference_height = 960\nvalign = bottom" in text
-    assert "[layout]\nlatin = yes\nfont = Touhou Biolinum" in text
+    assert "[layout]\nfont = Touhou Biolinum" in text
+    assert "latin" not in text
     assert "[data/msg1.dat]\nline 0.10.0.0 Hi\ndelete 0.10.0.1\nline 0.10.0.2 \\sthere\nname 0.12.0.0 Name" in text
     assert "[data/end00.end]\ndelete 3.0" in text
     assert (out / "th07/data/ascii/ascii.png").read_text() == "high"
     assert not (out / "th07/data/st01.anm").exists()
+    assert not (out / "fonts").exists()
+    manifest = (out / "patch.ini").read_text()
+    assert "version = thpatch-abc1234\nlanguage = en\nneeds = latin\ngames = th07\n" in manifest
+    assert "credits = credits.txt" in manifest
+    assert "thpatch/lang_en" in (out / "credits.txt").read_text()
+
+
+def test_import_puts_nmlgc_files_in_latin(tmp_path: pathlib.Path) -> None:
+    repos = make_repos(tmp_path / "repos")
+    main([str(repos), str(tmp_path / "out"), "--source", "abc1234", "--game", "th07"])
+    out = tmp_path / "out/latin"
+    assert (out / "th07/translation.txt").read_text().endswith("[layout]\nlatin = yes\n")
+    assert (out / "th07/data/ascii/ascii.png").read_text() == "low"
     assert (out / "fonts/cirno.ttf").read_text() == "font"
-    assert "version = thpatch-abc1234" in (out / "patch.ini").read_text()
+    manifest = (out / "patch.ini").read_text()
+    assert "needs" not in manifest
+    assert "language" not in manifest
+    assert "games = th07\nfonts = fonts/cirno.ttf\ncredits = credits.txt\n" in manifest
 
 
 def test_music_rows_start_below_base_tsa(tmp_path: pathlib.Path) -> None:

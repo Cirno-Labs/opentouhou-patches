@@ -171,19 +171,3 @@ class PatchStack:
             for key, file in patch.game.items():
                 files.setdefault(key, []).append(file.winner())
         return files
-
-    def fonts(self) -> dict[str, pathlib.Path]:
-        """Returns the font files that the patches' patch.js "fonts" name,
-        by file name, the last patch's of a name."""
-        fonts: dict[str, pathlib.Path] = {}
-        for patch in self.patches:
-            listed = patch.patch_js.get("fonts")
-            if not isinstance(listed, dict):
-                continue
-            for name in listed:
-                file = patch.root.get(name.lower())
-                if file is None:
-                    log.warning("The patch %s has no font file %s", patch.id, name)
-                    continue
-                fonts[name.lower().rsplit("/", 1)[-1]] = file.winner()
-        return fonts
