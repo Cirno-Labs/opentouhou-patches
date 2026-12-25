@@ -2642,3 +2642,24 @@ image images/OP1.png
 
 [op/ms.pi]
 image images/MS.png
+
+[op/sl00.cdg]
+image images/SL00_NAME.png 5 24
+image images/SL00_TITLE.png 5 46
+image images/SL00_SHOT.png 5 90
+
+[op/sl01.cdg]
+image images/SL01_NAME.png 98 18
+image images/SL01_TITLE.png 118 47
+image images/SL01_SHOT.png 112 94
+
+[op/sl02.cdg]
+image images/SL02_NAME.png 136 15
+image images/SL02_TITLE.png 136 46
+image images/SL02_SHOT.png 108 85
+image images/SL02_SHOT_2.png 110 103
+
+[op/sl03.cdg]
+image images/SL03_NAME.png 1 27
+image images/SL03_TITLE.png 1 53
+image images/SL03_SHOT.png 1 91

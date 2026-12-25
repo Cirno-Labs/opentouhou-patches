@@ -3,11 +3,12 @@ Every pixel here is drawn by this script; nothing comes from the game.
 On a PI picture a transparent pixel keeps the original's; on a CDG
 sprite it clears the pixel.
 """
+import dataclasses
 import pathlib
 import random
 import sys
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "en_th05/th05/images"
 FONTS = pathlib.Path("/usr/share/fonts")
@@ -15,6 +16,7 @@ SERIF = FONTS / "liberation/LiberationSerif-Regular.ttf"
 SERIF_BOLD = FONTS / "liberation/LiberationSerif-Bold.ttf"
 SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"
 SANS_BOLD = FONTS / "TTF/DejaVuSans-Bold.ttf"
+LABEL = FONTS / "liberation/LiberationSans-Bold.ttf"
 
 # Colors of the palettes the pictures are drawn with; the port maps each
 # opaque pixel to the nearest color of the picture's palette anyway.
@@ -129,17 +131,127 @@ def ms() -> Image.Image:
     return image
 
 
+# The select screen's palette (op/slb1.pi), by index.
+SELECT = [
+    (80, 32, 80), (0, 0, 0), (112, 0, 112), (192, 80, 192), (0, 96, 0), (32, 160, 32),
+    (128, 0, 0), (240, 64, 64), (0, 0, 240), (160, 160, 240), (160, 160, 64), (240, 240, 80),
+    (224, 176, 160), (240, 224, 192), (224, 160, 176), (240, 240, 240),
+]
+
+
+@dataclasses.dataclass
+class Label:
+    """English lines over boxes of the portrait's background dither; the
+    first box is the PNG NAME, the others NAME_2, NAME_3..."""
+    boxes: list[tuple[int, int, int, int]]
+    lines: list[str]
+    x: int
+    align: str
+    top: int
+    size: int = 16
+    bold: bool = False
+
+
+@dataclasses.dataclass
+class Portrait:
+    """A select screen portrait: its two-color background dither, whose
+    share of the second color is a + b*x + c*y, and its lettering."""
+    colors: tuple[int, int]
+    density: tuple[float, float, float]
+    fill: dict[int, float]
+    outline: int | None
+    labels: dict[str, Label]
+
+
+PORTRAITS = {
+    "SL00": Portrait((5, 4), (-0.069, 0.00194, 0.00266), {15: 1.0}, None, {
+        "NAME": Label([(5, 24, 124, 46)], ["Reimu Hakurei"], 9, "left", 29),
+        "TITLE": Label([(5, 46, 124, 67)], ["Shrine Maiden"], 9, "left", 49),
+        "SHOT": Label([(5, 90, 120, 112)], ["Homing type"], 9, "left", 95),
+    }),
+    "SL01": Portrait((9, 8), (0.430, -0.0025, 0.00341),
+        {13: 0.6, 15: 0.3, 14: 0.05, 12: 0.05}, None, {
+        "NAME": Label([(98, 18, 224, 40)], ["Marisa Kirisame"], 222, "right", 23, bold=True),
+        "TITLE": Label([(118, 47, 224, 69)], ["Magician"], 222, "right", 52, bold=True),
+        "SHOT": Label([(112, 94, 224, 131)], ["Forward-focus", "type"], 222, "right", 98, bold=True),
+    }),
+    "SL02": Portrait((11, 10), (0.948, -0.00243, -0.00327),
+        {13: 0.55, 15: 0.3, 12: 0.15}, 8, {
+        "NAME": Label([(136, 15, 220, 39)], ["Mima"], 177, "center", 20),
+        "TITLE": Label([(136, 46, 220, 70)], ["Evil Spirit"], 177, "center", 51),
+        "SHOT": Label([(108, 85, 224, 103), (110, 103, 224, 107)], ["Rapid-fire type"], 222, "right", 90),
+    }),
+    "SL03": Portrait((15, 14), (0.379, 0.00204, -0.00285),
+        {13: 0.55, 15: 0.3, 12: 0.15}, 7, {
+        "NAME": Label([(1, 27, 112, 50)], ["Yuuka Kazami"], 2, "left", 32),
+        "TITLE": Label([(1, 53, 106, 76)], ["Youkai"], 49, "center", 58),
+        "SHOT": Label([(1, 91, 106, 130)], ["Wide-range", "type"], 3, "left", 95),
+    }),
+}
+
+
+def label(portrait: Portrait, name: str, spec: Label) -> dict[str, Image.Image]:
+    x0 = min(box[0] for box in spec.boxes)
+    y0 = min(box[1] for box in spec.boxes)
+    x1 = max(box[2] for box in spec.boxes)
+    y1 = max(box[3] for box in spec.boxes)
+    rng = random.Random(name)
+    image = Image.new("RGBA", (x1 - x0, y1 - y0))
+    a, b, c = portrait.density
+    for y in range(y0, y1):
+        for x in range(x0, x1):
+            color = portrait.colors[rng.random() < a + b * x + c * y]
+            image.putpixel((x - x0, y - y0), SELECT[color] + (255,))
+    face = font(LABEL, spec.size)
+    mask = Image.new("1", image.size)
+    pen = ImageDraw.Draw(mask)
+    pen.fontmode = "1"
+    for row, text in enumerate(spec.lines):
+        width = pen.textlength(text, font=face)
+        left = {"left": spec.x, "right": spec.x - width, "center": spec.x - width / 2}[spec.align]
+        # The cap height starts 3 pixels below the pen at these sizes.
+        top = spec.top + row * 17 - 3
+        for dx in range(1 + spec.bold):
+            pen.text((round(left) - x0 - dx, top - y0), text, font=face, fill=1)
+    if portrait.outline is not None:
+        ring = mask.filter(ImageFilter.MaxFilter(3))
+        image.paste(SELECT[portrait.outline] + (255,), mask=ring)
+    colors = list(portrait.fill)
+    weights = list(portrait.fill.values())
+    for y in range(image.height):
+        for x in range(image.width):
+            if mask.getpixel((x, y)):
+                color = rng.choices(colors, weights)[0]
+                image.putpixel((x, y), SELECT[color] + (255,))
+    names = [name] + [f"{name}_{n}" for n in range(2, len(spec.boxes) + 1)]
+    return {
+        part: image.crop((bx0 - x0, by0 - y0, bx1 - x0, by1 - y0))
+        for part, (bx0, by0, bx1, by1) in zip(names, spec.boxes)
+    }
+
+
+def portrait_labels() -> dict[str, Image.Image]:
+    images = {}
+    for stem, portrait in PORTRAITS.items():
+        for name, spec in portrait.labels.items():
+            images |= label(portrait, f"{stem}_{name}", spec)
+    return images
+
+
+# Groups of PNGs, by the name given on the command line.
 PICTURES = {
-    "OP1": op1,
-    "MS": ms,
+    "OP1": lambda: {"OP1": op1()},
+    "MS": lambda: {"MS": ms()},
+    "SL": portrait_labels,
 }
 
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    for name in sys.argv[1:] or PICTURES:
-        PICTURES[name]().save(OUT / f"{name}.png")
-        print(name)
+    for group in sys.argv[1:] or PICTURES:
+        for name, image in PICTURES[group]().items():
+            image.save(OUT / f"{name}.png")
+            print(name)
 
 
 if __name__ == "__main__":
