@@ -498,7 +498,7 @@ def moon_sky(box: tuple[int, int, int, int], seed: str) -> Image.Image:
 
 
 def ending_patches() -> dict[str, Image.Image]:
-    """The handwritten lines of ED02-04, in both palettes."""
+    """The handwritten lines of ED02-04, and of EXED03-04 in sepia."""
     patches = {}
     note = training_note("ED02")
     ground = torii_ground((40, 152, 300, 194), "ED02B")
@@ -517,6 +517,8 @@ def ending_patches() -> dict[str, Image.Image]:
     images = {}
     for name, indices in patches.items():
         for prefix, palette, remap in [("", ENDING, {}), ("EX", EXENDING, SEPIA)]:
+            if prefix and name.startswith("ED02"):
+                continue  # the all-cast roll shows no EXED02
             image = indices.point(lambda i: remap.get(i, i)).convert("P")
             image.putpalette([c for rgb in palette for c in rgb])
             images[prefix + name] = image.convert("RGB")

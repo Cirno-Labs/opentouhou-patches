@@ -2742,10 +2742,6 @@ image images/ED03.png 40 346
 [op/ed04.pi]
 image images/ED04.png 416 314
 
-[op/exed02.pi]
-image images/EXED02.png 322 21
-image images/EXED02_2.png 40 352
-
 [op/exed03.pi]
 image images/EXED03.png 40 346
 

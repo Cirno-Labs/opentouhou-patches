@@ -438,13 +438,14 @@ def same_conversions(text: str, default: str) -> bool:
     return ours == theirs
 
 
-# The pictures with Japanese lettering that `image` edits redraw.
+# The pictures with Japanese lettering that `image` edits redraw. The
+# all-cast roll never shows EXED02, so an edit of it would be dead.
 PICTURES = {
     "op/op1.pi", "op/ms.pi", "main/eye.cdg", "zun.com",
     *(f"op/sl{n:02}.cdg" for n in range(5)),
     *(f"op/stf{n:02}.cdg" for n in (0, 4, 7, 8)),
     *(f"op/{kind}{n:02}.pi" for kind in ("ed", "exed") for n in range(1, 17)),
-}
+} - {"op/exed02.pi"}
 
 
 def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -> int:
