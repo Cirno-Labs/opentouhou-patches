@@ -191,9 +191,9 @@ line 10.0 Reimu: Obviously I mean you.
 line 11.0 ??: Ooh, you figured it out.
 line 11.1 \s\s\s\sSure, I'm not human.
 line 11.2 \s\s\s\sBut still...
-line 12.0 Reimu: A shrine maiden who
-line 12.1 \s\s\s\s\s\s\sspares youkai is no
-line 12.2 \s\s\s\s\s\s\sshrine maiden. Ready?!
+line 12.0 Reimu: No shrine maiden ever
+line 12.1 \s\s\s\s\s\s\sspares a youkai.
+line 12.2 \s\s\s\s\s\s\sPrepare yourself!!
 line 13.0 ??: Ahaha, don't underestimate
 line 13.1 \s\s\s\sme just 'cause I'm the\n\s\s\s\sStage 1 boss!
 line 14.0 ??: I'll go pew-pew-pew and
@@ -253,8 +253,8 @@ after 6.0
 line 7.0  Elly: What a day this is.
 line 7.1  \s\s\s\s\s\sHumans hardly ever come
 line 7.2  \s\s\s\s\s\shere, and yet...
-line 8.0  Elly: you're the second one.
-line 8.1  \s\s\s\s\s\sJust today.
+line 8.0  Elly: You're the second one.
+line 8.1  \s\s\s\s\s\sToday alone.
 line 9.0  Reimu: Huh?! Who was\n\s\s\s\s\s\s\sthe first?
 line 10.0 Elly: Some magician.
 line 11.0 Reimu: That's Marisa...\n\s\s\s\s\s\s\shas to be.
@@ -315,9 +315,9 @@ line 2.0  Reimu: Is it you?\n\s\s\s\s\s\s\sThe one behind
 line 2.1  \s\s\s\s\s\s\sall this trouble...
 line 3.0  ??: Ugh, so noisy...
 line 3.1  \s\s\s\sWho is it...
-line 4.0  Reimu: I'm the shrine maiden!
-line 4.1  \s\s\s\s\s\s\sI'm here to seal you
-line 4.2  \s\s\s\s\s\s\saway, mansion and all.
+line 4.0  Reimu: I'm Reimu, the shrine
+line 4.1  \s\s\s\s\s\s\smaiden, here to seal
+line 4.2  \s\s\s\s\s\s\syou, mansion and all!
 line 5.0  Reimu: You're the root of all
 line 5.1  \s\s\s\s\s\s\sthis, aren't you?
 line 6.0  ??: Hey, don't treat people
@@ -347,8 +347,8 @@ line 17.0 Yuuka: Don't underestimate\n\s\s\s\s\s\s\sme just because
 line 17.1 \s\s\s\s\s\s\sI just woke up.
 after 17.1
   gaiji 6
-line 18.0 Yuuka: Not if you want to live
-line 18.1 \s\s\s\s\s\s\sa little longer!!
+line 18.0 Yuuka: That is, if you want
+line 18.1 \s\s\s\s\s\s\sto live a bit longer!!
 line 19.0 Reimu: Of course. No mercy.
 after 19.0
   gaiji 6
@@ -388,10 +388,10 @@ after 6.1
 line 7.0  Reimu: Whaaat?!
 line 8.0  Yuuka: ...is what
 line 9.0  Reimu: Is what?
-line 10.0 Yuuka: I'd love to happen
+line 10.0 Yuuka: I wish would happen
 after 10.0
   gaiji 6
-line 10.1 \s\s\s\s\s\s\sis all.
+line 10.1 \s\s\s\s\s\s\sJust a thought.
 line 11.0 Reimu: Hey!!
 line 12.0 Yuuka: Jokes aside...
 line 13.0 Yuuka: You did well\n\s\s\s\s\s\s\sto make it here.
@@ -1088,10 +1088,10 @@ line 61 Marisa: ...No, wait!!
 line 62 \s\s\s\s\s\s\s\sAaah...
 line 63 \s\s\s\s\s\s\s\s(CRASH)
 line 64 Marisa: Ahh. ......
-line 65 Marisa: ...Oh well, whatever
+line 65 Marisa: ...Oh well, it's fine
 after 65
   gaiji 9
-line 66 \s\s\s\s\s\s\s\s(Not whatever, not whatever.)
+line 66 \s\s\s\s\s\s\s\s(It's NOT fine, it's NOT fine.)
 line 67 Marisa: Oh my, look, a bluebird of happiness over there
 after 67
   gaiji 9
@@ -1171,7 +1171,7 @@ line 8  \s\s\s\s\s\s\s\sCalled up by a shady ritual of shady people,
 line 9  \s\s\s\s\s\s\s\sor they came to spread some shady religion,
 line 10 \s\s\s\s\s\s\s\sor to drive humans crazy with some shady virus,
 line 11 \s\s\s\s\s\s\s\sor something shady, shady, um...
-line 12 \s\s\s\s\s\s\s\s(...But she was just bored...)
+line 12 \s\s\s\s\s\s\s\s(...They were just bored, though...)
 line 13 \s\s\s\s\s\s\s\s.........
 line 14 \s\s\s\s\s\s\s\sAnyway, I'm bored again, so I'll drag Reimu out
 line 15 \s\s\s\s\s\s\s\sto have some fun.
@@ -1255,8 +1255,8 @@ after 5
 line 6  Reimu:  .......
 after 6
   gaiji 5
-line 7  Reimu:  You, you know what? You did as you pleased, so my
-line 8  \s\s\s\s\s\s\s\sshrine got wrecked!
+line 7  Reimu:  You! You went and did whatever you liked, and now
+line 8  \s\s\s\s\s\s\s\smy shrine's been wrecked!
 after 8
   gaiji 5
 line 9  Marisa: Ahahahahahaha
@@ -1292,8 +1292,8 @@ after 5
 line 6  Reimu:  .......
 after 6
   gaiji 5
-line 7  Reimu:  You, you know what? You did as you pleased, so my
-line 8  \s\s\s\s\s\s\s\sshrine got wrecked!
+line 7  Reimu:  You! You went and did whatever you liked, and now
+line 8  \s\s\s\s\s\s\s\smy shrine's been wrecked!
 after 8
   gaiji 5
 line 9  Marisa: Ahahahahahaha
@@ -1333,7 +1333,7 @@ line 8  \s\s\s\s\s\s\s\sCalled up by a shady ritual of shady people,
 line 9  \s\s\s\s\s\s\s\sor they came to spread some shady religion,
 line 10 \s\s\s\s\s\s\s\sor to drive humans crazy with some shady virus,
 line 11 \s\s\s\s\s\s\s\sor something shady, shady, um...
-line 12 \s\s\s\s\s\s\s\s(...But she was just bored...)
+line 12 \s\s\s\s\s\s\s\s(...They were just bored, though...)
 line 13 \s\s\s\s\s\s\s\s.........
 line 14 \s\s\s\s\s\s\s\sAnyway, I'm bored again, so I'll drag Reimu out
 line 15 \s\s\s\s\s\s\s\sto have some fun.
@@ -1378,7 +1378,7 @@ after 37
   gaiji 9
 line 38 Marisa: Hmmm.
 line 39 Marisa: Oh well. I'm curious about the shrine's records.
-line 40 Marisa: I might pick up some divine hermit power, too.
+line 40 Marisa: I might pick up some Taoist power, too.
 line 41 Marisa: Huh...
 line 42 Marisa: I see.
 line 43 \s\s\s\s\s\s\s\sSo she seals spirits instead of destroying them...
@@ -1478,7 +1478,7 @@ line 8.5   \swho-knows-what (^^;
 line 8.6   \sStill, I think it has a slightly
 line 8.7   \sdifferent mood from the others...
 line 8.8   \s(Or maybe it's the same (^^;;;)
-line 9.0   No.10 <Capriccio>
+line 9.0   No.10 <Maiden's Capriccio>
 line 9.2   \sReimu's theme
 line 9.3   \sHmm. I actually rather like it.
 line 9.4   \sThe biggest problem: no one would
@@ -1515,7 +1515,7 @@ line 13.0  No.14 <Dream Land>
 line 13.2  \sFinal stage theme
 line 13.3  \sThis one's short (^^;
 line 13.4  \sIt came out a little wistful (^^;;;
-line 13.5  \sWell, I think it works anyway.
+line 13.5  \sStill, it works in its own way.
 line 13.6  \sWell, y'know. Ugh.
 delete 13.7
 line 14.0  No.15 <Inanimate Dream>
