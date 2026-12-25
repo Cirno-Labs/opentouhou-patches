@@ -116,4 +116,6 @@ draw the lettering and the background under it ourselves.
   youkai, shrine maiden, magician.
 - Write a wave dash as the full-width ～, never ~: the PC-98
   half-width font draws 0x7E as an overline. th01's menus take ASCII
-  only.
+  only. th02 types its dialogue, endings and music comments two bytes
+  at a time, so a ～ there must start at an even byte; the check says
+  where it doesn't.

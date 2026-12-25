@@ -224,9 +224,17 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         used.setdefault(section, set()).add(words[1])
         if words[0] == "line":
             value = unescape(line.split(None, 2)[2] if len(words) > 2 else "")
-            if len(value) > width(section):
-                print(f"{where}: {len(value)} characters, past {width(section)}")
+            encoded = value.encode("cp932")
+            if len(encoded) > width(section):
+                print(f"{where}: {len(encoded)} bytes, past {width(section)}")
                 problems += 1
+            offset = 0
+            for char in value:
+                size = len(char.encode("cp932"))
+                if size == 2 and offset % 2:
+                    print(f"{where}: {char} at odd byte {offset}; the text runs in 2-byte steps")
+                    problems += 1
+                offset += size
     for key in strings:
         if key not in seen_strings:
             print(f"missing string {key}")
