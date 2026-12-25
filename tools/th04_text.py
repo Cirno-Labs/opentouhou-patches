@@ -329,9 +329,6 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         where = f"{translation.name}:{number}"
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
-            if section != "strings" and section not in keys:
-                print(f"{where}: unknown section [{section}]")
-                problems += 1
             continue
         if line[0] in " \t" or line.split()[0] in ("game", "language"):
             continue
@@ -350,6 +347,15 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             seen_strings.add(key)
             continue
         words = line.split()
+        if words[0] == "image":
+            if len(words) not in (2, 4) or not (translation.parent / words[1]).is_file():
+                print(f"{where}: no picture {words[1:2]}")
+                problems += 1
+            continue
+        if section not in keys:
+            print(f"{where}: [{section}] takes only images")
+            problems += 1
+            continue
         if section in keys and words[0] in ("line", "delete", "before", "after"):
             if len(words) < 2 or words[1] not in keys[section]:
                 print(f"{where}: [{section}] has no key {words[1:2]}")
