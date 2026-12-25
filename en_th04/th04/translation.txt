@@ -1451,11 +1451,10 @@ line 5.0   No.6 <Scarlet Phoneme>
 line 5.2   \sKurumi's theme
 line 5.3   \sBoss themes are basically short.
 line 5.4   \sEven long ones might not get heard
-line 5.5   \sto the end (or is it just easier?
-line 5.6   \s(^^;
-line 5.7   \sI aimed for a tune that evokes a
-line 5.8   \sWestern devil as much as I could..?
-line 5.9   \sWell, it turned out nice (^^
+line 5.5   \sto the end (easier that way? (^^;
+line 5.6   \sI aimed for a tune that evokes a
+line 5.7   \sWestern devil as much as I could..?
+line 5.8   \sWell, it turned out nice (^^
 line 6.0   No.7 <Bad Apple!!>
 line 6.2   \sStage 3 theme
 line 6.3   \sThis one sounds like my old tunes.

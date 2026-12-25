@@ -23,6 +23,9 @@ SHOTS = 2
 MUSIC_TRACKS = 22
 MUSIC_LINES = 20
 MUSIC_LINE_SIZE = 40
+# The bytes of a music room line the original keeps: comments start at
+# x 320, so 40 half-width columns reach the right edge.
+MUSIC_LINE_WIDTH = 38
 VERDICT_ENTRIES = 26
 VERDICT_SIZE = 30
 
@@ -361,6 +364,12 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 print(f"{where}: [{section}] has no key {words[1:2]}")
                 problems += 1
             used.setdefault(section, set()).add(words[1])
+            if section == "op/_music.txt" and words[0] != "delete":
+                text = line.split(None, 2)[2] if len(words) > 2 else ""
+                width = len(text.replace("\\s", " ").encode("cp932", "replace"))
+                if width > MUSIC_LINE_WIDTH:
+                    print(f"{where}: music line {words[1]} is {width} bytes, over {MUSIC_LINE_WIDTH}")
+                    problems += 1
         elif section in keys:
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
