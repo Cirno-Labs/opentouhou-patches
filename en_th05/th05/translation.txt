@@ -2634,3 +2634,11 @@ line 31  Goal: Bomb to survive
 line 32  Goal: Collect point items
 line 33  Goal: Miss less
 line 34  Goal: Save your bombs
+
+
+# Pictures: drawn by tools/th05_images.py, nothing taken from the game.
+[op/op1.pi]
+image images/OP1.png
+
+[op/ms.pi]
+image images/MS.png

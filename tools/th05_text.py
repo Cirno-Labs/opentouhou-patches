@@ -312,6 +312,15 @@ def conversions(text: str) -> list[str]:
     return re.findall(r"%[-+ #0]*\d*(?:\.\d+)?[hlLzjt]*[diouxXeEfgGcspn%]", text)
 
 
+# The pictures with Japanese lettering that `image` edits redraw.
+PICTURES = {
+    "op/op1.pi", "op/ms.pi", "main/eye.cdg", "zun.com",
+    *(f"op/sl{n:02}.cdg" for n in range(5)),
+    *(f"op/stf{n:02}.cdg" for n in (0, 4, 7, 8)),
+    *(f"op/{kind}{n:02}.pi" for kind in ("ed", "exed") for n in range(1, 17)),
+}
+
+
 def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -> int:
     units = all_units(game)
     keys = {path.lower(): {key for key, _ in found} for path, found in units.items()}
@@ -331,7 +340,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         where = f"{translation.name}:{number}"
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
-            if section != "strings" and section not in keys:
+            if section != "strings" and section not in keys and section not in PICTURES:
                 print(f"{where}: unknown section [{section}]")
                 problems += 1
             continue
@@ -352,6 +361,14 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             seen_strings.add(key)
             continue
         words = line.split()
+        if section in PICTURES:
+            if words[0] != "image" or len(words) not in (2, 4):
+                print(f"{where}: not an image edit: {line.strip()}")
+                problems += 1
+            elif not (translation.parent / words[1]).is_file():
+                print(f"{where}: no image {words[1]}")
+                problems += 1
+            continue
         if section in keys and words[0] in ("line", "delete", "before", "after"):
             if len(words) < 2 or words[1] not in keys[section]:
                 print(f"{where}: [{section}] has no key {words[1:2]}")
