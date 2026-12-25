@@ -172,12 +172,11 @@ LOGO_FRAMES = [
 
 def logo_masks() -> tuple[Image.Image, Image.Image]:
     """The title's mask and the subtitle's, kept apart so that the
-    subtitle stays clear of the title's speckled edge."""
+    subtitle stays clear of the title's speckled edge. The title is one
+    row in the lower half, where the original's kanji sit: the winner's
+    third line of text runs across the top of the box."""
     size = (256, 72)
-    title = text_mask(size, [
-        ("Touhou", font(SERIF_BOLD_ITALIC, 26), 4, 22),
-        ("Yumejikuu", font(SERIF_BOLD_ITALIC, 44), 46, 52),
-    ])
+    title = text_mask(size, [(TITLE, font(SERIF_BOLD_ITALIC, 30), 4, 52)])
     subtitle = text_mask(size, [(SUBTITLE, font(SERIF_ITALIC, 11), 84, 68)])
     return title, subtitle
 
@@ -195,7 +194,7 @@ def logo_frame(front: list[Color], shadow: Color, edge: list[Color], glint: Colo
             for x in range(title.size[0]):
                 if inside[x, y] and rng.random() < 0.5:
                     pixels[x, y] = rng.choice(edge) + (255,)
-    banded(image, title, front, 4, 54)
+    banded(image, title, front, 30, 54)
     paint(image, subtitle, front[-1])
     if glint:
         pixels, inside = image.load(), title.load()
