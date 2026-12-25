@@ -6,8 +6,9 @@
         (src/th05/assets/translator/apply.h). OUT_DIR holds the game's own
         text: keep it out of git.
     th05_text.py check TRANSLATION GAME_DIR STRINGS_H
-        Reports sections and keys the port lacks, missing keys, and strings
-        whose printf conversions differ from the defaults in STRINGS_H.
+        Reports sections and keys the port lacks, missing keys, strings
+        whose printf conversions differ from the defaults in STRINGS_H, and
+        dialogue rows wider than a box or boxes with too many rows.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -24,6 +25,12 @@ ENDINGS = 3
 MUSIC_TRACKS = (14, 18, 24, 28, 23)
 MUSIC_LINES = 10
 MUSIC_LINE_SIZE = 40
+# The columns of a dialogue row: a box clears 30 half-width columns, from
+# the text's left edge to the portrait on its side, and the original's
+# rows fill them. Wider rows run into the HUD and stay there. A box
+# holds 3 rows.
+DIALOGUE_LINE_WIDTH = 30
+DIALOGUE_BOX_ROWS = 3
 VERDICT_ENTRIES = 35
 VERDICT_SIZE = 30
 
@@ -308,6 +315,13 @@ def read_strings(header: pathlib.Path) -> dict[str, str]:
     }
 
 
+def dialogue_widths(text: str) -> list[int]:
+    """The columns of each row of a dialogue unit's text, in escapes."""
+    escapes = {"s": " ", "t": " ", "n": "\n", "#": "#", "\\": "\\"}
+    plain = re.sub(r"\\(.)", lambda m: escapes.get(m.group(1), ""), text)
+    return [len(row.encode("cp932", "replace")) for row in plain.split("\n")]
+
+
 def conversions(text: str) -> list[str]:
     return re.findall(r"%[-+ #0]*\d*(?:\.\d+)?[hlLzjt]*[diouxXeEfgGcspn%]", text)
 
@@ -333,6 +347,8 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     seen_strings: set[str] = set()
     used: dict[str, set[str]] = {}
     section = None
+    rows: dict[tuple[str, str], tuple[str, str]] = {}
+    row_key = None
     for number, raw in enumerate(translation.read_text(encoding="utf-8").splitlines(), 1):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
@@ -343,8 +359,20 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             if section != "strings" and section not in keys and section not in PICTURES:
                 print(f"{where}: unknown section [{section}]")
                 problems += 1
+            row_key = None
             continue
-        if line[0] in " \t" or line.split()[0] in ("game", "language"):
+        if line[0] in " \t":
+            if row_key is not None:
+                command, _, text = line.strip().partition(" ")
+                where_row, row = rows[row_key]
+                if command == "gaiji":
+                    row += "  "  # a gaiji takes two columns
+                elif command == "text":
+                    row += text.strip()
+                rows[row_key] = (where_row, row)
+            continue
+        row_key = None
+        if line.split()[0] in ("game", "language"):
             continue
         if section == "strings":
             key, _, text = line.partition("=")
@@ -374,9 +402,33 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 print(f"{where}: [{section}] has no key {words[1:2]}")
                 problems += 1
             used.setdefault(section, set()).add(words[1])
+            if section.startswith("main/_dm") and words[0] != "delete" and len(words) > 1:
+                row_key = (section, words[1])
+                where_row, row = rows.get(row_key, (where, ""))
+                if words[0] == "line" and len(words) > 2:
+                    row += line.split(None, 2)[2]
+                rows[row_key] = (where_row, row)
         elif section in keys:
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
+    for (_, key), (where, row) in rows.items():
+        width = max(dialogue_widths(row))
+        if width > DIALOGUE_LINE_WIDTH:
+            print(f"{where}: dialogue row {key} is {width} columns, over {DIALOGUE_LINE_WIDTH}")
+            problems += 1
+    boxes: dict[tuple[str, str], list[tuple[int, int, str]]] = {}
+    for (section, key), (where, row) in rows.items():
+        box, _, number = key.rpartition(".")
+        breaks = len(dialogue_widths(row)) - 1
+        boxes.setdefault((section, box), []).append((int(number), breaks, where))
+    for (_, box), box_rows in boxes.items():
+        pushed = 0
+        for number, breaks, where in sorted(box_rows):
+            last = number + pushed + breaks
+            if last >= DIALOGUE_BOX_ROWS:
+                print(f"{where}: dialogue box {box} takes {last + 1} rows, over {DIALOGUE_BOX_ROWS}")
+                problems += 1
+            pushed += breaks
     for key in strings:
         if key not in seen_strings:
             print(f"missing string {key}")

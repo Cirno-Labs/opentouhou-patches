@@ -312,7 +312,7 @@ after 0.16.1
   gaiji 9
 line 0.17.0  Reimu: Well, can't argue with\n\s\s\s\s\s\s\sthat.
 line 1.0.0   Marisa: I've always wanted to
-line 1.0.1   \s\s\s\s\s\s\s\ssee Makai just once～
+line 1.0.1   \s\s\s\s\s\s\s\ssee Makai once～
 after 1.0.1
   gaiji 6
 line 1.1.0   Marisa: So, how do I get
@@ -723,7 +723,7 @@ line 3.2.0   Yuki: Nice to meet you, guest
 line 3.2.1   \s\s\s\s\s\sfrom another world.
 after 3.2.1
   gaiji 6
-line 3.3.0   Yuuka: Are you really strong～?
+line 3.3.0   Yuuka: So, are you strong～?
 line 3.4.0   ??: ...
 line 3.5.0   Mai: ......?
 line 3.6.0   Yuki: We'll be your
@@ -1157,8 +1157,8 @@ line 0.11.0  Reimu: Like I told you～ You
 line 0.11.1  \s\s\s\s\s\s\scan't beat me.
 after 0.11.1
   gaiji 6
-line 0.12.0  Alice: Ugh～ I'm never fighting
-line 0.12.1  \s\s\s\s\s\s\syou again.
+line 0.12.0  Alice: Ugh～ I'm never
+line 0.12.1  \s\s\s\s\s\s\sfighting you again.
 after 0.12.1
   gaiji 9
 line 1.0.0   Alice: So you've finally come.
@@ -1180,7 +1180,7 @@ line 1.11.0  Marisa: Guess I really
 line 1.11.1  \s\s\s\s\s\s\s\scouldn't master that\n\s\s\s\s\s\s\s\smagic.
 after 1.11.1
   gaiji 9
-line 1.12.0  Alice: Why can't I beat you～
+line 1.12.0  Alice: Why can't I win～
 after 1.12.0
   gaiji 9
 line 2.0.0   Alice: So you've finally come.
@@ -1326,7 +1326,7 @@ line 1.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
 line 1.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
 line 1.4.0   Marisa: Don't keep me waiting
 line 1.4.1   \s\s\s\s\s\s\s\sso much.
-line 1.5.0   Yuki: Why are you so strong～
+line 1.5.0   Yuki: Why're you so strong～
 after 1.5.0
   gaiji 9
 delete 1.5.1
