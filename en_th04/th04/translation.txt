@@ -153,3 +153,690 @@ VERDICT_PERCENT                = %
 VERDICT_UNKNOWN_SCORE          = ?????? pts
 VERDICT_UNKNOWN_SKILL          = No verdict: too much slowdown
 NAME_ENTRY_SLOW_NOTICE         = Scores aren't recorded when playing in slow mode
+
+[main/_DM00.TXT]
+line 0.0  Reimu: I know you're there.
+line 0.1  \s\s\s\s\s\s\sMiss Not-Quite-Human?
+line 0.2  \s\s\s\s\s\s\sCome on out now.
+line 1.0  Reimu: ...Huh?
+line 1.1  \s\s\s\s\s\s\sDid I guess wrong?
+line 2.0  Reimu: Yeah, shooting in the dark
+line 2.1  \s\s\s\s\s\s\sdoesn't really work.
+after 2.1
+  gaiji 9
+line 2.2  \s\s\s\s\s\s\sOn to the next one~
+line 3.0  ??: Yoo-hoo~
+after 3.0
+  gaiji 3
+line 3.1  \s\s\s\sShooting in the dark for what,
+line 3.2  \s\s\s\sexactly?
+line 4.0  Reimu: Ah, there you are! A youkai!
+after 4.0
+  gaiji 6
+line 5.0  ??: Who're you calling a youkai?
+after 5.0
+  gaiji 5
+line 6.0  Reimu: I'm out hunting youkai right now.
+line 7.0  ??: And then?
+line 8.0  Reimu: Extermination.
+line 9.0  ??: Hmm, well, good luck with that~
+after 9.0
+  gaiji 9
+line 9.1  \s\s\s\sAnyway, I'll be on my way
+line 9.2  \s\s\s\snow.
+after 9.2
+  gaiji 9
+  gaiji 9
+line 10.0 Reimu: Obviously I mean you.
+line 11.0 ??: Ooh, you figured it out.
+line 11.1 \s\s\s\sSure, I'm not human.
+line 11.2 \s\s\s\sBut still...
+line 12.0 Reimu: A shrine maiden who doesn't
+line 12.1 \s\s\s\s\s\s\sexterminate youkai is no
+line 12.2 \s\s\s\s\s\s\sshrine maiden. Brace yourself!!
+line 13.0 ??: Ahaha, don't go underestimating
+line 13.1 \s\s\s\sme just 'cause I'm the Stage 1 boss!
+line 14.0 ??: I'll go pew-pew-pew and
+line 14.1 \s\s\s\syou'll go poof!
+line 16.0 Reimu: Okaaay
+after 16.0
+  gaiji 6
+  text  \sSealing time.
+line 17.0 ??: I don't wanna die yet~
+after 17.0
+  gaiji 4
+line 18.0 Reimu: Oh well, give it up.
+line 18.1 \s\s\s\s\s\s\sThis was your destiny.
+
+[main/_DM01.TXT]
+line 0.0  Reimu: Oh, it's you.
+line 0.1  \s\s\s\s\s\s\sFrom earlier...
+line 1.0  ??: Nice to meet you.
+line 1.1  \s\s\s\sI'm Kurumi.
+line 1.2  \s\s\s\sI guard this lake.
+line 2.0  Kurumi: I take down every last
+line 2.1  \s\s\s\s\s\s\s\spest who comes here.
+after 2.1
+  gaiji 6
+line 3.0  Reimu: Well, that's clear enough.
+after 3.0
+  gaiji 4
+line 4.0  Reimu: But didn't we just fight
+line 4.1  \s\s\s\s\s\s\sa minute ago?
+line 5.0  Kurumi: Thaaat was just me
+line 5.1  \s\s\s\s\s\s\s\schecking you out.
+after 5.1
+  gaiji 9
+line 6.0  Kurumi: Anyway, anyone who tries
+line 6.1  \s\s\s\s\s\s\s\sto get past here, shrine maiden
+line 6.2  \s\s\s\s\s\s\s\sor not, gets no mercy!!
+line 7.0  Reimu: Yeah, yeah, got it.
+after 7.0
+  gaiji 4
+line 9.0  Reimu: Run along home now, you too.
+line 10.0 Kurumi: How did I lose?!
+line 11.0 Reimu: It's a shrine maiden's job.
+
+[main/_DM02.TXT]
+line 0.0  Reimu: What is this place...?
+line 1.0  ??: This is the entrance to the
+line 1.1  \s\s\s\smansion on the border between
+line 1.2  \s\s\s\sthe dream world and reality...
+line 2.0  ??: I'm Elly, and I keep watch
+line 2.1  \s\s\s\sover this place.
+line 3.0  Reimu: And?
+line 4.0  Elly: Yes?
+line 5.0  Reimu: We're fighting, aren't we?
+line 6.0  Elly: W-well, yes, but...
+after 6.0
+  gaiji 9
+line 7.0  Elly: What a day this is.
+line 7.1  \s\s\s\s\s\sHumans hardly ever come
+line 7.2  \s\s\s\s\s\shere, and yet...
+line 8.0  Elly: you're the second one.
+line 8.1  \s\s\s\s\s\sJust today.
+line 9.0  Reimu: Huh?! Who was the first?
+line 10.0 Elly: Some magician.
+line 11.0 Reimu: That's Marisa... has to be.
+line 12.0 Reimu: So? What happened to her?
+line 13.0 Elly: Well, um, you see.
+line 14.0 Reimu: She got inside, didn't she...
+line 15.0 Elly: I couldn't help it!
+after 15.0
+  gaiji 9
+line 15.1 \s\s\s\s\s\sI couldn't help it!
+after 15.1
+  gaiji 9
+line 16.0 Elly: It's been ages since I've
+line 16.1 \s\s\s\s\s\shad a real fight!
+after 16.1
+  gaiji 9
+line 18.0 Elly: A-anyway.
+line 18.1 \s\s\s\s\s\sI can't lose to you!!
+line 20.0 Elly: This time I'm serious!!
+line 22.0 Elly: I'm a wreck, body and soul...
+line 23.0 Reimu: Okay, let's goooo
+after 23.0
+  gaiji 18
+line 24.0 Reimu: But why is Marisa here...
+
+[main/_DM03.TXT]
+line 0.0  Reimu: Is nobody home...?
+line 1.0  Marisa: Yikes! Reimu!!
+line 2.0  Reimu: Marisa?!
+line 2.1  \s\s\s\s\s\s\sWhat are you doing in a
+line 2.2  \s\s\s\s\s\s\splace like this?!
+line 3.0  Marisa: Well, y'know, um...
+line 4.0  Reimu: Up to no good again,
+line 4.1  \s\s\s\s\s\s\sI bet.
+line 5.0  Marisa: I wouldn't call it
+line 5.1  \s\s\s\s\s\s\s\s"no good"...
+line 6.0  Reimu: Anyway, I'll take care of
+line 6.1  \s\s\s\s\s\s\severything from here!!
+line 7.0  Marisa: There's something I wanna
+line 7.1  \s\s\s\s\s\s\s\sdo before you take care of it!!
+line 8.0  Reimu: Not happening.
+after 8.0
+  gaiji 5
+line 8.1  \s\s\s\s\s\s\sI'm in a hurry.
+line 9.0  Marisa: Guess it's a duel, then!
+line 10.0 Reimu: Bring it!
+line 12.0 Reimu: Now, off home with you!!
+line 13.0 Marisa: Y-you'll pay for this.
+after 13.0
+  gaiji 9
+line 14.0 Reimu: Almost there...
+
+[main/_DM04.TXT]
+line 0.0  Reimu: Come out.
+line 0.1  \s\s\s\s\s\s\sI know you're in there.
+line 1.0  ??: Who is it? At this hour...
+line 2.0  Reimu: Is it you? The one behind
+line 2.1  \s\s\s\s\s\s\sall this trouble...
+line 3.0  ??: Ugh, so noisy...
+line 3.1  \s\s\s\sWho is it...
+line 4.0  Reimu: I'm Reimu, shrine maiden!
+line 4.1  \s\s\s\s\s\s\sI've come to seal you away,
+line 4.2  \s\s\s\s\s\s\smansion and all.
+line 5.0  Reimu: You're the root of all this,
+line 5.1  \s\s\s\s\s\s\saren't you?
+line 6.0  ??: Hey, don't treat people like
+line 6.1  \s\s\s\sthey're youkai...
+line 7.0  Reimu: Says the non-person...
+line 8.0  ??: And?
+line 9.0  Reimu: Meaning, I'm here to beat
+line 9.1  \s\s\s\s\s\s\syou up!!
+line 10.0 ??: Oh dear, that's awful.
+line 10.1 \s\s\s\sSo you're an enemy...
+line 11.0 Reimu: Are you even awake?
+line 12.0 ??: How rude.
+after 12.0
+  gaiji 5
+line 12.1 \s\s\s\sI am NOT asleep.
+line 13.0 Reimu: ...
+after 13.0
+  gaiji 9
+  gaiji 9
+line 14.0 ??: I haven't introduced myself yet.
+line 15.0 Yuuka: I'm Yuuka, mistress of this
+line 15.1 \s\s\s\s\s\s\smansion. Pleased to meet you.
+after 15.1
+  gaiji 6
+line 16.0 Reimu: And goodbye, while we're at it.
+line 17.0 Yuuka: Don't underestimate me just
+line 17.1 \s\s\s\s\s\s\sbecause I just woke up.
+after 17.1
+  gaiji 6
+line 18.0 Yuuka: Not if you want to live
+line 18.1 \s\s\s\s\s\s\sa little longer!!
+line 19.0 Reimu: Of course. No mercy.
+after 19.0
+  gaiji 6
+line 20.0 Yuuka: Hmmm...
+after 20.0
+  gaiji 9
+  gaiji 9
+line 22.0 Yuuka: Uh-oh, I'm the one who
+line 22.1 \s\s\s\s\s\s\sunderestimated YOU!
+line 23.0 Yuuka: Retreat for now!!
+line 25.0 Reimu: Like I'd let you get away!!
+line 26.0 Reimu: I'll chase you to the
+line 26.1 \s\s\s\s\s\s\sdepths of Hell!!
+line 27.0 Yuuka: I don't even live in
+line 27.1 \s\s\s\s\s\s\sHell!!
+line 28.0 Reimu: W-whatever, you're not\n       getting away!!
+
+[main/_DM05.TXT]
+line 0.0  Reimu: Here I am!
+line 0.1  \s\s\s\s\s\s\sGive it up!!
+line 1.0  Yuuka: Ahahahahaha
+after 1.0
+  gaiji 6
+line 2.0  Reimu: What?
+after 2.0
+  gaiji 9
+line 3.0  Yuuka: Humans really shouldn't
+line 3.1  \s\s\s\s\s\s\scome to a place like this~
+after 3.1
+  gaiji 6
+line 4.0  Reimu: Huh...
+line 5.0  Reimu: W-what, is something here?
+line 6.0  Yuuka: In a few hours, this place
+line 6.1  \s\s\s\s\s\s\sturns into an atomic mist
+after 6.1
+  gaiji 6
+line 7.0  Reimu: Whaaat?!
+line 8.0  Yuuka: ...is what
+line 9.0  Reimu: Is what?
+line 10.0 Yuuka: I'd love to happen
+after 10.0
+  gaiji 6
+line 10.1 \s\s\s\s\s\s\sis all.
+line 11.0 Reimu: Hey!!
+line 12.0 Yuuka: Jokes aside...
+line 13.0 Yuuka: You did well to make it here.
+line 14.0 Reimu: Honestly? It was a breeze.
+line 15.0 Yuuka: Then I'll get serious
+after 15.0
+  gaiji 6
+line 16.0 Reimu: Obviously.
+line 16.1 \s\s\s\s\s\s\sOtherwise it's no fun.
+line 17.0 Yuuka: But don't underestimate
+line 17.1 \s\s\s\s\s\s\sme...
+after 17.1
+  gaiji 6
+line 18.0 Reimu: Here I come!!
+line 19.0 Yuuka: Let's begin!!
+line 20.0 Yuuka: Let's begin!!
+
+[main/_DM06.TXT]
+line 0.0  Reimu: Why on earth would anyone
+line 0.1  \s\s\s\s\s\s\sbe in a dump like this?
+after 0.1
+  gaiji 9
+line 0.2  \s\s\s\s\s\s\sHmmm...
+line 1.0  ??: Who are you calling a dump?!
+line 2.0  Reimu: Oh, who's there?
+line 3.0  ??: Well, how do you do?
+after 3.0
+  gaiji 6
+line 4.0  Mugetsu: I'm Mugetsu.
+line 4.1  \s\s\s\s\s\s\s\s\sAnd this is my world.
+line 5.0  Mugetsu: Looks like you barged in
+line 5.1  \s\s\s\s\s\s\s\s\shere without asking,
+line 5.2  \s\s\s\s\s\s\s\s\sthough...
+line 6.0  Reimu: W-well, you see.
+line 7.0  Reimu: I can't just leave evil power
+line 7.1  \s\s\s\s\s\s\sthis strong alone.
+line 7.2  \s\s\s\s\s\s\sI'm a shrine maiden and all...
+line 8.0  Mugetsu: Evil?
+line 9.0  Reimu: Must be rough for you~
+line 9.1  \s\s\s\s\s\s\sAll alone in a dump like this.
+line 10.0 Mugetsu: You called it a dump again~
+line 11.0 Mugetsu: Besides, I'm not alone.
+line 11.1 \s\s\s\s\s\s\s\s\sMy twin sister's here too.
+line 12.0 Reimu: ...I've got a bad feeling.
+after 12.0
+  gaiji 9
+line 13.0 Reimu: A-anyway, I'm going to
+line 13.1 \s\s\s\s\s\s\sbeat you up!
+line 14.0 Mugetsu: What an odd human.
+line 14.1 \s\s\s\s\s\s\s\s\sOf all people, you pick me?
+line 15.0 Reimu: Enough talk!!
+line 17.0 Reimu: You're not as tough as you say.
+line 18.0 Mugetsu: Ugh...
+line 19.0 Mugetsu: So, yeah, I'll leave the
+line 19.1 \s\s\s\s\s\s\s\s\srest to my sister.
+after 19.1
+  gaiji 9
+line 21.0 ??: Hey, why'd you go and lose?!
+after 21.0
+  gaiji 5
+line 22.0 Reimu: There's more of you?
+line 23.0 ??: What a way to greet someone!
+after 23.0
+  gaiji 5
+line 24.0 Gengetsu: Well, I'm Gengetsu. Mugetsu's
+line 24.1 \s\s\s\s\s\s\s\s\s\sbig sister.
+line 25.0 Gengetsu: I don't really get it, but
+line 25.1 \s\s\s\s\s\s\s\s\s\sMugetsu left you to me, so
+line 25.2 \s\s\s\s\s\s\s\s\s\sI just have to beat you, right?
+line 26.0 Reimu: What kind of logic is that?
+after 26.0
+  gaiji 9
+line 27.0 Gengetsu: Don't underestimate us.
+line 27.1 \s\s\s\s\s\s\s\s\s\sThe two of us together make
+line 27.2 \s\s\s\s\s\s\s\s\s\sone whole grown-up, you know.
+line 28.0 Reimu: That's nothing to brag about.
+after 28.0
+  gaiji 9
+line 28.1 \s\s\s\s\s\s\sThat's nothing to brag about.
+after 28.1
+  gaiji 9
+line 29.0 Gengetsu: Well then, here I come.
+line 31.0 Gengetsu: Waaah
+after 31.0
+  gaiji 9
+  text  \sYou're too strong.
+line 32.0 Reimu: Ehehe
+after 32.0
+  gaiji 6
+line 32.1 \s\s\s\s\s\s\sI really am the strongest.
+after 32.1
+  gaiji 19
+line 33.0 Gengetsu: So what did you come here
+line 33.1 \s\s\s\s\s\s\s\s\s\sfor, anyway?
+line 34.0 Reimu: Well, um, you see...
+after 34.0
+  gaiji 9
+
+[main/_DM04B.TXT]
+line 1.0  Yuuka: Uh-oh, I'm the one who
+line 1.1  \s\s\s\s\s\s\sunderestimated YOU!
+line 2.0  Yuuka: Retreat for now!!
+line 4.0  Reimu: ?! Ngh,
+line 5.0  Reimu: W-where did she go?
+line 6.0  Yuuka: Hee hee hee
+after 6.0
+  gaiji 6
+line 7.0  Yuuka: Bye-byeee~
+after 7.0
+  gaiji 3
+line 8.0  Reimu: Argh, so frustrating!
+after 8.0
+  gaiji 9
+line 8.1  \s\s\s\s\s\s\sI can't give up
+line 8.2  \s\s\s\s\s\s\snow!!
+line 9.0  Yuuka: Oh, just turn back
+line 9.1  \s\s\s\s\s\s\salready.
+line 10.0 Reimu: Where are you?!
+line 11.0 Yuuka: With power that puny, you're
+line 11.1 \s\s\s\s\s\s\sno match for me.
+line 12.0 Reimu: Shut up!!
+line 13.0 Yuuka: You're the noisy one.
+line 13.1 \s\s\s\s\s\s\sToodle-oo~
+after 13.1
+  gaiji 3
+line 14.0 Reimu: Eek!!
+
+[main/_DM10.TXT]
+line 0.0  Marisa: Hm, what's this?
+line 0.1  \s\s\s\s\s\s\s\sI can't get any further.
+line 1.0  ??: And where do you think you're
+line 1.1  \s\s\s\sgoing in the middle of the night,
+line 1.2  \s\s\s\sflying around like that?
+line 2.0  Marisa: Just a little job.
+line 3.0  ??: Oh, come on, as if.
+after 3.0
+  gaiji 4
+delete 3.1
+line 4.0  Marisa: It's exactly that, so move.
+line 4.1  \s\s\s\s\s\s\s\sYou're in my way.
+line 5.0  ??: Hmph. On a night like this,
+line 5.1  \s\s\s\sI can't let you through.
+line 6.0  Marisa: I'll say it one more time.
+line 6.1  \s\s\s\s\s\s\s\sYou're in my way. Move it.
+after 6.1
+  gaiji 5
+line 7.0  ??: I-if you want through, you'll
+line 7.1  \s\s\s\shave to beat me first!
+after 7.1
+  gaiji 4
+line 8.0  Marisa: Don't mind if I do
+after 8.0
+  gaiji 6
+line 9.0  ??: Eeek!
+after 9.0
+  gaiji 4
+line 11.0 Marisa: Bye now.
+line 11.1 \s\s\s\s\s\s\s\sJust a Stage 1 boss after all.
+line 12.0 ??: So frustrating!
+line 13.0 Marisa: Now then, what's next...
+
+[main/_DM11.TXT]
+line 0.0  Marisa: Out of my way, little birdie.
+line 1.0  ??: Should you really be talking
+line 1.1  \s\s\s\slike that?
+line 2.0  Marisa: Just move it.
+line 2.1  \s\s\s\s\s\s\s\sI'm in a hurry.
+line 3.0  ??: Nooope...
+line 4.0  Marisa: Wait, take a good look...
+line 4.1  \s\s\s\s\s\s\s\syou're the one from before...
+line 5.0  ??: That's right, the lake's
+line 5.1  \s\s\s\sgatekeeper, Kurumi.
+line 5.2  \s\s\s\sNice to meet you.
+line 6.0  Marisa: I thought you were just
+line 6.1  \s\s\s\s\s\s\s\ssome random mook.
+line 7.0  Kurumi: ...
+after 7.0
+  gaiji 5
+line 8.0  Kurumi: Anyway, anyone who tries
+line 8.1  \s\s\s\s\s\s\s\sto get past here, magician
+line 8.2  \s\s\s\s\s\s\s\sor not, gets no mercy!!
+line 9.0  Marisa: Yeah, yeah.
+line 11.0 Marisa: How weak. And you're not
+line 11.1 \s\s\s\s\s\s\s\seven human.
+line 12.0 Kurumi: So frustrating!
+after 12.0
+  gaiji 9
+
+[main/_DM12.TXT]
+line 0.0  Marisa: Where's the entrance...
+line 1.0  ??: Oh my, humans shouldn't come
+line 1.1  \s\s\s\sto a place like this.
+line 2.0  Marisa: !! Who's there?
+line 3.0  ??: Me? I'm Elly, I keep watch
+line 3.1  \s\s\s\sover this place.
+line 4.0  Marisa: Perfect timing.
+line 4.1  \s\s\s\s\s\s\s\sWhere's the entrance?
+line 5.0  Elly: I'm the one who keeps watch
+line 5.1  \s\s\s\s\s\shere, you know!!
+line 6.0  Elly: Honestly, first that shrine
+line 6.1  \s\s\s\s\s\smaiden and now you.
+line 6.2  \s\s\s\s\s\sHumans, I swear.
+line 7.0  Marisa: Shrine maiden?!
+line 7.1  \s\s\s\s\s\s\s\sThat's gotta be Reimu.
+line 8.0  Marisa: And you lost to that shrine
+line 8.1  \s\s\s\s\s\s\s\smaiden, didn't you?
+line 9.0  Elly: Don't be silly~ As if I'd ever
+line 9.1  \s\s\s\s\s\slose to a human~
+after 9.1
+  gaiji 9
+line 10.0 Marisa: Oh, reeeally?
+after 10.0
+  gaiji 18
+line 10.1 \s\s\s\s\s\s\s\sIs thaaat so?
+after 10.1
+  gaiji 18
+line 11.0 Elly: I couldn't help it!
+after 11.0
+  gaiji 9
+line 11.1 \s\s\s\s\s\sI couldn't help it!
+after 11.1
+  gaiji 9
+line 12.0 Elly: It's been ages since I've
+line 12.1 \s\s\s\s\s\shad a real fight!
+after 12.1
+  gaiji 9
+line 14.0 Elly: A-anyway.
+line 14.1 \s\s\s\s\s\sI can't lose to you!!
+line 15.0 Elly: This time I'm serious!!
+line 17.0 Elly: Lost again~
+after 17.0
+  gaiji 9
+line 18.0 Marisa: After Reimu!
+line 19.0 Marisa: She's not beating me there!!
+
+[main/_DM13.TXT]
+line 0.0  Marisa: It's pitch black...
+line 1.0  Reimu: Marisa?!
+line 1.1  \s\s\s\s\s\s\sWhat are you doing in a
+line 1.2  \s\s\s\s\s\s\splace like this?!
+line 2.0  Marisa: Hehe
+after 2.0
+  gaiji 6
+line 3.0  Marisa: Anyway, it's none of your
+line 3.1  \s\s\s\s\s\s\s\sbusiness, Reimu.
+line 4.0  Reimu: It's totally my business!
+after 4.0
+  gaiji 5
+line 4.1  \s\s\s\s\s\s\sYou're up to no good again,
+line 4.2  \s\s\s\s\s\s\sI bet.
+line 5.0  Marisa: I wouldn't call it
+line 5.1  \s\s\s\s\s\s\s\s"no good"...
+line 6.0  Reimu: Anyway, it's dangerous here.
+line 6.1  \s\s\s\s\s\s\sTurn back, now!!
+line 7.0  Marisa: No can do.
+line 7.1  \s\s\s\s\s\s\s\sNot till this place's magic
+line 7.2  \s\s\s\s\s\s\s\sis mine too.
+line 8.0  Reimu: So you want a fight.
+after 8.0
+  gaiji 5
+line 9.0  Marisa: Ufufufufu
+after 9.0
+  gaiji 6
+line 10.0 Marisa: Farewell, Reimu.
+line 10.1 \s\s\s\s\s\s\s\sMay you rest in peace.
+line 11.0 Reimu: Don't kill me off!
+after 11.0
+  gaiji 5
+line 12.0 Marisa: Oh my
+after 12.0
+  gaiji 6
+
+[main/_DM14.TXT]
+line 0.0  Marisa: Amazing. This is...
+line 1.0  Marisa: ?! Who's there?!
+line 2.0  ??: "Who's there?!" is my line...
+line 3.0  ??: Ugh, so noisy...
+line 3.1  \s\s\s\sAt this hour...
+line 4.0  Marisa: Ah, sorry about that.
+line 5.0  Marisa: But you're gonna have to
+line 5.1  \s\s\s\s\s\s\s\sput up with me a bit longer.
+line 6.0  ??: Good night...
+line 7.0  Marisa: Don't you dare fall asleep!
+line 8.0  ??: And?
+line 9.0  Marisa: I'm gonna beat you and make
+line 9.1  \s\s\s\s\s\s\s\syour power mine!
+line 10.0 Marisa: Though beating you would be
+line 10.1 \s\s\s\s\s\s\s\seasy while you're asleep
+after 10.1
+  gaiji 6
+line 11.0 ??: How rude.
+after 11.0
+  gaiji 5
+line 11.1 \s\s\s\sI am NOT asleep.
+line 12.0 Marisa: Uh-huh.
+line 13.0 ??: I haven't introduced myself yet.
+line 14.0 Yuuka: I'm Yuuka, mistress of this
+line 14.1 \s\s\s\s\s\s\smansion. Pleased to meet you.
+after 14.1
+  gaiji 6
+line 15.0 Marisa: C'mon, c'mon, let's do this
+after 15.0
+  gaiji 6
+line 16.0 Yuuka: You humans are awfully cheeky.
+line 17.0 Yuuka: If you want to live long,
+line 17.1 \s\s\s\s\s\s\sI'd suggest you behave.
+line 18.0 Marisa: I'd rather die than live
+line 18.1 \s\s\s\s\s\s\s\sa boring life!
+delete 18.2
+line 19.0 Yuuka: Hmmm...
+after 19.0
+  gaiji 9
+  gaiji 9
+line 21.0 Yuuka: Uh-oh, I'm the one who
+line 21.1 \s\s\s\s\s\s\sunderestimated YOU!
+line 22.0 Yuuka: Retreat for now!!
+line 24.0 Marisa: Think you can run?
+line 25.0 Yuuka: Bye-byeee~
+after 25.0
+  gaiji 6
+line 26.0 Marisa: That way!
+line 27.0 Marisa: Ufu, ufu...
+line 27.1 \s\s\s\s\s\s\s\sUfufufufufufufufu
+line 28.0 Yuuka:\s
+after 28.0
+  gaiji 9
+  gaiji 9
+
+[main/_DM15.TXT]
+line 0.0  Marisa: Cornered you!
+line 1.0  Yuuka: Oh?
+line 1.1  \s\s\s\s\s\s\sAnd who might you be?
+line 2.0  Marisa: We JUST met!!
+line 3.0  Yuuka: Kidding
+after 3.0
+  gaiji 6
+line 4.0  Yuuka: And?
+line 5.0  Marisa: Don't "and?" me!!
+line 6.0  Marisa: Enough chitchat,
+line 6.1  \s\s\s\s\s\s\s\slet's do it!!
+line 7.0  Yuuka: D-do what?
+line 8.0  Marisa: FIGHT!!
+line 9.0  Yuuka: Jokes aside...
+line 10.0 Yuuka: You did well to make it here.
+line 11.0 Marisa: Don't underestimate me.
+line 12.0 Yuuka: Then I'll get serious
+after 12.0
+  gaiji 6
+line 13.0 Marisa: I've been waiting for that.
+line 13.1 \s\s\s\s\s\s\s\sI'm getting serious too.
+line 14.0 Yuuka: But don't underestimate
+line 14.1 \s\s\s\s\s\s\sme...
+after 14.1
+  gaiji 6
+line 15.0 Marisa: Here I come!!
+line 16.0 Yuuka: Let's begin!!
+line 17.0 Yuuka: Let's begin!!
+
+[main/_DM16.TXT]
+line 0.0  Marisa: ...That was one tough enemy.
+line 1.0  Marisa: And now there's someone here?!
+line 2.0  ??: Who might you be?
+line 3.0  Marisa: Oh, who might YOU be?
+line 4.0  ??: ...
+after 4.0
+  gaiji 5
+line 5.0  Mugetsu: I'm Mugetsu.
+line 5.1  \s\s\s\s\s\s\s\s\sAnd this is my world.
+line 6.0  Mugetsu: Looks like you barged in
+line 6.1  \s\s\s\s\s\s\s\s\shere without asking,
+line 6.2  \s\s\s\s\s\s\s\s\sthough...
+line 7.0  Marisa: I'm killing time.
+line 8.0  Mugetsu: ...
+after 8.0
+  gaiji 5
+line 9.0  Marisa: So how about you play with
+line 9.1  \s\s\s\s\s\s\s\sme too?
+line 10.0 Mugetsu: What an odd human.
+line 10.1 \s\s\s\s\s\s\s\s\sOf all people, you pick me?
+line 11.0 Mugetsu: Human lives mean nothing
+line 11.1 \s\s\s\s\s\s\s\s\sto me, you know.
+line 12.0 Marisa: Then maybe I'll pass.
+line 13.0 Mugetsu: Not that I plan to let you
+line 13.1 \s\s\s\s\s\s\s\s\sleave either way.
+line 14.0 Mugetsu: So do your best.
+line 16.0 Marisa: That's it?
+line 17.0 Mugetsu: Ugh...
+line 18.0 Mugetsu: So, yeah, I'll leave the
+line 18.1 \s\s\s\s\s\s\s\s\srest to my sister.
+after 18.1
+  gaiji 9
+line 19.0 Marisa: Sister?
+line 21.0 ??: Hey, why'd you go and lose?!
+after 21.0
+  gaiji 5
+line 22.0 Marisa: Geez, one after another.
+line 23.0 ??: What a way to greet someone!
+after 23.0
+  gaiji 5
+line 24.0 Gengetsu: Well, I'm Gengetsu. Mugetsu's
+line 24.1 \s\s\s\s\s\s\s\s\s\sbig sister.
+line 25.0 Gengetsu: I don't really get it, but
+line 25.1 \s\s\s\s\s\s\s\s\s\sMugetsu left you to me, so
+line 25.2 \s\s\s\s\s\s\s\s\s\sI just have to beat you, right?
+line 26.0 Marisa: I'm just killing time, though.
+after 26.0
+  gaiji 9
+line 27.0 Gengetsu: Hmmm...
+after 27.0
+  gaiji 9
+line 28.0 Gengetsu: Well then, here I come.
+line 30.0 Gengetsu: Waaah
+after 30.0
+  gaiji 9
+  text  \sYou're too strong.
+line 31.0 Marisa: That was fun~
+after 31.0
+  gaiji 19
+line 31.1 \s\s\s\s\s\s\s\sLet's play again sometime.
+line 32.0 Gengetsu: You were just playing with me?
+after 32.0
+  gaiji 9
+line 33.0 Marisa: Yuuup
+after 33.0
+  gaiji 19
+
+[main/_DM14B.TXT]
+line 1.0  Yuuka: Uh-oh, I'm the one who
+line 1.1  \s\s\s\s\s\s\sunderestimated YOU!
+line 2.0  Yuuka: Retreat for now!!
+line 4.0  Marisa: What?!
+line 5.0  Marisa: Where'd she go?!
+line 6.0  Yuuka: Ufufufufu
+after 6.0
+  gaiji 6
+line 7.0  Yuuka: Bye-byeee~
+after 7.0
+  gaiji 3
+line 8.0  Marisa: ..........
+line 9.0  Marisa: Hmm, it stinks, but I can't
+line 9.1  \s\s\s\s\s\s\s\ssense her at all.
+delete 9.2
+line 10.0 Marisa: Guess this is as far as I go...
+line 11.0 Yuuka: Come back after you've gotten
+line 11.1 \s\s\s\s\s\s\sa little stronger~
+after 11.1
+  gaiji 6
+line 12.0 Marisa: Hmph...
