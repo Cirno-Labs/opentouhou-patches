@@ -145,3 +145,314 @@ ENDING_DIFFICULTY_EASY         = \s\sEASY\s
 ENDING_DIFFICULTY_NORMAL       = \sNORMAL
 ENDING_DIFFICULTY_HARD         = \s\sHARD\s
 ENDING_DIFFICULTY_LUNATIC      = LUNATIC
+
+[stage0.txt]
+line 0.0   Reimu: Whoa, that's a LOT of spooks.
+line 1.0   Genjii: Mistress, someone shady is
+line 1.1   \s\s\s\s\s\s\s\sover there!
+line 2.0   Reimu: Is our shrine done for, too?
+line 2.1   \s\s\s\s\s\s\s\s\s\s\s\s\s\s(sniffle)
+line 3.0   Genjii: Hello? Are you listening?
+line 4.0   Reimu: Whaaat, you old coot?
+line 5.0   Genjii: (Old coot...) Over there!
+line 6.0   Reimu: Pfft, it's just a human.
+line 6.1   \s\s\s\s\s\s\sI'll squash her in one hit!
+line 7.0   Genjii: Mistress...
+line 8.0   ??: I am NOT shady!!
+line 9.0   ??: I made every spook around here,
+line 9.1   \s\s\s\sI'll have you know!!
+line 10.0  Reimu: ...
+line 11.0  Reimu: How is that NOT shady?!
+line 12.0  ??: ...Anyway, behold my finest work
+line 12.1  \s\s\s\s(I think): the Flower~Tank!
+line 13.0  ??: So kindly get beaten by it,
+line 13.1  \s\s\s\sif you please!
+line 14.0  Reimu: Hey! Who put you up to this?!
+delete 14.1
+line 15.0  ??: Charge, if you please!!
+line 16.0  ??: I'm beaten, if you pleeease...
+line 17.0  ??: Farewell, if you please! (sob)
+line 18.0  Reimu: Darn, I forgot to ask who put
+line 18.1  \s\s\s\s\s\s\sher up to it.
+line 19.0  Genjii: Mistress, shall we follow?
+line 20.0  Reimu: Nah. Smells like a trap.
+line 21.0  ??: You're not chasing meee?
+line 21.1  \s\s\s\s\s\s\s\s\s\s\s\s\s\s(sob sob)
+line 22.0  Reimu: See?
+line 23.0  Genjii: ???
+
+[stage1.txt]
+line 0.0   Reimu: Old man, something stinks.
+line 1.0   Genjii: Mistress, over there!
+line 2.0   ??: Sharp of you...
+line 3.0   Meira: I am Meira. I've come to take
+line 3.1   \s\s\s\s\s\s\sthe Hakurei for my own.
+line 4.0   Reimu: Whoa, whoa, where did THAT
+line 4.1   \s\s\s\s\s\s\scome from all of a sudden?
+line 5.0   Reimu: Well, I don't mind, though.
+line 6.0   Meira: ?
+line 7.0   Meira: A-anyway, if I win, the
+line 7.1   \s\s\s\s\s\s\sHakurei power is mine!
+line 8.0   Reimu: Oh my...
+line 9.0   Reimu: We don't even need to fight
+line 9.1   \s\s\s\s\s\s\sfor that, you know.
+line 10.0  Meira: !?
+line 11.0  Reimu: Hm? What's wrong?
+line 12.0  Meira: It's not YOU I want!!
+line 13.0  Meira: It's your POWER!! You idiot!!
+line 14.0  Genjii: ...
+line 15.0  Reimu: My power? What's that?
+line 16.0  Meira: And besides, I'm a woman!!
+line 16.1  \s\s\s\s\s\s\sThat's just creepy!!
+line 17.0  Reimu: Then* if I win... that works,
+line 17.1  \s\s\s\s\s\s\sright?
+line 18.0  Reimu: You've got terms too, so...
+line 19.0  Meira: Are you even listening?!
+line 20.0  Reimu: It's fine, right? It's fine.
+line 20.1  \s\s\s\s\s\s\sNatcherly, natcherly.
+line 21.0  Meira: ...and she knows such ancient
+line 21.1  \s\s\s\s\s\s\sjokes, too.
+line 22.0  Reimu: I SAID, is that fine by you?
+line 23.0  Meira: Ugh, I don't wanna lose~
+line 24.0  Reimu: Yay, I won.
+line 25.0  Reimu: Whoops.
+line 26.0  Reimu: Whoopsie. She stopped
+line 26.1  \s\s\s\s\s\s\smoving.
+line 27.0  Reimu: Oh well. Let's bury her.
+line 28.0  Genjii: Now, now.
+line 29.0  Meira: Spare me, pleeease~
+line 30.0  Reimu: Darn, she got away!!
+line 31.0  Genjii: Phew.
+line 32.0  Reimu: By the way, what did Meira
+line 32.1  \s\s\s\s\s\s\seven want?
+line 33.0  Genjii: You didn't hear a single
+line 33.1  \s\s\s\s\s\s\s\sword, did you?
+line 34.0  Reimu: Urk.
+
+[stage2.txt]
+line 0.0   Reimu: Where on earth ARE we~?
+line 1.0   Genjii: This is Illusory Dreamland,
+line 1.1   \s\s\s\s\s\s\s\sbetween Makai and our world.
+line 2.0   Genjii: It is NOT outer space, so
+line 2.1   \s\s\s\s\s\s\s\syou can breathe just fine.
+line 3.0   Reimu: That's not what I was worried
+line 3.1   \s\s\s\s\s\s\sabout, but...
+line 4.0   Genjii: This is the quickest way to
+line 4.1   \s\s\s\s\s\s\s\sthe Reima Hall.
+line 5.0   Reimu: But the enemies are tough~
+line 6.0   Genjii: What are you saying? Look,
+line 6.1   \s\s\s\s\s\s\s\shere they come.
+line 7.0   Reimu: Mmmh~
+line 8.0   Reimu: Mwaaah~ That was scary~
+line 9.0   Genjii: Mistress, please don't make
+line 9.1   \s\s\s\s\s\s\s\ssuch odd noises.
+line 10.0  Reimu: Hoee~ Let's hurry~
+
+[stage3.txt]
+line 0.0   Reimu: I sense a really evil aura.
+line 1.0   Genjii: Hmm, such a powerful grudge.
+line 2.0   Genjii: Is this the ringleader?
+line 3.0   Reimu: Still, I've felt this grudge
+line 3.1   \s\s\s\s\s\s\ssomewhere before...
+line 4.0   Genjii: What is it?
+line 5.0   Reimu: Don't tell me the cause of
+line 5.1   \s\s\s\s\s\s\sall this is...
+line 6.0   Genjii: What? What is it?
+line 7.0   Reimu: !! She's coming...
+line 8.0   Mima: Long time no see, Reimu.
+line 9.0   Reimu: So it WAS you, Mima!
+line 10.0  Genjii: So it was?
+line 11.0  Reimu: Sorry, I only just noticed.
+line 11.1  \s\s\s\s\s\s\sAlways wanted to say that..
+line 12.0  Reimu: Anyway, that doesn't matter!
+line 13.0  Reimu: Mima!! Was it you who wrecked
+line 13.1  \s\s\s\s\s\s\smy shrine, too?!
+line 14.0  Mima: I couldn't care less about
+line 14.1  \s\s\s\s\s\sthat shabby little shrine.
+line 15.0  Mima: My goal is revenge on all of
+line 15.1  \s\s\s\s\s\shumanity.
+line 16.0  Reimu: My, what a grand dream.
+line 17.0  Genjii: ...
+line 18.0  Reimu: But mocking my shrine is a
+line 18.1  \s\s\s\s\s\s\svery grave crime!
+line 19.0  Reimu: I'll seal you here and now!!
+line 20.0  Mima: Heh, I'd love to say 'Bring it
+line 20.1  \s\s\s\s\s\son!!', but...
+line 21.0  Mima: I still need a little time to
+line 21.1  \s\s\s\s\s\sfully revive. Till then...
+line 22.0  Mima: play with this one, okay?
+line 23.0  Mima: Bye-bye~
+line 24.0  Reimu: Ah, dammit, wait...
+line 25.0  Marisa: Okie-dokie~ Leave this one
+line 25.1  \s\s\s\s\s\s\s\sto Marisa!
+line 26.0  Reimu: Out of my way!!
+line 27.0  Marisa: Heh, you're not getting
+line 27.1  \s\s\s\s\s\s\s\sanywhere near Lady Mima.
+line 28.0  Marisa: You'll stay right here and
+line 28.1  \s\s\s\s\s\s\s\splay with me for a bit.
+line 29.0  Marisa: Then again, I could just
+line 29.1  \s\s\s\s\s\s\s\sbeat you myself, y'know...
+line 30.0  Reimu: I won't lose to the likes of
+line 30.1  \s\s\s\s\s\s\syou!
+line 31.0  Marisa: Kyahahaha!
+line 32.0  Genjii: Mistress, keep calm. This
+line 32.1  \s\s\s\s\s\s\s\sfoe is quite formidable.
+line 33.0  Reimu: I'll calmly beat her, fast.
+line 34.0  Genjii: (Will she be all right?)
+line 35.0  Marisa: Lady Mima, I'm sorryyy~
+line 36.0  Reimu: Okay, let's hurry.
+line 37.0  Genjii: !! The barrier all around us
+line 37.1  \s\s\s\s\s\s\s\shas vanished.
+line 38.0  Reimu: So she's all set, huh?
+line 38.1  \s\s\s\s\s\s\sThen I won't hold back!
+line 39.0  Genjii: But can your skill as it is
+line 39.1  \s\s\s\s\s\s\s\smatch Mima's? I worry.
+line 40.0  Reimu: Why?
+line 41.0  Marisa: Kyaha! I mean, you've
+line 41.1  \s\s\s\s\s\s\s\sconti~nued
+line 42.0  Marisa: 　　 times already!
+line 43.0  Reimu: Marisa! You're still here?!
+line 44.0  Genjii: In any case, be careful.
+line 45.0  Reimu: Fhaai.
+line 46.0  Marisa: *giggle*
+line 47.0  Genjii: Mima holds immense power.
+line 47.1  \s\s\s\s\s\s\s\sAlone, you may struggle,
+line 48.0  Genjii: but never forget that this
+line 48.1  \s\s\s\s\s\s\s\sold man is with you. And...
+line 49.0  Reimu: ?
+line 50.0  Genjii: ...Anyway, be careful.
+line 51.0  Reimu: Okay...
+
+[stage4.txt]
+line 0.0   Reimu: Mima!! Show yourself!!
+line 1.0   Mima: Heh...
+line 2.0   Reimu: This time you're going down.
+line 3.0   Mima: Heh heh, you're too late.
+line 3.1   \s\s\s\s\s\sCan you really defeat me?
+line 4.0   Mima: But... you're even worse than
+line 4.1   \s\s\s\s\s\sI thought. At this rate...
+line 5.0   Reimu: ?
+line 6.0   Mima: You may have noticed already,
+line 6.1   \s\s\s\s\s\sbut... that orb of yours...
+line 7.0   Reimu: You keep blabbing on about
+line 7.1   \s\s\s\s\s\s\sstuff nobody asked, but
+line 8.0   Reimu: let's just fight already!!
+line 9.0   Mima: Fine, if you want a fight that
+line 9.1   \s\s\s\s\s\sbadly, you'll get one, but
+line 10.0  Mima: only you, of the Hakurei line,
+line 10.1  \s\s\s\s\s\scan wield the Yin-Yang Orb.
+line 11.0  Reimu: What are you getting at?
+line 12.0  Mima: I'll beat you, just not quite
+line 12.1  \s\s\s\s\s\sto death.
+line 13.0  Reimu: Don't mess with me!!
+line 14.0  Reimu: I could exorcise you in no
+line 14.1  \s\s\s\s\s\s\stime flat!!
+line 15.0  Genjii: Mistress... you ought to
+line 15.1  \s\s\s\s\s\s\s\strain a little more.
+line 16.0  Reimu: Not you too, old man!! Jerk!!
+line 17.0  Mima: Genjii was testing your power.
+line 18.0  Reimu: ?!
+line 19.0  Mima: But you weren't as strong as
+line 19.1  \s\s\s\s\s\sI'd thought...
+line 20.0  Reimu: That's a lie... old man?
+line 20.1  \s\s\s\s\s\s\sI'm strong... aren't I...?
+line 21.0  Genjii: Lady Reimu, train some more.
+line 21.1  \s\s\s\s\s\s\s\sEnough to reach here in one.
+line 22.0  Reimu: Shut up!
+line 22.1  \s\s\s\s\s\s\sNow I'm mad!!
+line 23.0  Reimu: Mima! I'll show you my power!
+line 24.0  Mima: Heh, that's more like it.
+line 25.0  Mima: Very well, I'll fight you for
+line 25.1  \s\s\s\s\s\sreal!!
+line 26.0  Mima: ...So you do carry the blood
+line 26.1  \s\s\s\s\s\sof the Hakurei after all.
+line 27.0  Reimu: ?
+line 28.0  Mima: Ahh~ that power. It fills me
+line 28.1  \s\s\s\s\s\sup. Me, and that orb, too...
+line 29.0  Reimu: What are you getting at?
+line 30.0  Mima: Only you, of the Hakurei line,
+line 30.1  \s\s\s\s\s\scan wield the Yin-Yang Orb.
+line 31.0  Mima: The orb takes on the power of
+line 31.1  \s\s\s\s\s\sits user, and absorbs it.
+line 32.0  Mima: Once it has absorbed enough,
+line 32.1  \s\s\s\s\s\sit unleashes its vast power
+line 33.0  Mima: just once. Yes, for good... or
+line 33.1  \s\s\s\s\s\seven for ill...
+line 34.0  Mima: Then it goes back to normal
+line 34.1  \s\s\s\s\s\sand starts absorbing again...
+line 35.0  Reimu: So THAT's what you're after.
+line 36.0  Mima: Of course it was...
+line 36.1  \s\s\s\s\s\sBut none of that matters now..
+line 37.0  Mima: Oh, never mind.
+line 37.1  \s\s\s\s\s\sMore importantly, Reimu!
+line 38.0  Mima: You came here to defeat me,
+line 38.1  \s\s\s\s\s\sdidn't you?
+line 39.0  Reimu: ...That's right. This time
+line 39.1  \s\s\s\s\s\s\sI'll seal you away for good.
+line 40.0  Reimu: As the Hakurei shrine maiden!
+line 41.0  Mima: Heh, that's more like it.
+line 42.0  Mima: Very well, I'll fight you for
+line 42.1  \s\s\s\s\s\sreal!!
+line 43.0  Mima: For real!!
+line 44.0  Mima: Ahahaha!!
+line 44.1  \s\s\s\s\s\sYou're way too weak~
+line 45.0  Mima: Any more and I might kill you,
+line 45.1  \s\s\s\s\s\sso...
+line 46.0  Reimu: You're running away?!
+line 46.1  \s\s\s\s\s\s\sWait!!
+line 47.0  Mima: Bye-bye~ Let's meet again once
+line 47.1  \s\s\s\s\s\syou've gotten stronger~
+line 48.0  Reimu: Ah...
+line 49.0  Mima: Ngh!! Not bad...
+line 49.1  \s\s\s\s\s\sIn that case...
+line 50.0  Reimu: Running away?!
+line 50.1  \s\s\s\s\s\s\sOh no you don't!!
+line 51.0  Mima: Hmph, now I'm going all out!
+line 52.0  Reimu: You already said 'for real'!
+line 53.0  Mima: Ugh!!...
+line 54.0  Mima: I never imagined you were...
+line 55.0  Mima: It's over...
+line 56.0  Mima: Aaagh!
+
+[stage5.txt]
+line 0.0   ??: So you came all the way here.
+line 1.0   Reimu: Who are you?
+line 2.0   ??: Heh heh.
+line 3.0   ??: Long time no see, if you please.
+line 4.0   Reimu: You're the Stage 1 one...
+line 5.0   ??: You remember me?
+line 6.0   Reimu: Small fry.
+line 7.0   ??: I'm a BOSS!!
+line 8.0   Reimu: I never even got your name,
+line 8.1   \s\s\s\s\s\s\sso how could I remember you?
+line 9.0   Rika: I'm Rika. Remember it this
+line 9.1   \s\s\s\s\s\stime.
+line 10.0  Rika: Actually, if you'd chased me
+line 10.1  \s\s\s\s\s\safter I ran, you'd have met
+line 11.0  Rika: my flying tank, Evil Eye S,
+line 11.1  \s\s\s\s\s\sand I'd have crushed you!!
+line 12.0  Reimu: Hey now, how is THAT
+line 12.1  \s\s\s\s\s\s\sa tank?!
+line 13.0  Rika: Because I'm a tank engineer!
+line 14.0  Reimu: Besides, 'after you ran off'
+line 14.1  \s\s\s\s\s\s\smeans Stage 2, doesn't it?
+line 15.0  Rika: Yup.
+line 16.0  Reimu: Then that'd be way too hard!!
+line 17.0  Rika: You think so?
+line 18.0  Rika: But you made it this far, so..
+line 19.0  Reimu: I did, sure.
+line 20.0  Rika: Besides, the really hard part
+line 20.1  \s\s\s\s\s\sstarts now...
+line 21.0  Reimu: Eeek~
+line 22.0  Genjii: Fear not, Mistress. You have
+line 22.1  \s\s\s\s\s\s\s\sthe mighty Yin-Yang Orb.
+line 23.0  Reimu: What good is THAT thing~?
+line 24.0  Rika: Off to your grave! I mean, off
+line 24.1  \s\s\s\s\s\swe go, if you please!!
+line 25.0  Reimu: I won~
+line 26.0  Rika: Sniff-sob.
+line 27.0  Reimu: Am I maybe the strongest?!
+line 28.0  Genjii: Well done, Mistress.
+line 29.0  Genjii: The Yin-Yang Orb's power, as
+line 29.1  \s\s\s\s\s\s\s\sexpected.
+line 30.0  Reimu: Nope, that's all me.

@@ -33,6 +33,10 @@ MUSIC_LINE_BYTES = 40
 PICTURES = (".pi", ".bft", ".cdg")
 
 
+# Lines whose bytes 8 to 11 the game overwrites with full-width digits (the
+# continue count in Marisa's stage 3 talk): they keep two U+3000 there.
+DIGIT_SLOTS = {("stage3.txt", "42.0")}
+
 def read_archive(path: pathlib.Path) -> dict[str, bytes]:
     """Reads a fixed-table PF archive (src/pc98/zun/pf.c) into name -> bytes."""
     data = path.read_bytes()
@@ -173,7 +177,9 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             continue
         if line[0] in " \t" or line.split()[0] in ("game", "language"):
             continue
-        if not line.isascii():
+        words = line.split()
+        slot = (section, words[1] if len(words) > 1 else "") in DIGIT_SLOTS
+        if not line.replace("\u3000", "" if slot else "\u3000").isascii():
             print(f"{where}: not printable ASCII")
             problems += 1
         if section == "strings":
