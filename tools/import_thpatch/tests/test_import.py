@@ -94,17 +94,19 @@ def test_import_writes_the_patch(tmp_path: pathlib.Path) -> None:
         read_toml(path)
     assert not (game / "translation.txt").exists()
     assert not (game / "stages.toml").exists()
-    assert read_toml(game / "strings.toml")["STAGE_CLEAR_TITLE"] == "BGM: x%s"
+    strings = (game / "strings.toml").read_text()
+    assert "[stage]\nclear_title = \"BGM: x%s\"" in strings
+    assert read_toml(game / "strings.toml")["stage"]["clear_title"] == "BGM: x%s"
     assert read_toml(game / "spells.toml") == {"0": "Sign A"}
     music = read_toml(game / "music.toml")
     assert music["1"] == {
         "title": "Theme One",
         "rows": {"2": "No.1 Theme One", "3": "Line", **{str(n): "" for n in range(4, 9)}},
     }
-    assert read_toml(game / "layout.toml") == {
-        "notes": {"reference_width": 1280, "reference_height": 960, "valign": "bottom"},
-        "layout": {"font": "Touhou Biolinum"},
-    }
+    assert read_toml(game / "layout.toml") == {"font": "Touhou Biolinum"}
+    notes = (game / "notes.toml").read_text()
+    assert "reference_width  = 1280\n" in notes
+    assert read_toml(game / "notes.toml") == {"reference_width": 1280, "reference_height": 960, "valign": "bottom"}
     assert read_toml(game / "msg/msg1.toml") == {
         "lines": {"0.10.0.0": "Hi", "0.10.0.1": "", "0.10.0.2": " there"},
         "names": {"0.12.0.0": "Name"},
@@ -123,7 +125,7 @@ def test_import_puts_nmlgc_files_in_latin(tmp_path: pathlib.Path) -> None:
     repos = make_repos(tmp_path / "repos")
     main([str(repos), str(tmp_path / "out"), "--source", "abc1234", "--game", "th07"])
     out = tmp_path / "out/latin"
-    assert read_toml(out / "th07/layout.toml") == {"layout": {"latin": True}}
+    assert read_toml(out / "th07/layout.toml") == {"latin": True}
     assert sorted(p.name for p in (out / "th07").glob("*.toml")) == ["layout.toml"]
     assert (out / "th07/data/ascii/ascii.png").read_text() == "low"
     assert (out / "fonts/cirno.ttf").read_text() == "font"

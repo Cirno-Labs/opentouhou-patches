@@ -59,7 +59,9 @@ def _number(value: float) -> int | None:
 
 
 def strings_section(game: Game, stack: PatchStack) -> dict[str, Table]:
-    """Returns strings.toml: KEY = text."""
+    """Returns strings.toml: each family of keys, by their first word, in a
+    table of its own, after the keys that have no family. Keys are in
+    lowercase."""
     definitions = stack.load_json("stringdefs.js", root=True) or {}
     locations: dict[int, str] = {}
     for key, value in (stack.load_json("stringlocs.js", root=False) or {}).items():
@@ -70,13 +72,23 @@ def strings_section(game: Game, stack: PatchStack) -> dict[str, Table]:
             locations[0x400000 + int(lowered[2:], 16)] = value
         elif lowered.startswith("0x"):
             locations[int(lowered, 16)] = value
-    table: Table = {}
+    alone: Table = {}
+    families: dict[str, Table] = {}
     for string in game.strings:
         id = string.key if string.key is not None else locations.get(string.address)
         text = definitions.get(id) if id is not None else None
-        if isinstance(text, str):
-            table[toml_key(string.name)] = plain_text(text)
-    return {"": table}
+        if not isinstance(text, str):
+            continue
+        key = string.name.lower()
+        family, _, rest = key.partition("_")
+        if rest:
+            families.setdefault(family, {})[toml_key(rest)] = plain_text(text)
+        else:
+            alone[toml_key(key)] = plain_text(text)
+    for family in families:
+        if toml_key(family) in alone:
+            raise ValueError(f"string {family} is also the name of a family")
+    return {"": alone, **families}
 
 
 def spells_section(stack: PatchStack) -> dict[str, Table]:
@@ -189,17 +201,16 @@ def _notes_table(settings: Json) -> Table | None:
     return table
 
 
-def layout_section(settings: Json) -> dict[str, Table]:
-    """Returns layout.toml: [notes], where and how translator notes show,
-    and [layout], the font."""
-    tables: dict[str, Table] = {}
+def notes_section(settings: Json) -> dict[str, Table]:
+    """Returns notes.toml: where and how translator notes show."""
     notes = _notes_table(settings)
-    if notes is not None:
-        tables["notes"] = notes
+    return {"": notes} if notes is not None else {}
+
+
+def layout_section(settings: Json) -> dict[str, Table]:
+    """Returns layout.toml: the font."""
     font = settings.get("font") if isinstance(settings, dict) else None
-    if isinstance(font, str):
-        tables["layout"] = {"font": font}
-    return tables
+    return {"": {"font": font}} if isinstance(font, str) else {}
 
 
 def _lines_of(value: Json) -> list[Json] | None:
@@ -288,6 +299,7 @@ def translation(game: Game, stack: PatchStack, source: str) -> dict[str, str]:
         "stages.toml": stages_section(stack),
         "music.toml": music_section(game, stack),
         "layout.toml": layout_section(settings),
+        "notes.toml": notes_section(settings),
         **script_files(game, stack),
     }
     header = f"Imported from thpatch's lang_en at {source}; do not edit."
@@ -301,4 +313,4 @@ def latin_translation(game: Game, stack: PatchStack, source: str) -> dict[str, s
     if not stack.has(BASE_TSA):
         return None
     header = f"Imported from thpatch's {BASE_TSA} at {source}; do not edit."
-    return {"layout.toml": toml_file(header, {"layout": {"latin": True}})}
+    return {"layout.toml": toml_file(header, {"": {"latin": True}})}
