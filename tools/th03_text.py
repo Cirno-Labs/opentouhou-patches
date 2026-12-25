@@ -12,7 +12,8 @@
     th03_text.py check TRANSLATION GAME_DIR STRINGS_H
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H, and
-        script rows that reach the right edge.
+        script rows that reach the right edge, counting the text of the
+        block a line edit carries as part of its span.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -295,12 +296,18 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     seen_strings: set[str] = set()
     used: dict[str, set[str]] = {}
     section = None
+    # A line edit's text, with the text of the block after it when that
+    # goes into the same span: where, room, text.
+    pending: tuple[str, int, str] | None = None
     text = translation.read_text(encoding="utf-8")
     for number, raw in enumerate(text.splitlines(), 1):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
             continue
         where = f"{translation.name}:{number}"
+        if pending and line[0] not in " \t":
+            problems += check_rows(*pending)
+            pending = None
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
             continue
@@ -313,7 +320,16 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         if not line.replace("\uff5e", "").isascii():
             print(f"{where}: not printable ASCII")
             problems += 1
-        if line[0] in " \t" or line.split()[0] in ("game", "language"):
+        if line[0] in " \t":
+            block_text = line.split(None, 1) + [""]
+            if pending and block_text[0] == "text":
+                block_text = block_text[1].replace("\\s", " ")
+                if SCRIPT_SECTION.fullmatch(f"[{section}]"):
+                    pending = (pending[0], pending[1], pending[2] + block_text)
+                else:
+                    problems += check_rows(where, pending[1], block_text)
+            continue
+        if line.split()[0] in ("game", "language"):
             continue
         words = line.split()
         if section == "strings":
@@ -343,15 +359,13 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 problems += 1
             used.setdefault(section, set()).add(words[1])
             room = row_room(section) if words[0] == "line" else None
-            rows = (line.split(None, 2) + [""])[2].replace("\\s", " ")
-            for row in rows.split("\\n") if room else []:
-                width = columns(row)
-                if width > room:
-                    print(f"{where}: row is {width} columns, over {room}")
-                    problems += 1
+            if room:
+                pending = (where, room, (line.split(None, 2) + [""])[2].replace("\\s", " "))
         else:
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
+    if pending:
+        problems += check_rows(*pending)
     for key in strings:
         if key not in seen_strings:
             print(f"missing string {key}")
@@ -379,6 +393,17 @@ def columns(text: str) -> int:
     return len(text.encode("cp932", "replace"))
 
 
+def check_rows(where: str, room: int, text: str) -> int:
+    """Reports the rows of text, split at \\n, that take more than room."""
+    problems = 0
+    for row in text.split("\\n"):
+        width = columns(row)
+        if width > room:
+            print(f"{where}: row is {width} columns, over {room}")
+            problems += 1
+    return problems
+
+
 def row_room(section: str) -> int | None:
     """The columns a row of a section's lines may take, if it is limited."""
     if SCRIPT_SECTION.fullmatch(f"[{section}]"):
@@ -402,15 +427,18 @@ def wrap(words: str, first: int, width: int) -> str:
 
 
 def indent(translation: pathlib.Path) -> int:
-    """Lays out the script lines: labels to LABEL_WIDTH, rows to ROW_WIDTH."""
+    """Lays out the script lines: labels to LABEL_WIDTH, rows to ROW_WIDTH.
+    A line with a block after it is left as written."""
     out = []
     width = 0
     script = False
-    for raw in translation.read_text(encoding="utf-8").splitlines():
+    lines = translation.read_text(encoding="utf-8").splitlines()
+    for number, raw in enumerate(lines):
         if raw.startswith("["):
             script = bool(SCRIPT_SECTION.fullmatch(raw.strip()))
         match = re.match(r"line (\S+)\s+(.*)", raw)
-        if script and match and not match.group(2).startswith("\\s"):
+        block = number + 1 < len(lines) and lines[number + 1][:1] in (" ", "\t")
+        if script and match and not block and not match.group(2).startswith("\\s"):
             key, text = match.groups()
             speaker = SPEAKER.fullmatch(text)
             if text.startswith("> "):
