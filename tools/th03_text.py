@@ -304,11 +304,17 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
             continue
-        if line[0] in " \t" or line.split()[0] in ("game", "language"):
-            continue
+        if "~" in line:
+            print(f"{where}: ~ draws as an overline: write \uff5e")
+            problems += 1
+        if section != "strings" and "%" in line:
+            print(f"{where}: % outside [strings]")
+            problems += 1
         if not line.replace("\uff5e", "").isascii():
             print(f"{where}: not printable ASCII")
             problems += 1
+        if line[0] in " \t" or line.split()[0] in ("game", "language"):
+            continue
         words = line.split()
         if section == "strings":
             key, _, value = line.partition("=")
@@ -336,13 +342,13 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 print(f"{where}: [{section}] has no key {words[1:2]}")
                 problems += 1
             used.setdefault(section, set()).add(words[1])
-            if words[0] == "line" and SCRIPT_SECTION.fullmatch(f"[{section}]"):
-                rows = (line.split(None, 2) + [""])[2].replace("\\s", " ")
-                for row in rows.split("\\n"):
-                    width = columns(row)
-                    if width > ROW_WIDTH:
-                        print(f"{where}: row is {width} columns, over {ROW_WIDTH}")
-                        problems += 1
+            room = row_room(section) if words[0] == "line" else None
+            rows = (line.split(None, 2) + [""])[2].replace("\\s", " ")
+            for row in rows.split("\\n") if room else []:
+                width = columns(row)
+                if width > room:
+                    print(f"{where}: row is {width} columns, over {room}")
+                    problems += 1
         else:
             print(f"{where}: not an edit: {words[0]}")
             problems += 1
@@ -371,6 +377,17 @@ ROW_WIDTH = 59
 def columns(text: str) -> int:
     """The half-width columns that text takes; a wave dash takes two."""
     return len(text.encode("cp932", "replace"))
+
+
+def row_room(section: str) -> int | None:
+    """The columns a row of a section's lines may take, if it is limited."""
+    if SCRIPT_SECTION.fullmatch(f"[{section}]"):
+        return ROW_WIDTH
+    if section == "music.txt":
+        return MUSIC_LINE_LENGTH
+    if section.upper() in winner_paths():
+        return WINNER_LINE_SIZE - 2
+    return None
 
 
 def wrap(words: str, first: int, width: int) -> str:
