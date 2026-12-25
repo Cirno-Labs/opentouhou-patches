@@ -75,8 +75,8 @@ MUSIC_ROOM_TRACK_1_12          = No.12     Civilization of Magic\s\s\s\s\s
 MUSIC_ROOM_TRACK_1_13          = No.13         Astral Angel\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_1_14          = No.14             Iris\s\s\s\s\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_QUIT_1              = \s\s\s\s\s\s\s\s\s\s\sBack to title\s\s\s\s\s\s\s\s\s\s\s\s
-MUSIC_ROOM_TRACK_2_1           = No.1 Eastern Wonderland ~ Pure Land\s
-MUSIC_ROOM_TRACK_2_2           = No.2     Hakurei ~ Eastern Wind\s\s\s\s\s
+MUSIC_ROOM_TRACK_2_1           = No.1 Eastern Wonderland ～ Pure Land\s
+MUSIC_ROOM_TRACK_2_2           = No.2     Hakurei ～ Eastern Wind\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_3           = No.3      She's in a temper!!\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_4           = No.4        End of Daylight\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_5           = No.5       Power of Darkness\s\s\s\s\s\s\s\s
@@ -84,7 +84,7 @@ MUSIC_ROOM_TRACK_2_6           = No.6       Illusory Dreamland\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_7           = No.7       Staking Your Life\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_8           = No.8    Himorogi, Burning Violet\s\s\s\s
 MUSIC_ROOM_TRACK_2_9           = No.9       Love-Colored Magic\s\s\s\s\s\s\s
-MUSIC_ROOM_TRACK_2_10          = No.10Eastern Wonderland ~ Wild Dance
+MUSIC_ROOM_TRACK_2_10          = No.10Eastern Wonderland ～ Wild Dance
 MUSIC_ROOM_TRACK_2_11          = No.11       Complete Darkness\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_12          = No.12          Extra Love\s\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_13          = No.13     The Tank Girl's Dream\s\s\s\s\s
@@ -99,11 +99,11 @@ MUSIC_ROOM_TRACK_3_2           = No.2           Selection\s\s\s\s\s\s\s\s\s\s\s\
 MUSIC_ROOM_TRACK_3_3           = No.3     Eastern Youkai Romance\s\s\s\s\s
 MUSIC_ROOM_TRACK_3_4           = No.4         Reincarnation\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_3_5           = No.5           Dim. Dream\s\s\s\s\s\s\s\s\s\s\s
-MUSIC_ROOM_TRACK_3_6           = No.6    Tabula rasa ~ Empty Girl\s\s\s\s
+MUSIC_ROOM_TRACK_3_6           = No.6    Tabula rasa ～ Empty Girl\s\s\s\s
 MUSIC_ROOM_TRACK_3_7           = No.7       Maniacal Princess\s\s\s\s\s\s\s\s
-MUSIC_ROOM_TRACK_3_8           = No.8  Vanishing Dream ~ Lost Dream\s\s
-MUSIC_ROOM_TRACK_3_9           = No.9     Dream Game ~ Dream War\s\s\s\s\s
-MUSIC_ROOM_TRACK_3_10          = No.10   Showdown! ~ Fight it out!\s\s\s
+MUSIC_ROOM_TRACK_3_8           = No.8  Vanishing Dream ～ Lost Dream\s\s
+MUSIC_ROOM_TRACK_3_9           = No.9     Dream Game ～ Dream War\s\s\s\s\s
+MUSIC_ROOM_TRACK_3_10          = No.10   Showdown! ～ Fight it out!\s\s\s
 MUSIC_ROOM_TRACK_3_11          = No.11        Sailor of Time\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_3_12          = No.12      Strawberry Crisis!!\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_3_13          = No.13   Non-Unified Magic Worlds\s\s\s\s
@@ -119,7 +119,7 @@ MUSIC_ROOM_TRACK_3_22          = Unused.1        Wind of Time\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_3_23          = Unused.2       Starbow Dream\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_3_24          = Unused.3       Phantasmagoria\s\s\s\s\s\s\s
 MUSIC_ROOM_QUIT_3              = \s\s\s\s\s\s\s\s\s\s\sBack to title\s\s\s\s\s\s\s\s\s\s\s\s
-MUSIC_ROOM_TRACK_4_1           = No.1  Gensokyo ~ Lotus Land Story\s\s\s
+MUSIC_ROOM_TRACK_4_1           = No.1  Gensokyo ～ Lotus Land Story\s\s\s
 MUSIC_ROOM_TRACK_4_2           = No.2         Witching Dream\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_4_3           = No.3         Selene's light\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_4_4           = No.4       Decoration Battle\s\s\s\s\s\s\s\s
@@ -222,15 +222,15 @@ VERDICT_STAGE_6                = Stage 6\s
 VERDICT_FINAL_SCORE            = Final score
 NAME_ENTRY_SLOW_NOTICE         = Scores aren't recorded when playing in slow mode
 ALL_CAST_1                     = \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sProject of TOUHOU    All Cast
-ALL_CAST_2                     = No.1 Touhou Reiiden ~Highly Responsive to Prayers    1996,1997\s\s
+ALL_CAST_2                     = No.1 Touhou Reiiden ～Highly Responsive to Prayers    1996,1997\s\s
 ALL_CAST_3                     = \s\s\s\s\s\sReimu Hakurei                           ( Shaman )
-ALL_CAST_4                     = No.2 Touhou Fuumaroku ~The story of eastern wonderland 1997
+ALL_CAST_4                     = No.2 Touhou Fuumaroku ～The story of eastern wonderland 1997
 ALL_CAST_5                     = \s\s\s\s\s\sReimu Hakurei                           ( Shaman )
 ALL_CAST_6                     = \s\s\s\s\s\s\s\s\sRika                                ( Engineer )
 ALL_CAST_7                     = \s\s\s\s\s\s\s\s\sMeira                                ( Samurai )
 ALL_CAST_8                     = \s\s\s\s\sMarisa Kirisame                         ( Sorceress )
 ALL_CAST_9                     = \s\s\s\s\s\s\s\s\sMima                                 ( Ghost )
-ALL_CAST_10                    = No.3 Touhou Yumejikuu ~The Phantasmagoria of Dim.Dream... 1997
+ALL_CAST_10                    = No.3 Touhou Yumejikuu ～The Phantasmagoria of Dim.Dream... 1997
 ALL_CAST_11                    = \s\s\s\s\s\sReimu Hakurei                           ( Shaman )
 ALL_CAST_12                    = \s\s\s\s\sMarisa Kirisame                         ( Sorceress )
 ALL_CAST_13                    = \s\s\s\s\s\s\s\s\sMima                                  ( Ghost )
@@ -240,7 +240,7 @@ ALL_CAST_16                    = \s\s\s\s\sKana Anaberal                        
 ALL_CAST_17                    = \s\s\s\s\sRikako Asakura                          ( Scientist )
 ALL_CAST_18                    = \s\s\sTiyuri Kitashirakawa                  ( Assistant professor )
 ALL_CAST_19                    = \s\s\s\s\sYumemi Okazaki                          ( Professor )
-ALL_CAST_20                    = No.4 Touhou Gensoukyou ~Lotus Land Story                1998\s
+ALL_CAST_20                    = No.4 Touhou Gensoukyou ～Lotus Land Story                1998\s
 ALL_CAST_21                    = \s\s\s\s\s\sReimu Hakurei                           ( Shaman )
 ALL_CAST_22                    = \s\s\s\s\sMarisa Kirisame                         ( Sorceress )
 ALL_CAST_23                    = \s\s\s\s\s\s\s\sOrange                             ( Oriental demon )
@@ -249,7 +249,7 @@ ALL_CAST_25                    = \s\s\s\s\s\s\s\sElliy                          
 ALL_CAST_26                    = \s\s\s\s\s\s\s\s\sYuka                              ( Oriental demon )
 ALL_CAST_27                    = \s\s\s\s\s\s\s\sMugetu                                 ( Maid )
 ALL_CAST_28                    = \s\s\s\s\s\s\s\sGengetu                                ( Demon )
-ALL_CAST_29                    = No.5 Touhou Kaikidan ~Mystic Square                    1998\s
+ALL_CAST_29                    = No.5 Touhou Kaikidan ～Mystic Square                    1998\s
 ALL_CAST_30                    = \s\s\s\s\s\sReimu Hakurei                           ( Shaman )
 ALL_CAST_31                    = \s\s\s\s\sMarisa Kirisame                         ( Sorceress )
 ALL_CAST_32                    = \s\s\s\s\s\s\s\s\sMima                                  ( Ghost )
@@ -270,7 +270,7 @@ ALL_CAST_46                    = \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\
 ALL_CAST_47                    = \s\s\s\s\s\s\s\s\s\s\s\s\sand all test player and you ...\s
 
 [main/_DM00.TX2]
-line 0.0.0   Reimu: Umm~ Is this the right
+line 0.0.0   Reimu: Umm～ Is this the right
 line 0.0.1   \s\s\s\s\s\s\sspot?
 line 0.1.0   Reimu: So how do you open the
 line 0.1.1   \s\s\s\s\s\s\sgate to Makai,\n\s\s\s\s\s\s\sanyway?
@@ -288,7 +288,7 @@ line 0.8.0   Sara: ...
 after 0.8.0
   gaiji 5
 line 0.9.0   Sara: Wait, are you ignoring\n\s\s\s\s\s\sme?
-line 0.10.0  Reimu: No way~ I just have to
+line 0.10.0  Reimu: No way～ I just have to
 line 0.10.1  \s\s\s\s\s\s\sbeat you, right?
 after 0.10.1
   gaiji 3
@@ -298,7 +298,7 @@ after 0.11.1
   gaiji 5
 line 0.12.0  Sara: Well, you're my first
 line 0.12.1  \s\s\s\s\s\sprey in quite a while...
-line 0.13.0  Reimu: You sure love this,\n\s\s\s\s\s\s\shuh~
+line 0.13.0  Reimu: You sure love this,\n\s\s\s\s\s\s\shuh～
 after 0.13.0
   gaiji 9
 line 0.14.0  Sara: Now then, shall we?
@@ -312,7 +312,7 @@ after 0.16.1
   gaiji 9
 line 0.17.0  Reimu: Well, can't argue with\n\s\s\s\s\s\s\sthat.
 line 1.0.0   Marisa: I've always wanted to
-line 1.0.1   \s\s\s\s\s\s\s\ssee Makai just once~
+line 1.0.1   \s\s\s\s\s\s\s\ssee Makai just once～
 after 1.0.1
   gaiji 6
 line 1.1.0   Marisa: So, how do I get
@@ -322,7 +322,7 @@ after 1.1.1
 line 1.2.0   ??: Hold it right there!!
 line 1.3.0   Marisa: ?!
 line 1.4.0   Sara: I won't let you into\n\s\s\s\s\s\sMakai!
-line 1.5.0   Marisa: Oh, thank goodness~
+line 1.5.0   Marisa: Oh, thank goodness～
 after 1.5.0
   gaiji 6
 line 1.6.0   Sara: ?!
@@ -338,14 +338,14 @@ line 1.10.0  Sara: Not a chance.
 line 1.11.0  Marisa: Then I won't hold\n\s\s\s\s\s\s\s\sback.
 after 1.11.0
   gaiji 19
-line 1.12.0  Marisa: Well then, I'm off~
+line 1.12.0  Marisa: Well then, I'm off～
 after 1.12.0
   gaiji 6
-line 1.13.0  Sara: Ugh~
+line 1.13.0  Sara: Ugh～
 after 1.13.0
   gaiji 9
 line 2.0.0   Mima: Now, who could be hiding
-line 2.0.1   \s\s\s\s\s\sover there~
+line 2.0.1   \s\s\s\s\s\sover there～
 after 2.0.1
   gaiji 18
 line 2.1.0   ??: ?!
@@ -368,11 +368,11 @@ after 2.10.0
   gaiji 3
 line 2.11.0  Sara: You'll regret this!!
 line 2.12.0  Mima: So, regret fighting me?
-line 2.13.0  Sara: Waaah~
+line 2.13.0  Sara: Waaah～
 after 2.13.0
   gaiji 9
 line 3.0.0   Yuuka: I smell something weak
-line 3.0.1   \s\s\s\s\s\s\saround here~
+line 3.0.1   \s\s\s\s\s\s\saround here～
 line 3.1.0   ??: What's that supposed to\n\s\s\s\smean?
 line 3.2.0   Yuuka: See?
 after 3.2.0
@@ -441,10 +441,10 @@ line 0.16.0  Luize: How frustrating. I
 line 0.16.1  \s\s\s\s\s\s\swanted to go to the\n\s\s\s\s\s\s\shuman world...
 after 0.16.1
   gaiji 9
-line 0.17.0  Reimu: Bye-bye~
+line 0.17.0  Reimu: Bye-bye～
 after 0.17.0
   gaiji 19
-line 1.0.0   Marisa: So, am I there yet~?
+line 1.0.0   Marisa: So, am I there yet～?
 line 1.1.0   ??: My, how unusual.
 after 1.1.0
   gaiji 3
@@ -473,7 +473,7 @@ after 1.9.0
 line 1.10.0  Luize: Then I won't hold\n\s\s\s\s\s\s\sback.
 after 1.10.0
   gaiji 6
-line 1.11.0  Luize: Ooh, you're strong~
+line 1.11.0  Luize: Ooh, you're strong～
 after 1.11.0
   gaiji 9
 line 1.12.0  Marisa: I wouldn't come to a
@@ -500,7 +500,7 @@ line 2.8.0   Luize: I shouldn't have done\n\s\s\s\s\s\s\sthat.
 after 2.8.0
   gaiji 9
 line 2.9.0   Mima: What was that all\n\s\s\s\s\s\sabout...
-line 3.0.0   Yuuka: We're here~
+line 3.0.0   Yuuka: We're here～
 after 3.0.0
   gaiji 6
 line 3.1.0   ??: My, and who might you be?
@@ -555,7 +555,7 @@ line 0.11.0  Reimu: Now, where to next?
 after 0.11.0
   gaiji 6
 line 1.0.0   Marisa: These Makai folks
-line 1.0.1   \s\s\s\s\s\s\s\saren't so tough after\n\s\s\s\s\s\s\s\sall~...
+line 1.0.1   \s\s\s\s\s\s\s\saren't so tough after\n\s\s\s\s\s\s\s\sall～...
 line 1.1.0   ??: That's far enough!
 line 1.2.0   Alice: You're overdoing it a
 line 1.2.1   \s\s\s\s\s\s\sbit. Can't you behave a
@@ -615,7 +615,7 @@ after 3.9.1
 line 3.10.0  Alice: *sniff sniff sniff*
 after 3.10.0
   gaiji 9
-line 3.11.0  Yuuka: Okay, onward~
+line 3.11.0  Yuuka: Okay, onward～
 after 3.11.0
   gaiji 6
 
@@ -647,7 +647,7 @@ line 0.10.0  Reimu: I wonder how I'd even
 line 0.10.1  \s\s\s\s\s\s\smanage to lose.
 after 0.10.1
   gaiji 3
-line 0.11.0  Yuki: That ticks me off~
+line 0.11.0  Yuki: That ticks me off～
 after 0.11.0
   gaiji 20
 line 0.11.1  \s\s\s\s\s\sMai, let's take her\n\s\s\s\s\s\sdown!!
@@ -684,7 +684,7 @@ line 1.14.0  Mai: .....
 after 1.14.0
   gaiji 6
 line 2.0.0   Mima: I might be getting a\n\s\s\s\s\s\slittle tired.
-line 2.1.0   ??: Why not take a rest~?
+line 2.1.0   ??: Why not take a rest～?
 line 2.2.0   Yuki: Nice to meet you, guest
 line 2.2.1   \s\s\s\s\s\sfrom another world.
 after 2.2.1
@@ -706,7 +706,7 @@ line 2.9.1   \s\s\s\s\stake care of her...
 delete 2.9.2
 line 2.10.0  Yuki: Mai?
 line 2.11.0  Mima: Looks like you mean\n\s\s\s\s\s\sbusiness.
-line 2.12.0  Yuki: That ticks me off~
+line 2.12.0  Yuki: That ticks me off～
 after 2.12.0
   gaiji 20
 line 2.12.1  \s\s\s\s\s\sMai, let's take her\n\s\s\s\s\s\sdown!!
@@ -723,7 +723,7 @@ line 3.2.0   Yuki: Nice to meet you, guest
 line 3.2.1   \s\s\s\s\s\sfrom another world.
 after 3.2.1
   gaiji 6
-line 3.3.0   Yuuka: Are you really strong~?
+line 3.3.0   Yuuka: Are you really strong～?
 line 3.4.0   ??: ...
 line 3.5.0   Mai: ......?
 line 3.6.0   Yuki: We'll be your
@@ -797,10 +797,10 @@ line 0.22.1  \s\s\s\s\s\s\syou've got one!\n\s\s\s\s\s\s\sBring it on!!
 line 0.23.0  Yumeko: Heh heh heh.
 after 0.23.0
   gaiji 6
-line 0.24.0  Yumeko: Lady Shinki~
+line 0.24.0  Yumeko: Lady Shinki～
 after 0.24.0
   gaiji 9
-line 0.24.1  \s\s\s\s\s\s\s\sI'm so sorry~
+line 0.24.1  \s\s\s\s\s\s\s\sI'm so sorry～
 after 0.24.1
   gaiji 9
   gaiji 9
@@ -861,10 +861,10 @@ after 1.21.0
   gaiji 6
 line 1.22.0  Yumeko: But maybe you'd better
 line 1.22.1  \s\s\s\s\s\s\s\sget ready yourself?
-line 1.23.0  Yumeko: Lady Shinki~
+line 1.23.0  Yumeko: Lady Shinki～
 after 1.23.0
   gaiji 9
-line 1.23.1  \s\s\s\s\s\s\s\sI'm so sorry~
+line 1.23.1  \s\s\s\s\s\s\s\sI'm so sorry～
 after 1.23.1
   gaiji 9
   gaiji 9
@@ -918,10 +918,10 @@ line 2.21.1  \s\s\s\s\s\smore right here.
 line 2.22.0  Yumeko: Heh heh heh.
 after 2.22.0
   gaiji 6
-line 2.23.0  Yumeko: Lady Shinki~
+line 2.23.0  Yumeko: Lady Shinki～
 after 2.23.0
   gaiji 9
-line 2.23.1  \s\s\s\s\s\s\s\sI'm so sorry~
+line 2.23.1  \s\s\s\s\s\s\s\sI'm so sorry～
 after 2.23.1
   gaiji 9
   gaiji 9
@@ -970,10 +970,10 @@ line 3.19.0  Yumeko: Oh yes, I'll play with\n\s\s\s\s\s\s\s\syou!!
 line 3.20.0  Yuuka: Hmph, how cheeky.
 line 3.21.0  Yumeko: The crime of insulting
 line 3.21.1  \s\s\s\s\s\s\s\sus can only be paid\n\s\s\s\s\s\s\s\sfor with death!!
-line 3.22.0  Yumeko: Lady Shinki~
+line 3.22.0  Yumeko: Lady Shinki～
 after 3.22.0
   gaiji 9
-line 3.22.1  \s\s\s\s\s\s\s\sI'm so sorry~
+line 3.22.1  \s\s\s\s\s\s\s\sI'm so sorry～
 after 3.22.1
   gaiji 9
   gaiji 9
@@ -1153,11 +1153,11 @@ line 0.8.2   \s\s\s\s\s\s\sreading it!!
 line 0.9.0   Reimu: Amazing?
 line 0.10.0  Alice: That's right, I'll show
 line 0.10.1  \s\s\s\s\s\s\syou right now!!
-line 0.11.0  Reimu: Like I told you~ You
+line 0.11.0  Reimu: Like I told you～ You
 line 0.11.1  \s\s\s\s\s\s\scan't beat me.
 after 0.11.1
   gaiji 6
-line 0.12.0  Alice: Ugh~ I'm never fighting
+line 0.12.0  Alice: Ugh～ I'm never fighting
 line 0.12.1  \s\s\s\s\s\s\syou again.
 after 0.12.1
   gaiji 9
@@ -1180,7 +1180,7 @@ line 1.11.0  Marisa: Guess I really
 line 1.11.1  \s\s\s\s\s\s\s\scouldn't master that\n\s\s\s\s\s\s\s\smagic.
 after 1.11.1
   gaiji 9
-line 1.12.0  Alice: Why can't I beat you~
+line 1.12.0  Alice: Why can't I beat you～
 after 1.12.0
   gaiji 9
 line 2.0.0   Alice: So you've finally come.
@@ -1212,7 +1212,7 @@ after 2.11.1
 line 3.0.0   Alice: So you've finally come.
 line 3.1.0   Yuuka: ?!
 line 3.2.0   Alice: Long time no see.
-line 3.3.0   Yuuka: Long time~
+line 3.3.0   Yuuka: Long time～
 after 3.3.0
   gaiji 6
 line 3.3.1   \s\s\s\s\s\s\sWhat brings you all the
@@ -1234,7 +1234,7 @@ line 3.11.0  Yuuka: You were a little
 line 3.11.1  \s\s\s\s\s\s\sstrong, but not as\n\s\s\s\s\s\s\sstrong as me.
 after 3.11.1
   gaiji 6
-line 3.12.0  Alice: You're way too\n\s\s\s\s\s\s\sstrong~
+line 3.12.0  Alice: You're way too\n\s\s\s\s\s\s\sstrong～
 after 3.12.0
   gaiji 9
   gaiji 9
@@ -1252,10 +1252,10 @@ line 0.6.0   Mai: What's with that strength\n\s\s\s\s\sof yours?
 after 0.6.0
   gaiji 9
 line 0.7.0   Reimu: Next, I'd like to see
-line 0.7.1   \s\s\s\s\s\s\swhere the bigwigs of\n\s\s\s\s\s\s\sMakai hang out~
+line 0.7.1   \s\s\s\s\s\s\swhere the bigwigs of\n\s\s\s\s\s\s\sMakai hang out～
 after 0.7.1
   gaiji 6
-line 0.8.0   Mai: I'll show you the way~
+line 0.8.0   Mai: I'll show you the way～
 after 0.8.0
   gaiji 9
 line 1.0.0   Mai: ......
@@ -1285,7 +1285,7 @@ line 2.6.0   Mai: You're too strong...
 after 2.6.0
   gaiji 9
 line 2.7.0   Mima: Let's just leave the\n\s\s\s\s\s\sweaklings be.
-line 2.8.0   Mai: That's sooo\n\s\s\s\s\sfrustrating~
+line 2.8.0   Mai: That's sooo\n\s\s\s\s\sfrustrating～
 after 2.8.0
   gaiji 9
 line 3.0.0   Mai: ......
@@ -1297,17 +1297,17 @@ line 3.4.0   Mai: This time I'll take you\n\s\s\s\s\sdown!!
 line 3.5.0   Yuuka: That was fairly fun.
 after 3.5.0
   gaiji 6
-line 3.6.0   Mai: Just what are you~?
+line 3.6.0   Mai: Just what are you～?
 after 3.6.0
   gaiji 9
 line 3.7.0   Yuuka: Me?
-line 3.7.1   \s\s\s\s\s\s\sI wonder what I am~
-line 3.8.0   Mai: I lost to someone like\n\s\s\s\s\sthis~
+line 3.7.1   \s\s\s\s\s\s\sI wonder what I am～
+line 3.8.0   Mai: I lost to someone like\n\s\s\s\s\sthis～
 after 3.8.0
   gaiji 9
 
 [main/_DM09.TX2]
-line 0.0.0   Yuki: You~!
+line 0.0.0   Yuki: You～!
 line 0.1.0   Yuki: ......
 line 0.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
 line 0.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
@@ -1317,40 +1317,40 @@ after 0.5.0
   gaiji 9
 line 0.6.0   Reimu: Now then, how about you
 line 0.6.1   \s\s\s\s\s\s\sshow me the way ahead?
-line 0.7.0   Yuki: Waaah~
+line 0.7.0   Yuki: Waaah～
 after 0.7.0
   gaiji 9
-line 1.0.0   Yuki: You~!
+line 1.0.0   Yuki: You～!
 line 1.1.0   Yuki: ......
 line 1.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
 line 1.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
 line 1.4.0   Marisa: Don't keep me waiting
 line 1.4.1   \s\s\s\s\s\s\s\sso much.
-line 1.5.0   Yuki: Why are you so strong~
+line 1.5.0   Yuki: Why are you so strong～
 after 1.5.0
   gaiji 9
 delete 1.5.1
-line 1.6.0   Marisa: Now, next stop's up\n\s\s\s\s\s\s\s\sahead, I guess~
-line 1.7.0   Yuki: Waaah~
+line 1.6.0   Marisa: Now, next stop's up\n\s\s\s\s\s\s\s\sahead, I guess～
+line 1.7.0   Yuki: Waaah～
 after 1.7.0
   gaiji 9
-line 2.0.0   Yuki: You~!
+line 2.0.0   Yuki: You～!
 line 2.1.0   Yuki: ......
 line 2.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
 line 2.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
 line 2.4.0   Mima: As promised, I'll guide
 line 2.4.1   \s\s\s\s\s\syou to the afterlife.
-line 2.5.0   Yuki: Have mercy~
+line 2.5.0   Yuki: Have mercy～
 after 2.5.0
   gaiji 9
 line 2.6.0   Mima: Your friend's already
-line 2.6.1   \s\s\s\s\s\swaiting for you, after\n\s\s\s\s\s\sall~
+line 2.6.1   \s\s\s\s\s\swaiting for you, after\n\s\s\s\s\s\sall～
 after 2.6.1
   gaiji 6
-line 2.7.0   Yuki: Waaah~
+line 2.7.0   Yuki: Waaah～
 after 2.7.0
   gaiji 9
-line 3.0.0   Yuki: You~!
+line 3.0.0   Yuki: You～!
 line 3.1.0   Yuki: ......
 line 3.2.0   Yuki: How dare you do that to\n\s\s\s\s\s\sher!!
 line 3.3.0   Yuki: Now I'm getting\n\s\s\s\s\s\sserious!!
@@ -1374,10 +1374,10 @@ after 2
   gaiji 9
 line 3   Shinki: You've got a long way to go. Come back when you're ready!!
 line 4   \s\s\s\s\s\s\s\s......And after that
-line 5   Reimu:  Aww, there are so many monsters here~
+line 5   Reimu:  Aww, there are so many monsters here～
 after 5
   gaiji 9
-line 6   \s\s\s\s\s\s\s\sAnd this is a shrine~
+line 6   \s\s\s\s\s\s\s\sAnd this is a shrine～
 after 6
   gaiji 9
   gaiji 9
@@ -1404,14 +1404,14 @@ after 2
   gaiji 9
 line 3   Shinki: You've got a long way to go. Come back when you're ready!!
 line 4   \s\s\s\s\s\s\s\s......And after that
-line 5   Marisa: Ugh, that's so frustrating~
+line 5   Marisa: Ugh, that's so frustrating～
 after 5
   gaiji 9
 line 6   Marisa: ......
 line 7   Marisa: Oh well, I'm not going back to Makai anyway.
 after 7
   gaiji 6
-line 8   \s\s\s\s\s\s\s\sI don't want to fight her again~
+line 8   \s\s\s\s\s\s\s\sI don't want to fight her again～
 line 9   \s\s\s\s\s\s\s\sMaybe I'll just live in peace again.
 after 9
   gaiji 6
@@ -1424,13 +1424,13 @@ after 11
 line 12  Marisa: Training! It's time for training!
 line 13  \s\s\s\s\s\s\s\sI can't lose to her!!
 line 14  Marisa: Let's go, Reimu! Training time!!
-line 15  Reimu:  Wait, why me too~
+line 15  Reimu:  Wait, why me too～
 after 15
   gaiji 9
 line 16  Marisa: Quit complaining and just follow me!
 after 16
   gaiji 20
-line 17  Reimu:  I told you, I hate training~
+line 17  Reimu:  I told you, I hate training～
 after 17
   gaiji 9
   gaiji 9
@@ -1452,7 +1452,7 @@ line 4   \s\s\s\s\s\s\s\s......And after that
 line 5   Mima:   Aah, I lost...
 line 6   Mima:   I've still got a long way to go too...
 line 7   Mima:   ......
-line 8   Mima:   Well, I mean, she WAS a god~
+line 8   Mima:   Well, I mean, she WAS a god～
 after 8
   gaiji 9
   gaiji 9
@@ -1463,12 +1463,12 @@ after 10
 line 11  Mima:   For now, I guess I'll go pick on Reimu.
 after 11
   gaiji 6
-line 12  Reimu:  What are you here for this time~
+line 12  Reimu:  What are you here for this time～
 after 12
   gaiji 9
   gaiji 9
-line 13  Mima:   Well~ I'm bored, so I thought I'd wreck this place (the shrine).
-line 14  Reimu:  What kind of crazy talk is that in the middle of the night~
+line 13  Mima:   Well～ I'm bored, so I thought I'd wreck this place (the shrine).
+line 14  Reimu:  What kind of crazy talk is that in the middle of the night～
 after 14
   gaiji 9
   gaiji 9
@@ -1476,7 +1476,7 @@ line 15  \s\s\s\s\s\s\s\sGo home, go home.
 line 16  Mima:   I told you, I'm bored.
 after 16
   gaiji 6
-line 17  Reimu:  What is with you~
+line 17  Reimu:  What is with you～
 after 17
   gaiji 9
 line 18  \s\s\s\s\s\s\s\sMima, who (supposedly) won't be satisfied until she beats Shinki.
@@ -1525,14 +1525,14 @@ line 20  \s\s\s\s\s\s\s\s---------------------------------------------
 
 [op/_ED10.TXT]
 line 0   Reimu:  All bark and no bite!
-line 1   Shinki: Why are you so strong~
+line 1   Shinki: Why are you so strong～
 after 1
   gaiji 9
 line 2   Reimu:  I'm normal. Totally normal.
 after 2
   gaiji 6
 line 3   Shinki: Anyway, what was it you came to Makai for again?
-line 4   Reimu:  Like I said~!
+line 4   Reimu:  Like I said～!
 line 5   \s\s\s\s\s\s\s\sLately, monsters keep coming to the human world way too much!
 line 6   Reimu:  If you're Makai's god, then do something about it!!
 line 7   Shinki: I suppose I have no choice. In honor of your strength, I'll take care of it...
@@ -1559,7 +1559,7 @@ line 17  Reimu:  ....
 line 18  Reimu:  For now, I guess I'll sweep the shrine grounds...
 line 19  Reimu:  ......
 line 20  Reimu:  Haaah, I ended up bored after all...
-line 21  Reimu:  Nothing's as boring as peace~
+line 21  Reimu:  Nothing's as boring as peace～
 line 22  Reimu:  ...Hmmm.
 line 23  Reimu:  ...Huh?
 line 24  Reimu:  What's that? Something's shining over there...
@@ -1591,7 +1591,7 @@ line 39  \s\s\s\s\s\s\s\sAll of a sudden there are more and more monsters!
 after 39
   gaiji 9
   gaiji 9
-line 40  Reimu:  That woman (Shinki) had better keep her promise~!
+line 40  Reimu:  That woman (Shinki) had better keep her promise～!
 after 40
   gaiji 20
 line 41  Shinki: You called?
@@ -1600,7 +1600,7 @@ after 42
   gaiji 20
 line 43  Shinki: ...
 line 44  Reimu:  ...
-line 45  Reimu:  So why are YOU here~
+line 45  Reimu:  So why are YOU here～
 after 45
   gaiji 9
 line 46  Shinki: Sorry, they just won't listen to me.
@@ -1617,7 +1617,7 @@ line 50  Shinki: Yes, it seems anyone can now come over here, anytime, from anyw
 line 51  Reimu:  "It seems"...? Hey!
 after 51
   gaiji 9
-line 52  Shinki: Sorry~ There's nothing I can do about it anymore.
+line 52  Shinki: Sorry～ There's nothing I can do about it anymore.
 after 52
   gaiji 9
 line 53  Reimu:  And you call yourself a god?
@@ -1633,15 +1633,15 @@ after 56
 line 57  Shinki: Bye!
 after 57
   gaiji 9
-line 58  Reimu:  Get back here~!
+line 58  Reimu:  Get back here～!
 after 58
   gaiji 20
 line 59  Reimu:  What am I supposed to do?
 after 59
   gaiji 9
 line 60  Reimu:  ......
-line 61  Reimu:  I'll get you back for this, I swear~!!
-line 62  Reimu:  You'd better be ready~!!
+line 61  Reimu:  I'll get you back for this, I swear～!!
+line 62  Reimu:  You'd better be ready～!!
 line 63  Shinki: ...
 after 63
   gaiji 9
@@ -1656,7 +1656,7 @@ line 69  \s\s\s\s\s\s\s\s---------------------------------------------
 [op/_ED11.TXT]
 line 0   Shinki: I lost...
 line 1   Marisa: That was nothing special.
-line 2   Shinki: Anyway, what did you even come to Makai for~
+line 2   Shinki: Anyway, what did you even come to Makai for～
 after 2
   gaiji 9
 line 3   Marisa: Huh? Didn't I say at the start?
@@ -1706,7 +1706,7 @@ line 26  Marisa: Hmmm...
 line 27  Marisa: Maybe the spirit world next?
 after 27
   gaiji 6
-line 28  Marisa: What should I do~
+line 28  Marisa: What should I do～
 line 29  Marisa: ...is what I'm thinking. What do you say, Reimu?
 line 30  Reimu:  You called me over just to ask that?
 after 30
@@ -1718,7 +1718,7 @@ line 32  Reimu:  If you want to go to the spirit world, I can send you there!
 line 33  Marisa: ...I think I'll pass.
 after 33
   gaiji 9
-line 34  Reimu:  Still, so you actually live in a proper house~
+line 34  Reimu:  Still, so you actually live in a proper house～
 line 35  \s\s\s\s\s\s\s\sYou pop up out of nowhere all the time, so I figured you were some kind of mosquito larva.
 line 36  Marisa: Hey, you!
 after 36
@@ -1737,9 +1737,9 @@ line 45  Marisa: Ahaha.
 after 45
   gaiji 9
 line 46  Reimu:  Well, it's handy, anyway.
-line 47  \s\s\s\s\s\s\s\s(She'd never believe me if I said I beat Makai's god~)
-line 48  Reimu:  Marisa~ Over here too, please~
-line 49  Marisa: Coming~
+line 47  \s\s\s\s\s\s\s\s(She'd never believe me if I said I beat Makai's god～)
+line 48  Reimu:  Marisa～ Over here too, please～
+line 49  Marisa: Coming～
 line 50  \s\s\s\s\s\s\s\sIn the end, the shrine stayed full of monsters, but exterminating
 line 51  \s\s\s\s\s\s\s\sthem seems to have gotten a little easier. Well, um...
 line 52  \s\s\s\s\s\s\s\s---------------------------------------------
@@ -1750,10 +1750,10 @@ line 55  \s\s\s\s\s\s\s\s---------------------------------------------
 [op/_ED12.TXT]
 line 0   Shinki: I lost...
 line 1   Mima:   Makai's god is only so-so after all.
-line 2   Shinki: What ARE you~?
+line 2   Shinki: What ARE you～?
 after 2
   gaiji 9
-line 3   Mima:   Like I said~ I'm the god of the human world. (A lie)
+line 3   Mima:   Like I said～ I'm the god of the human world. (A lie)
 line 4   Shinki: Hmmm.
 after 4
   gaiji 9
@@ -1761,7 +1761,7 @@ line 5   Shinki: But I'm pretty sure your world has about eight million gods, ri
 line 6   Mima:   Well, um...
 after 6
   gaiji 9
-line 7   Shinki: So why would one god out of eight million come over here~
+line 7   Shinki: So why would one god out of eight million come over here～
 after 7
   gaiji 9
 line 8   Mima:   Maybe I'd built up a little stress?
@@ -1771,7 +1771,7 @@ line 11  Shinki: Huh?
 line 12  Mima:   Well, so long.
 line 13  Shinki: Please never come back...
 line 14  \s\s\s\s\s\s\s\s...And so, before anyone knew it,
-line 15  Mima:   First real fight in ages. Maybe I'm a bit tired~
+line 15  Mima:   First real fight in ages. Maybe I'm a bit tired～
 line 16  Mima:   But...
 line 17  Mima:   If even someone that weak can be a god, maybe I'll become one too?
 line 18  Mima:   One in eight million.
@@ -1801,11 +1801,11 @@ after 32
   gaiji 9
 line 33  Reimu:  A bedsheet?
 line 34  Mima:   I'm a ghost, after all.
-line 35  Reimu:  Honestly, and here I am busy~
+line 35  Reimu:  Honestly, and here I am busy～
 line 36  Mima:   Huh, busy with what?
-line 37  Reimu:  There've been so many monsters lately~
+line 37  Reimu:  There've been so many monsters lately～
 line 38  Mima:   Ah...
-line 39  Reimu:  If you're bored, exterminate some for me~
+line 39  Reimu:  If you're bored, exterminate some for me～
 after 39
   gaiji 9
 line 40  Mima:   That's it, that's what I forgot to tell you...
@@ -1819,11 +1819,11 @@ line 47  \s\s\s\s\s\s\s\sWell done!!
 line 48  \s\s\s\s\s\s\s\s---------------------------------------------
 
 [op/_ED13.TXT]
-line 0   Shinki: You're so strong~
+line 0   Shinki: You're so strong～
 after 0
   gaiji 9
 line 1   Yuuka:  Tell me something I don't know.
-line 2   Shinki: By the way, what did you come to Makai for~
+line 2   Shinki: By the way, what did you come to Makai for～
 after 2
   gaiji 9
 line 3   Yuuka:  Like I said, I was bored, so I just came to play.
@@ -1841,7 +1841,7 @@ after 8
 line 9   Yuuka:  Bye, I might come again.
 line 10  Shinki: Please never come back.
 line 11  \s\s\s\s\s\s\s\s...And so, before anyone knew it,
-line 12  Yuuka:  Hmm, magic is nice too~
+line 12  Yuuka:  Hmm, magic is nice too～
 line 13  Yuuka:  Maybe I should learn to use magic too?
 line 14  Yuuka:  Then I might become even more unbeatable!
 line 15  Yuuka:  That settles it! Time to practice magic.
@@ -1851,7 +1851,7 @@ line 16  Yuuka:  ...Hmmm.
 line 17  Yuuka:  So, how do you use magic, anyway?
 line 18  Yuuka:  Like this?
 line 19  Yuuka:  Hmmm.
-line 20  Yuuka:  It's dangerous to practice here, so let's go somewhere wide open~
+line 20  Yuuka:  It's dangerous to practice here, so let's go somewhere wide open～
 line 21  \s\s\s\s\s\s\s\s...After that
 line 22  Yuuka:  This spot looks just right.
 line 23  Yuuka:  Hyaaah!....
@@ -1869,9 +1869,9 @@ after 32
 line 33  Yuuka:  That girl's a magician, isn't she?
 after 33
   gaiji 6
-line 34  Yuuka:  I'll just steal how to use magic from her~
+line 34  Yuuka:  I'll just steal how to use magic from her～
 line 35  Yuuka:  ......
-line 36  Yuuka:  If I tail her quietly like this, she's bound to use magic sometime~
+line 36  Yuuka:  If I tail her quietly like this, she's bound to use magic sometime～
 after 36
   gaiji 6
 line 37  Yuuka:  And I've dressed up like a magician, at least.
@@ -1879,13 +1879,13 @@ line 38  Yuuka:  Not that ordinary people can see it, I suppose.
 after 38
   gaiji 6
 line 39  Yuuka:  ......
-line 40  Yuuka:  Hurry up and use some magic~
+line 40  Yuuka:  Hurry up and use some magic～
 after 40
   gaiji 6
 line 41  Marisa: ......
 after 41
   gaiji 9
-line 42  Marisa: Somehow I feel a really creepy stare~
+line 42  Marisa: Somehow I feel a really creepy stare～
 after 42
   gaiji 9
   gaiji 9
@@ -1905,7 +1905,7 @@ line 2   Alice:  *sniff sniff*
 after 2
   gaiji 9
 line 3   Reimu:  Well? Answer me.
-line 4   Alice:  Why do I have to do this~
+line 4   Alice:  Why do I have to do this～
 after 4
   gaiji 9
 line 5   Reimu:  Got a problem with it? You're so weak, though.
@@ -1915,7 +1915,7 @@ after 6
 line 7   Reimu:  As punishment for running wild in this world, you'll work at my place for a while.
 after 7
   gaiji 6
-line 8   Alice:  *sniff sniff sniff*~
+line 8   Alice:  *sniff sniff sniff*～
 after 8
   gaiji 9
 line 9   \s\s\s\s\s\s\s\sIn the end, even Makai's magician was no match for Reimu.
@@ -1929,7 +1929,7 @@ line 0   \s\s\s\s\s\s\s\s......And after that
 line 1   Marisa: I'll be taking this book.
 after 1
   gaiji 6
-line 2   Alice:  Hey~ Let me down~
+line 2   Alice:  Hey～ Let me down～
 after 2
   gaiji 9
 line 3   Marisa: You can hang there and think about what you did.
@@ -1938,17 +1938,17 @@ after 3
 line 4   Alice:  Don't "you can" me!
 after 4
   gaiji 20
-line 5   Alice:  How long are you going to leave me hanging~
+line 5   Alice:  How long are you going to leave me hanging～
 after 5
   gaiji 9
 line 6   Marisa: Until I learn this magic.
-line 7   Alice:  Like I said~ Humans can't use that magic~
+line 7   Alice:  Like I said～ Humans can't use that magic～
 after 7
   gaiji 9
 line 8   Marisa: Then you'll stay like that forever.
 after 8
   gaiji 19
-line 9   Alice:  Heeey~
+line 9   Alice:  Heeey～
 after 9
   gaiji 9
 line 10  \s\s\s\s\s\s\s\sWill Marisa ever be able to learn the ultimate magic?
@@ -1965,11 +1965,11 @@ line 3   Alice:  How does it taste, my master?
 after 3
   gaiji 5
 line 4   Mima:   Still needs work.
-line 5   Alice:  Why do I have to be doing this~
+line 5   Alice:  Why do I have to be doing this～
 after 5
   gaiji 9
 line 6   Mima:   Want another round?
-line 7   Alice:  Waaah~
+line 7   Alice:  Waaah～
 after 7
   gaiji 9
 line 8   Mima:   Well, Makai's god (Shinki) had a maid, so I wanted one too.
@@ -1977,7 +1977,7 @@ line 9   Alice:  *sniff sniff* I never should've picked a fight with her.
 after 9
   gaiji 9
 line 10  Mima:   Anyway, go make this sake over again.
-line 11  Alice:  Waaah~
+line 11  Alice:  Waaah～
 after 11
   gaiji 9
 line 12  \s\s\s\s\s\s\s\sMima, who thought about becoming a god for real for a moment. Hmmm.
@@ -1988,10 +1988,10 @@ line 16  \s\s\s\s\s\s\s\s---------------------------------------------
 
 [op/_ED23.TXT]
 line 0   \s\s\s\s\s\s\s\s......And after that
-line 1   Yuuka:  Ufufu~
+line 1   Yuuka:  Ufufu～
 after 1
   gaiji 6
-  text  \sThis time I'll follow this girl~
+  text  \sThis time I'll follow this girl～
 line 2   Yuuka:  And then I'll steal that magic.
 after 2
   gaiji 6
@@ -1999,7 +1999,7 @@ line 3   Alice:  ...I made it back to Makai safely after that, but...
 line 4   Alice:  Somehow I feel a really creepy stare.
 after 4
   gaiji 9
-line 5   Yuuka:  Ufufu~
+line 5   Yuuka:  Ufufu～
 after 5
   gaiji 6
 line 6   Alice:  (Shiver
@@ -2047,7 +2047,7 @@ line 3.2    \sTouhou Reiiden, faint arrange ver.
 line 3.3    \sMakai 6-9 theme
 delete 3.4
 line 3.5    \sArranging my old tunes, I find
-line 3.6    \sthey're pretty gloomy~ For this
+line 3.6    \sthey're pretty gloomy～ For this
 line 3.7    \sgame, this one is unusually calm, I
 line 3.8    \sthink.
 line 4.0    No.5 <Eastern Strange Discourse>
@@ -2065,7 +2065,7 @@ line 5.2    \sStage 10 theme
 delete 5.3
 line 5.4    \sThe prototype of my current boss
 line 5.5    \stunes. Not much has changed, but
-line 5.6    \ssomehow the old one feels heavier~
+line 5.6    \ssomehow the old one feels heavier～
 line 5.7    \s(^^;; Or are the new ones lighter?
 line 5.8    \s(Not really, I think...)
 line 6.0    No.7 <Oriental Magician>
@@ -2073,9 +2073,9 @@ line 6.2    \sTouhou Reiiden, groovy arrange ver.
 line 6.3    \sMakai 11-14 theme
 delete 6.4
 line 6.5    \sMaybe I arranged it a bit groovier.
-line 6.6    \sThe original was so dark~ Every tune
-line 6.7    \sis quietly Japanese-style~ So
-line 6.8    \sdifferent from now~ (;_;)
+line 6.6    \sThe original was so dark～ Every tune
+line 6.7    \sis quietly Japanese-style～ So
+line 6.8    \sdifferent from now～ (;_;)
 line 7.0    No.8 <Blade of Banishment>
 line 7.2    \sTouhou Reiiden, happy arrange ver.
 line 7.3    \sHell 11-14 theme
@@ -2106,7 +2106,7 @@ line 10.3    \sMakai final stage theme 1
 delete 10.4
 line 10.5    \sThis one feels nicely final. Here,
 line 10.6    \sfor the first time, it doesn't sound
-line 10.7    \sJapanese-style~ Much easier to
+line 10.7    \sJapanese-style～ Much easier to
 line 10.8    \slisten to than the original, I hope.
 line 11.0    No.12 <Civilization of Magic>
 line 11.1    \sTouhou Reiiden, relaxed arrange ver.
@@ -2137,11 +2137,11 @@ line 13.7    \sflower. You might even glimpse
 line 13.8    \sparadise. (Mostly a mystery)
 
 [music/_music1.txt]
-line 0.0    No.1 <Eastern Wonderland ~ Pure Land>
+line 0.0    No.1 <Eastern Wonderland ～ Pure Land>
 line 0.4    \sTouhou Fuumaroku - Title theme
 delete 0.5
 line 0.6    \s*For 86-compatible sound only
-line 1.0    No.2 <Hakurei ~ Eastern Wind>
+line 1.0    No.2 <Hakurei ～ Eastern Wind>
 line 1.4    \sTouhou Fuumaroku - Stage 1 theme
 delete 1.5
 line 1.6    \s*For 86-compatible sound only
@@ -2174,7 +2174,7 @@ line 8.0    No.9 <Love-Colored Magic>
 line 8.4    \sTouhou Fuumaroku - Marisa's theme
 delete 8.5
 line 8.6    \s*For 86-compatible sound only
-line 9.0    No.10 <Eastern Wonderland~Wild Dance>
+line 9.0    No.10 <Eastern Wonderland～Wild Dance>
 line 9.4    \sTouhou Fuumaroku - Final stage theme
 line 9.5    ( Remix )
 line 9.6    \s*For 86-compatible sound only
@@ -2220,7 +2220,7 @@ line 17.0    No.18 <Sealing Finale>
 line 17.2    \sTouhou Fuumaroku - Unused tune 3
 line 17.3    \sIt was planned for the staff roll...
 line 17.4    \sSuch a breezy groove, unthinkable
-line 17.5    \snow~ (^^;;; I kind of like this
+line 17.5    \snow～ (^^;;; I kind of like this
 line 17.6    \sstyle, but for the balance of the
 line 17.7    \swhole game, scrapped.
 line 17.8    \s*For 86-compatible sound only
@@ -2247,7 +2247,7 @@ line 4.0    No.5 <Dim. Dream>
 line 4.4    \sTouhou Yumejikuu -
 line 4.5    \sMarisa Kirisame's theme
 line 4.6    \s*For 86-compatible sound only
-line 5.0    No.6 <Tabula rasa ~ Empty Girl>
+line 5.0    No.6 <Tabula rasa ～ Empty Girl>
 line 5.4    \sTouhou Yumejikuu - Ellen's theme
 delete 5.5
 line 5.6    \s*For 86-compatible sound only
@@ -2255,16 +2255,16 @@ line 6.0    No.7 <Maniacal Princess>
 line 6.4    \sTouhou Yumejikuu - Kotohime's theme
 delete 6.5
 line 6.6    \s*For 86-compatible sound only
-line 7.0    No.8 <Vanishing Dream ~ Lost Dream>
+line 7.0    No.8 <Vanishing Dream ～ Lost Dream>
 line 7.3    \sTouhou Yumejikuu -
 line 7.4    \sKana Anaberal's theme
 line 7.5    \s*For 86-compatible sound only
 delete 7.6
-line 8.0    No.9 <Dream Game ~ Dream War>
+line 8.0    No.9 <Dream Game ～ Dream War>
 line 8.4    \sTouhou Yumejikuu -
 line 8.5    \sRikako Asakura's theme
 line 8.6    \s*For 86-compatible sound only
-line 9.0    No.10 <Showdown! ~ Fight it out!>
+line 9.0    No.10 <Showdown! ～ Fight it out!>
 line 9.4    \sTouhou Yumejikuu -
 line 9.5    \s7th CPU opponent's theme
 line 9.6    \s*For 86-compatible sound only
@@ -2342,7 +2342,7 @@ line 23.8    \s*For 86-compatible sound only
 delete 23.9
 
 [music/_music3.txt]
-line 0.0    No.1 <Gensokyo ~ Lotus Land Story>
+line 0.0    No.1 <Gensokyo ～ Lotus Land Story>
 line 0.4    \sTouhou Gensoukyou - Title theme
 line 1.0    No.2 <Witching Dream>
 line 1.4    \sTouhou Gensoukyou -
@@ -2410,7 +2410,7 @@ line 24.0    No.25 <Incomplete Plot>
 line 24.2    \sTouhou Gensoukyou - Unused tune 3
 line 24.3    \sI meant it for Stage 5. It got
 line 24.4    \sscrapped for no real reason (lol)
-line 24.5    \sEven though it sounds nice~
+line 24.5    \sEven though it sounds nice～
 delete 24.6
 line 25.0    No.26 <Border Land>
 line 25.2    \sTouhou Gensoukyou - Unused tune 4
@@ -2548,7 +2548,7 @@ line 15.0    No.16 <Alice in Wonderland>
 line 15.2    \sExtra Stage theme
 line 15.3    \sI aimed for a fairy-tale feel that's
 line 15.4    \salso cool. It isn't very fairy-tale
-line 15.5    \sin the end, but it's cool~ In game
+line 15.5    \sin the end, but it's cool～ In game
 line 15.6    \syou're busy dodging, so you may not
 line 15.7    \sget to listen (lol)
 delete 15.8

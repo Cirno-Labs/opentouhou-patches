@@ -114,3 +114,6 @@ draw the lettering and the background under it ourselves.
   emoticons ((^^;) and stage directions in parentheses stay.
 - One term for one thing across the game: evil spirits (akuryou),
   youkai, shrine maiden, magician.
+- Write a wave dash as the full-width ～, never ~: the PC-98
+  half-width font draws 0x7E as an overline. th01's menus take ASCII
+  only.

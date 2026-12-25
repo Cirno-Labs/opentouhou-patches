@@ -65,7 +65,7 @@ SELECT_MARISA_SHOT_A           = \s\s\s\sIllusion Laser\s\s\s\s
 SELECT_MARISA_SHOT_B           = \s\s\s\s\s\sRapid Shot\s\s\s\s\s\s
 SELECT_PROMPT                  = Pick a sub-weapon
 SELECT_CLEARED                 = *
-MUSIC_ROOM_TRACK_1             = No.1  Gensokyo ~ Lotus Land Story\s
+MUSIC_ROOM_TRACK_1             = No.1  Gensokyo ～ Lotus Land Story\s
 MUSIC_ROOM_TRACK_2             = No.2         Witching Dream\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_3             = No.3         Selene's light\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_4             = No.4       Decoration Battle\s\s\s\s\s\s
@@ -164,8 +164,8 @@ line 2.0  Reimu: Yeah, shooting in the dark
 line 2.1  \s\s\s\s\s\s\sdoesn't really work.
 after 2.1
   gaiji 9
-line 2.2  \s\s\s\s\s\s\sOn to the next one~
-line 3.0  ??: Yoo-hoo~
+line 2.2  \s\s\s\s\s\s\sOn to the next one～
+line 3.0  ??: Yoo-hoo～
 after 3.0
   gaiji 3
 line 3.1  \s\s\s\sShooting in the dark for what,
@@ -179,7 +179,7 @@ after 5.0
 line 6.0  Reimu: I'm out hunting youkai right now.
 line 7.0  ??: And then?
 line 8.0  Reimu: Extermination.
-line 9.0  ??: Hmm, well, good luck with that~
+line 9.0  ??: Hmm, well, good luck with that～
 after 9.0
   gaiji 9
 line 9.1  \s\s\s\sAnyway, I'll be on my way
@@ -202,7 +202,7 @@ line 16.0 Reimu: Okaaay
 after 16.0
   gaiji 6
   text  \sSealing time.
-line 17.0 ??: I don't wanna die yet~
+line 17.0 ??: I don't wanna die yet～
 after 17.0
   gaiji 4
 line 18.0 Reimu: Oh well, give it up.
@@ -376,7 +376,7 @@ line 2.0  Reimu: What?
 after 2.0
   gaiji 9
 line 3.0  Yuuka: Humans really shouldn't
-line 3.1  \s\s\s\s\s\s\scome to a place like this~
+line 3.1  \s\s\s\s\s\s\scome to a place like this～
 after 3.1
   gaiji 6
 line 4.0  Reimu: Huh...
@@ -430,9 +430,9 @@ line 7.0  Reimu: I can't just leave evil power
 line 7.1  \s\s\s\s\s\s\sthis strong alone.
 line 7.2  \s\s\s\s\s\s\sI'm a shrine maiden and all...
 line 8.0  Mugetsu: Evil?
-line 9.0  Reimu: Must be rough for you~
+line 9.0  Reimu: Must be rough for you～
 line 9.1  \s\s\s\s\s\s\sAll alone in a dump like this.
-line 10.0 Mugetsu: You called it a dump again~
+line 10.0 Mugetsu: You called it a dump again～
 line 11.0 Mugetsu: Besides, I'm not alone.
 line 11.1 \s\s\s\s\s\s\s\s\sMy twin sister's here too.
 line 12.0 Reimu: ...I've got a bad feeling.
@@ -499,7 +499,7 @@ line 5.0  Reimu: W-where did she go?
 line 6.0  Yuuka: Hee hee hee
 after 6.0
   gaiji 6
-line 7.0  Yuuka: Bye-byeee~
+line 7.0  Yuuka: Bye-byeee～
 after 7.0
   gaiji 3
 line 8.0  Reimu: Argh, so frustrating!
@@ -514,7 +514,7 @@ line 11.0 Yuuka: With power that puny, you're
 line 11.1 \s\s\s\s\s\s\sno match for me.
 line 12.0 Reimu: Shut up!!
 line 13.0 Yuuka: You're the noisy one.
-line 13.1 \s\s\s\s\s\s\sToodle-oo~
+line 13.1 \s\s\s\s\s\s\sToodle-oo～
 after 13.1
   gaiji 3
 line 14.0 Reimu: Eek!!
@@ -598,8 +598,8 @@ line 7.0  Marisa: Shrine maiden?!
 line 7.1  \s\s\s\s\s\s\s\sThat's gotta be Reimu.
 line 8.0  Marisa: And you lost to that shrine
 line 8.1  \s\s\s\s\s\s\s\smaiden, didn't you?
-line 9.0  Elly: Don't be silly~ As if I'd ever
-line 9.1  \s\s\s\s\s\slose to a human~
+line 9.0  Elly: Don't be silly～ As if I'd ever
+line 9.1  \s\s\s\s\s\slose to a human～
 after 9.1
   gaiji 9
 line 10.0 Marisa: Oh, reeeally?
@@ -621,7 +621,7 @@ after 12.1
 line 14.0 Elly: A-anyway.
 line 14.1 \s\s\s\s\s\sI can't lose to you!!
 line 15.0 Elly: This time I'm serious!!
-line 17.0 Elly: Lost again~
+line 17.0 Elly: Lost again～
 after 17.0
   gaiji 9
 line 18.0 Marisa: After Reimu!
@@ -709,7 +709,7 @@ line 21.0 Yuuka: Uh-oh, I'm the one who
 line 21.1 \s\s\s\s\s\s\sunderestimated YOU!
 line 22.0 Yuuka: Retreat for now!!
 line 24.0 Marisa: Think you can run?
-line 25.0 Yuuka: Bye-byeee~
+line 25.0 Yuuka: Bye-byeee～
 after 25.0
   gaiji 6
 line 26.0 Marisa: That way!
@@ -807,7 +807,7 @@ line 30.0 Gengetsu: Waaah
 after 30.0
   gaiji 9
   text  \sYou're too strong.
-line 31.0 Marisa: That was fun~
+line 31.0 Marisa: That was fun～
 after 31.0
   gaiji 19
 line 31.1 \s\s\s\s\s\s\s\sLet's play again sometime.
@@ -827,7 +827,7 @@ line 5.0  Marisa: Where'd she go?!
 line 6.0  Yuuka: Ufufufufu
 after 6.0
   gaiji 6
-line 7.0  Yuuka: Bye-byeee~
+line 7.0  Yuuka: Bye-byeee～
 after 7.0
   gaiji 3
 line 8.0  Marisa: ..........
@@ -836,7 +836,7 @@ line 9.1  \s\s\s\s\s\s\s\ssense her at all.
 delete 9.2
 line 10.0 Marisa: Guess this is as far as I go...
 line 11.0 Yuuka: Come back after you've gotten
-line 11.1 \s\s\s\s\s\s\sa little stronger~
+line 11.1 \s\s\s\s\s\s\sa little stronger～
 after 11.1
   gaiji 6
 line 12.0 Marisa: Hmph...
@@ -895,7 +895,7 @@ after 32
   gaiji 6
 line 33 Marisa: Hey!
 line 34 \s\s\s\s\s\s\s\sAre you a shrine maiden or an evil spirit tamer?!
-line 35 Reimu:  I'm kiddiiing~
+line 35 Reimu:  I'm kiddiiing～
 after 35
   gaiji 6
 line 36 Reimu:  ...Actually, it's for my collection.
@@ -924,8 +924,8 @@ after 47
 line 48 Marisa: Here goes,
 line 49 \s\s\s\s\s\s\s\s(click)
 line 50 \s\s\s\s\s\s\s\s(tiptoe tiptoe)
-line 51 \s\s\s\s\s\s\s\s(Ehehe~ I'm gonna open it~)
-line 52 \s\s\s\s\s\s\s\s(Bye-bye~, Reimu. Now you get to do your job (exterminate evil
+line 51 \s\s\s\s\s\s\s\s(Ehehe～ I'm gonna open it～)
+line 52 \s\s\s\s\s\s\s\s(Bye-bye～, Reimu. Now you get to do your job (exterminate evil
 line 53 \s\s\s\s\s\s\s\sspirits) all over again. Lucky you.
 after 53
   gaiji 6
@@ -1042,7 +1042,7 @@ after 32
   gaiji 6
 line 33 Marisa: Hey!
 line 34 \s\s\s\s\s\s\s\sAre you a shrine maiden or an evil spirit tamer?!
-line 35 Reimu:  I'm kiddiiing~
+line 35 Reimu:  I'm kiddiiing～
 after 35
   gaiji 6
 line 36 Reimu:  ...Actually, it's for my collection.
@@ -1068,8 +1068,8 @@ line 47 Marisa: Either way, that bottle's suspicious...
 line 48 Marisa: Here goes,
 line 49 \s\s\s\s\s\s\s\s(click)
 line 50 \s\s\s\s\s\s\s\s(tiptoe tiptoe)
-line 51 \s\s\s\s\s\s\s\s(Ehehe~ sound asleep, aren't we~)
-line 52 \s\s\s\s\s\s\s\s(Bye-bye~, Reimu. I'll just borrow this to check what it
+line 51 \s\s\s\s\s\s\s\s(Ehehe～ sound asleep, aren't we～)
+line 52 \s\s\s\s\s\s\s\s(Bye-bye～, Reimu. I'll just borrow this to check what it
 line 53 \s\s\s\s\s\s\s\sis. Sweet dreams.
 after 53
   gaiji 6
@@ -1082,7 +1082,7 @@ line 58 \s\s\s\s\s\s\s\s(Why are you stealing it, then?
 after 58
   gaiji 9
   text  )
-line 59 Marisa: Well, whatever, I don't need it. I'll just put it back~
+line 59 Marisa: Well, whatever, I don't need it. I'll just put it back～
 line 60 Marisa: !! Did the bottle just move?!
 line 61 Marisa: ...No, wait!!
 line 62 \s\s\s\s\s\s\s\sAaah...
@@ -1100,10 +1100,10 @@ after 68
   gaiji 9
 line 69 \s\s\s\s\s\s\s\sThe next morning...
 line 70 Reimu:  Hmm, where did I put that bottle?
-line 71 Reimu:  This is bad~ I sealed up the spirits I couldn't finish off there
+line 71 Reimu:  This is bad～ I sealed up the spirits I couldn't finish off there
 line 72 \s\s\s\s\s\s\s\sand brought them home to deal with them
 line 73 \s\s\s\s\s\s\s\slater...
-line 74 Reimu:  If the lid ever came off, that'd be trouble~
+line 74 Reimu:  If the lid ever came off, that'd be trouble～
 line 75 Marisa: Ahahahahahaha
 after 75
   gaiji 9
@@ -1159,7 +1159,7 @@ line 0  \s\s\s\s\s\s\s\sAnd then........
 line 1  \s\s\s\s\s\s\s\sAhh, that was fun
 after 1
   gaiji 6
-line 2  \s\s\s\s\s\s\s\sNothing feels better than cutting loose with magic~
+line 2  \s\s\s\s\s\s\s\sNothing feels better than cutting loose with magic～
 line 3  \s\s\s\s\s\s\s\sPhew
 after 3
   gaiji 19
@@ -1183,13 +1183,13 @@ line 18 Reimu:  Huh, Marisa? What is it?
 line 19 Marisa: I'm bored, so let's go somewhere, 'cause I'm bored.
 line 20 Reimu:  'Cause you're bored. Yeah. Okay. Let's go. 'Cause I'm bored.
 line 21 Reimu:  Hang on, I'll go change.
-line 22 Reimu:  Okay, sorry for the wait~
+line 22 Reimu:  Okay, sorry for the wait～
 line 23 \s\s\s\s\s\s\s\sDid I keep you?
 line 24 Marisa: You did.
 line 25 Reimu:  ...
 after 25
   gaiji 5
-line 26 Marisa: So, let's go~
+line 26 Marisa: So, let's go～
 line 27 Reimu:  Wait, where are you even planning to go?
 after 27
   gaiji 9
@@ -1201,7 +1201,7 @@ line 30 Marisa: C'mon, off we gooo
 after 30
   gaiji 6
 line 31 Reimu:  Hmmm.
-line 32 Marisa: Well, anyway, anyway~
+line 32 Marisa: Well, anyway, anyway～
 line 33 Reimu:  Hmmm.
 line 34 Reimu:  By the way, it all worked out this time, but don't go getting in the way
 line 35 \s\s\s\s\s\s\s\sof my job (exterminating evil spirits) too much.
@@ -1216,19 +1216,19 @@ line 39 Reimu:  So
 after 39
   gaiji 6
   text  \swhat was the big boss like this time?
-line 40 Marisa: Hmm, let's see~ In a word: a weirdo.
+line 40 Marisa: Hmm, let's see～ In a word: a weirdo.
 line 41 \s\s\s\s\s\s\s\s(......
 after 41
   gaiji 4
   text  )
-line 42 Marisa: And weak, too~
+line 42 Marisa: And weak, too～
 line 43 \s\s\s\s\s\s\s\s(......
 after 43
   gaiji 5
   text  )
 line 44 Marisa: Anyway, lots and lots of stuff happened.
 line 45 Reimu:  Huh, so that's how it was.
-line 46 \s\s\s\s\s\s\s\sI wish I'd gotten to fight too~ (<- she loves it, really)
+line 46 \s\s\s\s\s\s\s\sI wish I'd gotten to fight too～ (<- she loves it, really)
 line 47 Marisa: We're here.
 line 48 Reimu:  ......Wait.
 line 49 Reimu:  Where on earth ARE we?!
@@ -1321,7 +1321,7 @@ line 0  \s\s\s\s\s\s\s\sAnd then........
 line 1  \s\s\s\s\s\s\s\sAhh, that was fun
 after 1
   gaiji 6
-line 2  \s\s\s\s\s\s\s\sNothing feels better than cutting loose with magic~
+line 2  \s\s\s\s\s\s\s\sNothing feels better than cutting loose with magic～
 line 3  \s\s\s\s\s\s\s\sPhew
 after 3
   gaiji 19
@@ -1342,11 +1342,11 @@ after 16
   gaiji 19
 line 17 \s\s\s\s\s\s\s\sReimu, you home?
 line 18 \s\s\s\s\s\s\s\s......
-line 19 Marisa: Huh, nobody home~?
+line 19 Marisa: Huh, nobody home～?
 line 20 \s\s\s\s\s\s\s\s......
-line 21 Marisa: Nobody home. I see~ Nobody home, huh.
+line 21 Marisa: Nobody home. I see～ Nobody home, huh.
 line 22 Marisa: Hmmm.
-line 23 Marisa: Guess I'll leave a bomb as a souvenir~
+line 23 Marisa: Guess I'll leave a bomb as a souvenir～
 after 23
   gaiji 19
 line 24 Reimu:  Hey, hey, hold it
@@ -1368,7 +1368,7 @@ line 33 Reimu:  Eh?
 after 33
   gaiji 6
   text  \sWhy?
-line 34 Marisa: 'Cause it's fun~
+line 34 Marisa: 'Cause it's fun～
 line 35 Reimu:  R-really? All right.
 line 36 \s\s\s\s\s\s\s\sThen go tidy up the archives
 after 36
@@ -1392,7 +1392,7 @@ line 50 \s\s\s\s\s\s\s\sCongratulations!!
 line 51 \s\s\s\s\s\s\s\s---------------------------------------------
 
 [op/_music.txt]
-line 0.0   No.1 <Gensokyo ~ Lotus Land Story>
+line 0.0   No.1 <Gensokyo ～ Lotus Land Story>
 line 0.2   \sSame as ever. Not that I mind
 line 0.3   \sanymore (^^;;
 line 0.4   \sWhat makes a tune sound Japanese,
@@ -1562,7 +1562,7 @@ line 18.2  \sBad ending theme
 line 18.3  \sHmm. A tune with no dreams and no
 line 18.4  \shope, huh. Me, who can barely write
 line 18.5  \sa cheerful tune anyway, writing a
-line 18.6  \sbad ending tune~. Even my happy
+line 18.6  \sbad ending tune～. Even my happy
 line 18.7  \sending tunes sound like bad ends.
 line 19.0  No.20 <Peaceful>
 line 19.2  \sGood ending theme
@@ -1605,7 +1605,7 @@ line 13 \s\s\s\s\s\sNot Quite There
 line 14 \s\s\s\sTry a Little Harder
 line 15 \s\s\s\s\s\s\sMight Be Rough
 line 16 \s\s\s\s\s\s\s\s\s\sNot Yet
-line 17 \s\s\s\s\s\s\sPretty Rough~
+line 17 \s\s\s\s\s\s\sPretty Rough～
 line 18 \s\s\s\s\s\sKinda Washed Up
 line 19 \s\s\s\s\s\s\s\s\sWashed Up
 line 20 \s\s\s\s\sTotally Washed Up

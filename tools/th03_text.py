@@ -279,7 +279,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             continue
         if line[0] in " \t" or line.split()[0] in ("game", "language"):
             continue
-        if not line.isascii():
+        if not line.replace("\uff5e", "").isascii():
             print(f"{where}: not printable ASCII")
             problems += 1
         words = line.split()

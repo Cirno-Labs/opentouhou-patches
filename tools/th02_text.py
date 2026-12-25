@@ -179,7 +179,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             continue
         words = line.split()
         slot = (section, words[1] if len(words) > 1 else "") in DIGIT_SLOTS
-        if not line.replace("\u3000", "" if slot else "\u3000").isascii():
+        if not line.replace("\u3000", "" if slot else "\u3000").replace("\uff5e", "").isascii():
             print(f"{where}: not printable ASCII")
             problems += 1
         if section == "strings":
