@@ -1365,3 +1365,655 @@ line 3.6.0   Yuuka: I've come pretty deep
 line 3.6.1   \s\s\s\s\s\s\sinto Makai. I wonder if
 line 3.6.2   \s\s\s\s\s\s\sthere's more ahead...
 line 3.7.0   Yuki: Up ahead is...
+
+[op/_ED00.TXT]
+line 0   Shinki: Heh heh heh...
+line 1   \s\s\s\s\s\s\s\sDid you really think that was enough to beat me?
+line 2   Reimu:  D-darn it...
+after 2
+  gaiji 9
+line 3   Shinki: You've got a long way to go. Come back when you're ready!!
+line 4   \s\s\s\s\s\s\s\s......And after that
+line 5   Reimu:  Aww, there are so many monsters here~
+after 5
+  gaiji 9
+line 6   \s\s\s\s\s\s\s\sAnd this is a shrine~
+after 6
+  gaiji 9
+  gaiji 9
+line 7   Reimu:  I'll have to go to Makai again someday...
+after 7
+  gaiji 9
+  gaiji 9
+line 8   Reimu:  Hmmm.
+line 9   Reimu:  But still...
+line 10  Reimu:  Training is such a pain...
+line 11  Reimu:  ......Hmmm.
+line 12  Reimu:  Oh well, let's just go to Makai one more time.
+line 13  \s\s\s\s\s\s\s\sAnd so, with hardly any training at all, she set off for Makai once again.
+line 14  \s\s\s\s\s\s\s\s---------------------------------------------
+line 15  \s\s\s\s\s\s\s\sBAD END 1
+line 16  \s\s\s\s\s\s\s\sAim for a no-continue clear!
+line 17  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED01.TXT]
+line 0   Shinki: Heh heh heh...
+line 1   \s\s\s\s\s\s\s\sDid you really think that was enough to beat me?
+line 2   Marisa: Ugh...
+after 2
+  gaiji 9
+line 3   Shinki: You've got a long way to go. Come back when you're ready!!
+line 4   \s\s\s\s\s\s\s\s......And after that
+line 5   Marisa: Ugh, that's so frustrating~
+after 5
+  gaiji 9
+line 6   Marisa: ......
+line 7   Marisa: Oh well, I'm not going back to Makai anyway.
+after 7
+  gaiji 6
+line 8   \s\s\s\s\s\s\s\sI don't want to fight her again~
+line 9   \s\s\s\s\s\s\s\sMaybe I'll just live in peace again.
+after 9
+  gaiji 6
+  gaiji 6
+line 10  Marisa: ......
+line 11  Marisa: Grr, as if I could do that!
+after 11
+  gaiji 20
+  gaiji 20
+line 12  Marisa: Training! It's time for training!
+line 13  \s\s\s\s\s\s\s\sI can't lose to her!!
+line 14  Marisa: Let's go, Reimu! Training time!!
+line 15  Reimu:  Wait, why me too~
+after 15
+  gaiji 9
+line 16  Marisa: Quit complaining and just follow me!
+after 16
+  gaiji 20
+line 17  Reimu:  I told you, I hate training~
+after 17
+  gaiji 9
+  gaiji 9
+line 18  Marisa: Hush, hush!
+line 19  \s\s\s\s\s\s\s\sWe're training until I can beat her!!
+line 20  Reimu:  ...Wait, "her"? Who's "her"??
+line 21  \s\s\s\s\s\s\s\sAnd so, for some reason, Reimu ended up being made to train too.
+line 22  \s\s\s\s\s\s\s\s---------------------------------------------
+line 23  \s\s\s\s\s\s\s\sBAD END 2
+line 24  \s\s\s\s\s\s\s\sAim for a no-continue clear!
+line 25  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED02.TXT]
+line 0   Shinki: Heh heh heh...
+line 1   \s\s\s\s\s\s\s\sDid you really think that was enough to beat me?
+line 2   Mima:   ......
+line 3   Shinki: You've got a long way to go. Come back when you're ready!!
+line 4   \s\s\s\s\s\s\s\s......And after that
+line 5   Mima:   Aah, I lost...
+line 6   Mima:   I've still got a long way to go too...
+line 7   Mima:   ......
+line 8   Mima:   Well, I mean, she WAS a god~
+after 8
+  gaiji 9
+  gaiji 9
+line 9   \s\s\s\s\s\s\s\sHmmm.
+line 10  Mima:   Oh well. (Is that really okay?)
+after 10
+  gaiji 9
+line 11  Mima:   For now, I guess I'll go pick on Reimu.
+after 11
+  gaiji 6
+line 12  Reimu:  What are you here for this time~
+after 12
+  gaiji 9
+  gaiji 9
+line 13  Mima:   Well~ I'm bored, so I thought I'd wreck this place (the shrine).
+line 14  Reimu:  What kind of crazy talk is that in the middle of the night~
+after 14
+  gaiji 9
+  gaiji 9
+line 15  \s\s\s\s\s\s\s\sGo home, go home.
+line 16  Mima:   I told you, I'm bored.
+after 16
+  gaiji 6
+line 17  Reimu:  What is with you~
+after 17
+  gaiji 9
+line 18  \s\s\s\s\s\s\s\sMima, who (supposedly) won't be satisfied until she beats Shinki.
+line 19  \s\s\s\s\s\s\s\s---------------------------------------------
+line 20  \s\s\s\s\s\s\s\sBAD END 3
+line 21  \s\s\s\s\s\s\s\sAim for a no-continue clear!
+line 22  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED03.TXT]
+line 0   Shinki: Heh heh heh...
+line 1   \s\s\s\s\s\s\s\sDid you really think that was enough to beat me?
+line 2   Yuuka:  Oh my.
+after 2
+  gaiji 9
+  gaiji 9
+line 3   Shinki: You've got a long way to go. Come back when you're ready!!
+line 4   \s\s\s\s\s\s\s\s......And after that
+line 5   Yuuka:  Huh?
+line 6   Yuuka:  Now why did I lose...?
+line 7   Yuuka:  ......Hmmm.
+line 8   Yuuka:  Hmm, I see.
+line 9   Yuuka:  You must have been tired today.
+line 10  \s\s\s\s\s\s\s\sProbably.
+line 11  Yuuka:  I mean you, of course. (Who are you talking to?
+after 11
+  gaiji 9
+  gaiji 9
+  text  )
+line 12  Yuuka:  I'll just go play there another day...
+line 13  Yuuka:  Pick me when you're in better shape, okay?
+after 13
+  gaiji 19
+line 14  \s\s\s\s\s\s\s\s(I said, who are you talking to?
+after 14
+  gaiji 9
+  gaiji 9
+  text  )
+line 15  Yuuka:  Haah.
+line 16  \s\s\s\s\s\s\s\sAnyway, she headed off for Makai with no goal in particular.
+after 16
+  gaiji 9
+line 17  \s\s\s\s\s\s\s\s---------------------------------------------
+line 18  \s\s\s\s\s\s\s\sBAD END 4
+line 19  \s\s\s\s\s\s\s\sAim for a no-continue clear!
+line 20  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED10.TXT]
+line 0   Reimu:  All bark and no bite!
+line 1   Shinki: Why are you so strong~
+after 1
+  gaiji 9
+line 2   Reimu:  I'm normal. Totally normal.
+after 2
+  gaiji 6
+line 3   Shinki: Anyway, what was it you came to Makai for again?
+line 4   Reimu:  Like I said~!
+line 5   \s\s\s\s\s\s\s\sLately, monsters keep coming to the human world way too much!
+line 6   Reimu:  If you're Makai's god, then do something about it!!
+line 7   Shinki: I suppose I have no choice. In honor of your strength, I'll take care of it...
+line 8   Reimu:  Please do.
+line 9   Shinki: Yes, yes.
+after 9
+  gaiji 9
+line 10  Reimu:  Well then, I'll be off.
+after 10
+  gaiji 6
+line 11  Shinki: *sniff sniff*...
+line 12  \s\s\s\s\s\s\s\s(She just trashes the place and goes home...)
+line 13  \s\s\s\s\s\s\s\s...And so, before anyone knew it,
+line 14  Reimu:  Finally, peace is restored.
+after 14
+  gaiji 6
+line 15  \s\s\s\s\s\s\s\s(It feels like it's been peaceful here all along, though.
+after 15
+  gaiji 9
+  text  )
+line 16  Reimu:  Now, what should I do next?
+line 17  Reimu:  ....
+line 18  Reimu:  For now, I guess I'll sweep the shrine grounds...
+line 19  Reimu:  ......
+line 20  Reimu:  Haaah, I ended up bored after all...
+line 21  Reimu:  Nothing's as boring as peace~
+line 22  Reimu:  ...Hmmm.
+line 23  Reimu:  ...Huh?
+line 24  Reimu:  What's that? Something's shining over there...
+line 25  Reimu:  ...?
+line 26  Reimu:  Ah!?
+line 27  Reimu:  It's getting closer...
+line 28  Reimu:  Oh, it looks like a monster...
+line 29  Reimu:  Did it get left behind in this world after all that mess?
+line 30  Reimu:  Well, I could exterminate it, but...
+line 31  Reimu:  This time it might be a little bit my fault too, so I'll leave it be.
+after 31
+  gaiji 9
+line 32  Reimu:  Hmmm.
+line 33  Reimu:  I'm bored, so maybe I'll catch it and keep it as a pet.
+after 33
+  gaiji 9
+line 34  Reimu:  Wait, what kind of shrine is this, anyway?
+after 34
+  gaiji 9
+  gaiji 9
+line 35  Reimu:  Hm?
+line 36  Reimu:  Ah!?
+line 37  Reimu:  Hey, wait!
+after 37
+  gaiji 9
+  gaiji 9
+line 38  Reimu:  What's going on?
+line 39  \s\s\s\s\s\s\s\sAll of a sudden there are more and more monsters!
+after 39
+  gaiji 9
+  gaiji 9
+line 40  Reimu:  That woman (Shinki) had better keep her promise~!
+after 40
+  gaiji 20
+line 41  Shinki: You called?
+line 42  Reimu:  Yes, I called!
+after 42
+  gaiji 20
+line 43  Shinki: ...
+line 44  Reimu:  ...
+line 45  Reimu:  So why are YOU here~
+after 45
+  gaiji 9
+line 46  Shinki: Sorry, they just won't listen to me.
+after 46
+  gaiji 9
+line 47  Shinki: Well, um, it seems the Makai folk learned how to open holes into the human world on their own.
+after 47
+  gaiji 9
+line 48  Shinki: So they're coming over here without me having any say.
+after 48
+  gaiji 9
+line 49  Reimu:  So you mean...
+line 50  Shinki: Yes, it seems anyone can now come over here, anytime, from anywhere.
+line 51  Reimu:  "It seems"...? Hey!
+after 51
+  gaiji 9
+line 52  Shinki: Sorry~ There's nothing I can do about it anymore.
+after 52
+  gaiji 9
+line 53  Reimu:  And you call yourself a god?
+after 53
+  gaiji 9
+line 54  Shinki: Well, um...
+after 54
+  gaiji 9
+line 55  Shinki: So, I'll leave the rest to you.
+line 56  Reimu:  Hey, you!
+after 56
+  gaiji 9
+line 57  Shinki: Bye!
+after 57
+  gaiji 9
+line 58  Reimu:  Get back here~!
+after 58
+  gaiji 20
+line 59  Reimu:  What am I supposed to do?
+after 59
+  gaiji 9
+line 60  Reimu:  ......
+line 61  Reimu:  I'll get you back for this, I swear~!!
+line 62  Reimu:  You'd better be ready~!!
+line 63  Shinki: ...
+after 63
+  gaiji 9
+  gaiji 9
+line 64  \s\s\s\s\s\s\s\sIn the end, monsters or no monsters, as long as Reimu is around,
+line 65  \s\s\s\s\s\s\s\sthe Hakurei Shrine will never know quiet. Well, then.
+line 66  \s\s\s\s\s\s\s\s---------------------------------------------
+line 67  \s\s\s\s\s\s\s\sGOOD END 1
+line 68  \s\s\s\s\s\s\s\sWell done!!
+line 69  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED11.TXT]
+line 0   Shinki: I lost...
+line 1   Marisa: That was nothing special.
+line 2   Shinki: Anyway, what did you even come to Makai for~
+after 2
+  gaiji 9
+line 3   Marisa: Huh? Didn't I say at the start?
+line 4   Shinki: ?
+line 5   Marisa: I'm going to beat the god of Makai and become a god myself!
+after 5
+  gaiji 6
+line 6   Shinki: Wha-?
+after 6
+  gaiji 9
+line 7   Marisa: ...Not that I ever said that, though...
+line 8   Shinki: Hey!
+after 8
+  gaiji 20
+line 9   Shinki: A-anyway, beating me won't make you a god!
+after 9
+  gaiji 9
+line 10  Marisa: Really?
+line 11  Shinki: Really, really!
+after 11
+  gaiji 9
+line 12  Marisa: Well, I wasn't planning to anyway.
+after 12
+  gaiji 6
+line 13  Shinki: Phew.
+after 13
+  gaiji 9
+line 14  Marisa: I came to Makai to sightsee.
+after 14
+  gaiji 6
+line 15  Shinki: What's that supposed to mean?
+after 15
+  gaiji 9
+line 16  Marisa: Well, I just came to have fun.
+line 17  Marisa: I'm tired of playing now, so I'll head home.
+after 17
+  gaiji 6
+line 18  Shinki: Please do...
+line 19  Marisa: Later.
+line 20  Shinki: Phew...
+line 21  \s\s\s\s\s\s\s\s...And so, before anyone knew it,
+line 22  Marisa: I've gotten pretty strong, haven't I?
+line 23  Marisa: And I learned all kinds of magic in Makai.
+line 24  Marisa: ......
+line 25  Marisa: Where should I go play next?
+line 26  Marisa: Hmmm...
+line 27  Marisa: Maybe the spirit world next?
+after 27
+  gaiji 6
+line 28  Marisa: What should I do~
+line 29  Marisa: ...is what I'm thinking. What do you say, Reimu?
+line 30  Reimu:  You called me over just to ask that?
+after 30
+  gaiji 9
+line 31  Marisa: Well, um...
+after 31
+  gaiji 9
+line 32  Reimu:  If you want to go to the spirit world, I can send you there!
+line 33  Marisa: ...I think I'll pass.
+after 33
+  gaiji 9
+line 34  Reimu:  Still, so you actually live in a proper house~
+line 35  \s\s\s\s\s\s\s\sYou pop up out of nowhere all the time, so I figured you were some kind of mosquito larva.
+line 36  Marisa: Hey, you!
+after 36
+  gaiji 20
+line 37  Reimu:  If you're that bored, could you exterminate the monsters that come to my shrine?
+line 38  Marisa: Hmm, they're all small fry anyway, right?
+line 39  Reimu:  They are, but... you're bored, right?
+line 40  Marisa: I'm bored, so I'll do a little.
+line 41  Reimu:  Thanks.
+after 41
+  gaiji 6
+line 42  \s\s\s\s\s\s\s\s...A little while later
+line 43  Reimu:  Looks like the monsters are running away on their own...
+line 44  Reimu:  Are you famous for something in Makai?
+line 45  Marisa: Ahaha.
+after 45
+  gaiji 9
+line 46  Reimu:  Well, it's handy, anyway.
+line 47  \s\s\s\s\s\s\s\s(She'd never believe me if I said I beat Makai's god~)
+line 48  Reimu:  Marisa~ Over here too, please~
+line 49  Marisa: Coming~
+line 50  \s\s\s\s\s\s\s\sIn the end, the shrine stayed full of monsters, but exterminating
+line 51  \s\s\s\s\s\s\s\sthem seems to have gotten a little easier. Well, um...
+line 52  \s\s\s\s\s\s\s\s---------------------------------------------
+line 53  \s\s\s\s\s\s\s\sGOOD END 2
+line 54  \s\s\s\s\s\s\s\sWell done!!
+line 55  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED12.TXT]
+line 0   Shinki: I lost...
+line 1   Mima:   Makai's god is only so-so after all.
+line 2   Shinki: What ARE you~?
+after 2
+  gaiji 9
+line 3   Mima:   Like I said~ I'm the god of the human world. (A lie)
+line 4   Shinki: Hmmm.
+after 4
+  gaiji 9
+line 5   Shinki: But I'm pretty sure your world has about eight million gods, right?
+line 6   Mima:   Well, um...
+after 6
+  gaiji 9
+line 7   Shinki: So why would one god out of eight million come over here~
+after 7
+  gaiji 9
+line 8   Mima:   Maybe I'd built up a little stress?
+line 9   Shinki: What's that supposed to mean?
+line 10  Mima:   Well, I'm done here anyway.
+line 11  Shinki: Huh?
+line 12  Mima:   Well, so long.
+line 13  Shinki: Please never come back...
+line 14  \s\s\s\s\s\s\s\s...And so, before anyone knew it,
+line 15  Mima:   First real fight in ages. Maybe I'm a bit tired~
+line 16  Mima:   But...
+line 17  Mima:   If even someone that weak can be a god, maybe I'll become one too?
+line 18  Mima:   One in eight million.
+after 18
+  gaiji 9
+line 19  Mima:   Hmmm...
+line 20  Mima:   ...So, how does one become a god, anyway?
+line 21  Mima:   Was she really even a god in the first place?
+after 21
+  gaiji 9
+line 22  Mima:   Reimu would've made a much better one.
+line 23  Mima:   ...
+line 24  Mima:   Staying a ghost does seem like more fun.
+after 24
+  gaiji 19
+line 25  Mima:   ...Still, hmmm...
+line 26  \s\s\s\s\s\s\s\sI feel like I'm forgetting something...
+line 27  Mima:   Hmm, what was it?
+line 28  Mima:   Well, for now, I'll go to the shrine.
+line 29  \s\s\s\s\s\s\s\s...After that
+line 30  Mima:   And so, I tried giving off a proper ghostly air.
+line 31  Reimu:  What's that supposed to be?
+after 31
+  gaiji 9
+line 32  Mima:   Well, um...
+after 32
+  gaiji 9
+line 33  Reimu:  A bedsheet?
+line 34  Mima:   I'm a ghost, after all.
+line 35  Reimu:  Honestly, and here I am busy~
+line 36  Mima:   Huh, busy with what?
+line 37  Reimu:  There've been so many monsters lately~
+line 38  Mima:   Ah...
+line 39  Reimu:  If you're bored, exterminate some for me~
+after 39
+  gaiji 9
+line 40  Mima:   That's it, that's what I forgot to tell you...
+line 41  Reimu:  Huh, what? You'll help me?
+line 42  Mima:   No, I won't help.
+line 43  \s\s\s\s\s\s\s\sIn the end, the shrine stayed full of monsters, but Mima seems
+line 44  \s\s\s\s\s\s\s\shappy so long as the fighting is fun while it lasts. Well, um.
+line 45  \s\s\s\s\s\s\s\s---------------------------------------------
+line 46  \s\s\s\s\s\s\s\sGOOD END 3
+line 47  \s\s\s\s\s\s\s\sWell done!!
+line 48  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED13.TXT]
+line 0   Shinki: You're so strong~
+after 0
+  gaiji 9
+line 1   Yuuka:  Tell me something I don't know.
+line 2   Shinki: By the way, what did you come to Makai for~
+after 2
+  gaiji 9
+line 3   Yuuka:  Like I said, I was bored, so I just came to play.
+line 4   Shinki: What's that supposed to mean?
+line 5   Yuuka:  I just love picking on the weak.
+after 5
+  gaiji 6
+line 6   Shinki: *sniff sniff sniff*
+line 7   Yuuka:  Well, I suppose I'll go home now.
+after 7
+  gaiji 6
+line 8   Shinki: Really? Then please, the sooner the better.
+after 8
+  gaiji 6
+line 9   Yuuka:  Bye, I might come again.
+line 10  Shinki: Please never come back.
+line 11  \s\s\s\s\s\s\s\s...And so, before anyone knew it,
+line 12  Yuuka:  Hmm, magic is nice too~
+line 13  Yuuka:  Maybe I should learn to use magic too?
+line 14  Yuuka:  Then I might become even more unbeatable!
+line 15  Yuuka:  That settles it! Time to practice magic.
+after 15
+  gaiji 6
+line 16  Yuuka:  ...Hmmm.
+line 17  Yuuka:  So, how do you use magic, anyway?
+line 18  Yuuka:  Like this?
+line 19  Yuuka:  Hmmm.
+line 20  Yuuka:  It's dangerous to practice here, so let's go somewhere wide open~
+line 21  \s\s\s\s\s\s\s\s...After that
+line 22  Yuuka:  This spot looks just right.
+line 23  Yuuka:  Hyaaah!....
+line 24  Yuuka:  Take that!!....
+line 25  Yuuka:  Hmmm.
+line 26  Yuuka:  Somehow, I feel like that's not quite it...
+line 27  Yuuka:  Amamika Muimui Torte de Pui!!
+line 28  Yuuka:  Hmmm.
+line 29  Yuuka:  I really don't get how this works...
+line 30  Yuuka:  ......
+line 31  Yuuka:  Come to think of it, around here somewhere......
+line 32  Yuuka:  There she is.
+after 32
+  gaiji 6
+line 33  Yuuka:  That girl's a magician, isn't she?
+after 33
+  gaiji 6
+line 34  Yuuka:  I'll just steal how to use magic from her~
+line 35  Yuuka:  ......
+line 36  Yuuka:  If I tail her quietly like this, she's bound to use magic sometime~
+after 36
+  gaiji 6
+line 37  Yuuka:  And I've dressed up like a magician, at least.
+line 38  Yuuka:  Not that ordinary people can see it, I suppose.
+after 38
+  gaiji 6
+line 39  Yuuka:  ......
+line 40  Yuuka:  Hurry up and use some magic~
+after 40
+  gaiji 6
+line 41  Marisa: ......
+after 41
+  gaiji 9
+line 42  Marisa: Somehow I feel a really creepy stare~
+after 42
+  gaiji 9
+  gaiji 9
+line 43  \s\s\s\s\s\s\s\sTo Yuuka, power is everything. Now that she can use magic too,
+line 44  \s\s\s\s\s\s\s\sit seems she's become even more of a menace. Well, um.
+line 45  \s\s\s\s\s\s\s\s---------------------------------------------
+line 46  \s\s\s\s\s\s\s\sGOOD END 4
+line 47  \s\s\s\s\s\s\s\sWell done!!
+line 48  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED20.TXT]
+line 0   \s\s\s\s\s\s\s\s......And after that
+line 1   Reimu:  Okay, when you're done cleaning there, do this side too.
+after 1
+  gaiji 6
+line 2   Alice:  *sniff sniff*
+after 2
+  gaiji 9
+line 3   Reimu:  Well? Answer me.
+line 4   Alice:  Why do I have to do this~
+after 4
+  gaiji 9
+line 5   Reimu:  Got a problem with it? You're so weak, though.
+line 6   Alice:  I'm sorry.
+after 6
+  gaiji 9
+line 7   Reimu:  As punishment for running wild in this world, you'll work at my place for a while.
+after 7
+  gaiji 6
+line 8   Alice:  *sniff sniff sniff*~
+after 8
+  gaiji 9
+line 9   \s\s\s\s\s\s\s\sIn the end, even Makai's magician was no match for Reimu.
+line 10  \s\s\s\s\s\s\s\s---------------------------------------------
+line 11  \s\s\s\s\s\s\s\sEXTRA END 1
+line 12  \s\s\s\s\s\s\s\sCongratulations!!
+line 13  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED21.TXT]
+line 0   \s\s\s\s\s\s\s\s......And after that
+line 1   Marisa: I'll be taking this book.
+after 1
+  gaiji 6
+line 2   Alice:  Hey~ Let me down~
+after 2
+  gaiji 9
+line 3   Marisa: You can hang there and think about what you did.
+after 3
+  gaiji 6
+line 4   Alice:  Don't "you can" me!
+after 4
+  gaiji 20
+line 5   Alice:  How long are you going to leave me hanging~
+after 5
+  gaiji 9
+line 6   Marisa: Until I learn this magic.
+line 7   Alice:  Like I said~ Humans can't use that magic~
+after 7
+  gaiji 9
+line 8   Marisa: Then you'll stay like that forever.
+after 8
+  gaiji 19
+line 9   Alice:  Heeey~
+after 9
+  gaiji 9
+line 10  \s\s\s\s\s\s\s\sWill Marisa ever be able to learn the ultimate magic?
+line 11  \s\s\s\s\s\s\s\s---------------------------------------------
+line 12  \s\s\s\s\s\s\s\sEXTRA END 2
+line 13  \s\s\s\s\s\s\s\sCongratulations!!
+line 14  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED22.TXT]
+line 0   \s\s\s\s\s\s\s\s......And after that
+line 1   Alice:  How does it taste?
+line 2   Mima:   "How does it taste, my master?" Isn't that how it goes?
+line 3   Alice:  How does it taste, my master?
+after 3
+  gaiji 5
+line 4   Mima:   Still needs work.
+line 5   Alice:  Why do I have to be doing this~
+after 5
+  gaiji 9
+line 6   Mima:   Want another round?
+line 7   Alice:  Waaah~
+after 7
+  gaiji 9
+line 8   Mima:   Well, Makai's god (Shinki) had a maid, so I wanted one too.
+line 9   Alice:  *sniff sniff* I never should've picked a fight with her.
+after 9
+  gaiji 9
+line 10  Mima:   Anyway, go make this sake over again.
+line 11  Alice:  Waaah~
+after 11
+  gaiji 9
+line 12  \s\s\s\s\s\s\s\sMima, who thought about becoming a god for real for a moment. Hmmm.
+line 13  \s\s\s\s\s\s\s\s---------------------------------------------
+line 14  \s\s\s\s\s\s\s\sEXTRA END 3
+line 15  \s\s\s\s\s\s\s\sCongratulations!!
+line 16  \s\s\s\s\s\s\s\s---------------------------------------------
+
+[op/_ED23.TXT]
+line 0   \s\s\s\s\s\s\s\s......And after that
+line 1   Yuuka:  Ufufu~
+after 1
+  gaiji 6
+  text  \sThis time I'll follow this girl~
+line 2   Yuuka:  And then I'll steal that magic.
+after 2
+  gaiji 6
+line 3   Alice:  ...I made it back to Makai safely after that, but...
+line 4   Alice:  Somehow I feel a really creepy stare.
+after 4
+  gaiji 9
+line 5   Yuuka:  Ufufu~
+after 5
+  gaiji 6
+line 6   Alice:  (Shiver
+after 6
+  gaiji 9
+  text  )
+line 7   Alice:  Did I catch a cold or something?
+after 7
+  gaiji 9
+line 8   \s\s\s\s\s\s\s\sI've got the chills.
+after 8
+  gaiji 9
+  gaiji 9
+line 9   \s\s\s\s\s\s\s\sBut Alice doesn't go around using the ultimate magic every day...
+line 10  \s\s\s\s\s\s\s\s---------------------------------------------
+line 11  \s\s\s\s\s\s\s\sEXTRA END 4
+line 12  \s\s\s\s\s\s\s\sCongratulations!!
+line 13  \s\s\s\s\s\s\s\s---------------------------------------------
