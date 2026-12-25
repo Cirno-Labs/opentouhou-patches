@@ -386,6 +386,10 @@ def string_problems(key: str, text: str, default: str) -> list[str]:
     found = []
     if key.startswith(RIGHT_ALIGNED_STRINGS) and not text.endswith("\\s"):
         found.append(f"{key} is right-aligned: end it with \\s")
+    if key.startswith(RIGHT_ALIGNED_STRINGS):
+        width, limit = max(row_widths(text)), max(row_widths(default))
+        if width > limit:
+            found.append(f"{key} is {width} columns, over the original's {limit}")
     if key.startswith(SPAN_STRINGS):
         ours, theirs = span(text), span(default)
         if ours[0] < theirs[0] or ours[1] > theirs[1]:
@@ -394,6 +398,8 @@ def string_problems(key: str, text: str, default: str) -> list[str]:
         last, box = span(text)[1], max(row_widths(default))
         if last >= box:
             found.append(f"{key} inks column {last}, past the {box}-column box")
+        if re.match(r"No\.\d+(?![\d ])", text):
+            found.append(f"{key} runs its number into the title: put a space after No.N")
     if key in VERDICT_ART_STRINGS:
         width = max(row_widths(text))
         limit = max(row_widths(default))
@@ -456,6 +462,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     section = None
     rows: dict[tuple[str, str], tuple[str, str]] = {}
     row_key = None
+    music_rows: dict[tuple[str, int, int], tuple[str, str]] = {}
     for number, raw in enumerate(translation.read_text(encoding="utf-8").splitlines(), 1):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
@@ -528,6 +535,8 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 if width > limit:
                     print(f"{where}: music row {words[1]} is {width} columns, over {limit}")
                     problems += 1
+                track, _, row = words[1].partition(".")
+                music_rows[(section, int(track), int(row))] = (where, line.split(None, 2)[2])
             if section.startswith(("main/_dm", "op/_ed")) and words[0] != "delete" and len(words) > 1:
                 row_key = (section, words[1])
                 where_row, row = rows.get(row_key, (where, ""))
@@ -545,6 +554,14 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 problems += 1
         elif width > DIALOGUE_LINE_WIDTH:
             print(f"{where}: dialogue row {key} is {width} columns, over {DIALOGUE_LINE_WIDTH}")
+            problems += 1
+    for (section, track, row), (where, text) in music_rows.items():
+        below = music_rows.get((section, track, row + 1))
+        if row == 0 or below is None:
+            continue
+        word = below[1].replace("\\s", " ").split()[:1]
+        if word and word[0][0].islower() and span(f"{text} {word[0]}")[1] < MUSIC_LINE_WIDTH:
+            print(f"{where}: music row {track}.{row} breaks early: \"{word[0]}\" fits on it")
             problems += 1
     boxes: dict[tuple[str, str], list[tuple[int, int, str]]] = {}
     for (section, key), (where, row) in rows.items():
