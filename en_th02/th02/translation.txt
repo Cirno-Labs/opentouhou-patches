@@ -456,3 +456,166 @@ line 28.0  Genjii: Well done, Mistress.
 line 29.0  Genjii: The Yin-Yang Orb's power, as
 line 29.1  \s\s\s\s\s\s\s\sexpected.
 line 30.0  Reimu: Nope, that's all me.
+
+[end1.txt]
+line 0     \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sAnd after that...
+line 1     Phew. It's been ages since Mima and the
+line 2     others got away, but they've done nothing.
+line 3     What were they even after, in the end?
+line 4     \s\s\s\s\s\s\s\s\s\s\s\s\s\s...Were they just teasing me?
+line 5     \s\s\s\s\s\s...If so, that's really annoying.
+line 6     \s\s\s\s\s\s\s\sYou just need more training, is all.
+line 7     Yes, yes, I know. I'll do it, okay?
+line 8     \s\s\s\s\s\s\s\s...Ugh, I hate training.
+line 9     ...Ugh, I'm getting gloomier and gloomier.
+line 10    \s\s\s\s\s\sThat's because you don't train enough.
+line 11    ...And my body's feeling heavier, too...
+line 12    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...Hey, wait!
+line 13    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sMarisa!!
+line 14    Oh, quit moping and let's go train.
+line 15    I'll help you out.
+line 16    \s\s\s\s\s\sWhy are you even here?!
+line 17    \s\s\s\s\s\s(And on top of my head, too!!)
+line 18    \s\s\s\sI was bored, so I came. That's fine, no?
+line 19    Besides, I thought I'd whip lazy Reimu,
+line 20    who hates training, back into shape.
+line 21    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...Mmh.
+line 22    \sCome on, let's start. Fun training time!
+line 23    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...I hate this.
+line 24    \sCome on, training, training!
+line 25    \sHold it right there!!
+line 26    \sHow is THIS training?!
+line 27    Hm? You'll never get strong if you can't
+line 28    handle heights, you know?
+line 29    Gyaaah, it's so hiiigh, my clothes are
+line 30    stretchiiing, heeelp!
+line 31    Now, let's go even higher.
+line 32    Hiiieeeeeeeeeeee!
+line 33    \s- BAD END 1   Try to No Continue!!
+line 34    Hm? Training under a waterfall is a classic.
+line 35    This is absolutely NOT a waterfall!!
+line 36    But it's proper water, isn't it?
+line 37    Where?! What IS this gooey liquid?!
+line 38    It's all slimy and gross~!
+line 39    Oh dear, did I get the spell wrong?
+line 40    Hiiiiiiiiiiii!
+line 41    \s- BAD END 2   Try to No Continue!!
+line 42    Hm? It's the traditional burning at stake.
+line 43    What kind of training burns you at stake?!
+line 44    But it's magic fire, so it's only for show.
+line 45    Stay calm, whatever happens.
+line 46    \s\s\s\s\s\s\s\sLiar~ It's hot, it's hot~
+line 47    \s\s\s\s\s\s\s\sWaaah~ My clothes are scorched~
+line 48    Oh dear, did I get the spell wrong?
+line 49    Hiiiiiiiiiiii!
+line 50    \s- BAD END 3   Try to No Continue!!
+
+[end3.txt]
+line 0     pts... Beyond-God Maiden!!
+line 1     pts... Godlike Already!!
+line 2     pts... A-Class Shooter!!
+line 3     pts... Vanilla Harmony!
+line 4     pts... Gleeful Gamer!
+line 5     pts... Thrilled Gamer!
+line 6     pts... Needs-Practice Gamer
+line 7     pts... Non-Gamer Class
+line 8     pts... A Bit Hopeless
+line 9     pts... Inhuman Class
+line 10    pts... Something Not Human
+line 11    pts... Just die. No, seriously.
+
+[end2.txt]
+line 0     \s\s\s\s\s\s\s\s\s\s\s\sOne month later...
+line 1     \s\s\s\sPhew, I've finally swept the garden~
+line 2     \s\s\s\s\s\s\s\s\s\sLunch break, lunch break~
+line 3     \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...So bored~
+line 4     \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...
+line 5     \s\s\s\sIt's been a whole month, and nothing
+line 6     \s\s\s\shas happened at all...
+line 7     \s\s\s\sAre those guys behaving themselves?
+line 8     \s\s\s\sI sealed them behind the shrine, right?
+line 9     \s\s\s\s...I'll go take a little look.
+line 10    ...Wait, the seal's already broken~!
+line 11    \s\s\s\sNooo~ What do I do, what do I do?
+line 12    \s\s\s\s\s\s\s\s\s\s\s\s\s\sSo in the end...
+line 13    \s\s\s\s\s\s\s\sit all comes to this again~?!
+line 14    \s\s\s\sAnd so, at the Hakurei Shrine, the same
+line 15    \s\s\s\sthing happens again and again...
+line 16    \s\s\s\s\s\s\s\s\s\s\s\s\s\sSo, um...
+line 17    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sWhat is it?
+line 18    \sThat 'Hakurei power' Mima and the others
+line 19    \stalked about back then... what IS it?
+line 20    \sIt's the power to draw out the true power
+line 21    \sof the Yin-Yang Orb.
+line 22    \sThe Orb's true power?
+line 23    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...
+line 24    \sHmm, so the time to tell you has come...
+line 25    \sOoh, sounds amazing.
+line 26    \sIt is...
+line 27    'The power to eat sweets and never get fat.'
+line 28    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s......
+line 29    \sWhy on earth would they want THAT~?!
+line 30    \sHuh? Isn't that every girl's dream,
+line 31    \sthough?
+line 32    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...A dream, sure, but.
+line 33    \s\s\s\s...And yet if that's our greatest
+line 34    \streasure, what IS our shrine, really...
+line 35    \s\s\s\s...Wait, wait, can I use it, too?
+line 36    \sCan I? Can I?
+line 37    \sOf course. In fact, right now you're the
+line 38    \sonly one who can.
+line 39    \s\s\s\s...
+line 40    \sAhaha.
+line 41    \sHakurei power sure is handy~
+line 42    \sTreasure and power are only worth it used!
+line 43    \sHere's your chocolate parfait.
+line 44    \s\s\s\sOh, and a crepe, a shortcake, and an
+line 45    \s\s\s\simagawayaki too, please~
+line 46    \s...Certainly.
+line 47    \s- GOOD END 1   Congratulations!!
+line 48    \sThe true power: leave that orb somewhere,
+line 49    \sand it has a certain effect.
+line 50    \sAn effect? What kind?
+line 51    \s\s\s\s\s\s\s\s\s\s\s\s\s\s'Air freshener.'
+line 52    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s......
+line 53    \sWhy on earth would they want THAT~?!
+line 54    \sIt is no mere air freshener, mind you.
+line 55    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...What, then?
+line 56    \sYou can pick any scent you like from many.
+line 57    \sKinda handy, but it's still the same thing.
+line 58    \sIs it? Lavender to wake you in the
+line 59    \smorning, or since this is a shrine,
+line 60    \scypress, or when you feel floral, a nice
+line 61    \sfloral scent...
+line 62    \sOkay, okay, I get it.
+line 63    \s(What does 'feeling floral' even mean?)
+line 64    \s\s\s\s...And yet if that's our greatest
+line 65    \streasure, what IS our shrine, really...
+line 66    \sWell then, shall we put it by the door?
+line 67    \sThen for today...
+line 68    'Strawberry stems still under snow,' please.
+line 69    \sYaaawn~ Good night...
+line 70    \s- GOOD END 2   Congratulations!!
+line 71    \sThe Yin-Yang Orb itself...
+line 72    \sItself?
+line 73    'The power to turn into a cat at will.'
+line 74    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s......
+line 75    \sWhy on earth would they want THAT~?!
+line 76    \sThey must just like cats.
+line 77    \sEven so~
+line 78    \sBesides, it's not just any cat.
+line 79    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...What, then?
+line 80    \sIt's adorable.
+line 81    \sIt's just a cat. Just a cat.
+line 82    \sWhat's wrong with that? It's adorable.
+line 83    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s.........
+line 84    \sIt IS supposed to be our shrine's treasure.
+line 85    \s...Still, when it's in the way, just make
+line 86    \sit an orb again. No food, no litter box,
+line 87    \sno rampaging, no fleas...
+line 88    \s...Like a cat with only the good parts.
+line 89    \sThat might be really great. Really.
+line 90    \sBut why is THIS a sacred treasure?
+line 91    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s......
+line 92    \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s...It's cute, though.
+line 93    \s- GOOD END 3   Congratulations!!
