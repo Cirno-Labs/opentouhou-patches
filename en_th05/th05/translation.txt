@@ -1552,6 +1552,7 @@ after 14
 line 15  \s\s\s\s\s\s\s\s(It feels like it's been peaceful here all along, though.
 after 15
   gaiji 9
+  text )
   text  )
 line 16  Reimu:  Now, what should I do next?
 line 17  Reimu:  ....
@@ -1646,7 +1647,7 @@ after 63
   gaiji 9
   gaiji 9
 line 64  \s\s\s\s\s\s\s\sIn the end, monsters or no monsters, as long as Reimu is around,
-line 65  \s\s\s\s\s\s\s\sthe Hakurei Shrine will never know quiet. Well, then.
+line 65  \s\s\s\s\s\s\s\sthe Hakurei Shrine will never know quiet. Well, um.
 line 66  \s\s\s\s\s\s\s\s---------------------------------------------
 line 67  \s\s\s\s\s\s\s\sGOOD END 1
 line 68  \s\s\s\s\s\s\s\sWell done!!
