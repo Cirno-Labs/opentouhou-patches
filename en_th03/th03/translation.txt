@@ -209,12 +209,12 @@ line 12  Chiyuri: I think that's kinda off.
 line 13  Yumemi: Anyway, a promise is a promise. I'll grant your\n\s\s\s\s\s\s\s\swish.
 line 14  Reimu:  Really? Yay!
 line 15  Yumemi: ...Just so you know, I'm only human too, so nothing\n\s\s\s\s\s\s\s\scrazy.
-line 16  Reimu:  Okay then. Let's see...
+line 16  Reimu:  OK then. Let's see...
 line 17  Reimu:  ...What CAN you do?
 line 18  Yumemi: Well, um, you know.
 line 19  Reimu:  Oh well. Cleaning the big shrine every day is a real\n\s\s\s\s\s\s\s\spain. So can't you make it so the cleaning gets\n\s\s\s\s\s\s\s\sdone, swish swish swish?
 line 20  Yumemi: Hmm! OK!
-line 21  \s\s\s\s\s\s\s\sLet's see, then I'll give you a housework android.
+line 21  \s\s\s\s\s\s\s\sLet's see... I'll give you a housework android.
 line 22  Reimu:  Ooh~!
 line 23  Yumemi: Come forth, Mul*i~!
 line 24  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sBONK!!
@@ -225,7 +225,7 @@ line 28  Reimu:  Yes, yes, that's the idea! But are you sure?
 line 29  Yumemi: A promise is a promise. Besides, I'll have Chiyuri\n\s\s\s\s\s\s\s\sdo the cleaning, so it's fine.
 line 30  Chiyuri: Whaaat~.
 line 31  Yumemi: You've been whacking me on the head all day, haven't\n\s\s\s\s\s\s\s\syou?
-line 32  Yumemi: Now, her name is Rukoto. She runs semi-permanently,\n\s\s\s\s\s\s\s\sand besides cleaning she does cooking, laundry and\n\s\s\s\s\s\s\s\smore. An all-purpose android.
+line 32  Yumemi: Now, her name is Ruukoto. She runs semi-permanently,\n\s\s\s\s\s\s\s\sand besides cleaning she does cooking, laundry and\n\s\s\s\s\s\s\s\smore. An all-purpose android.
 line 33  Reimu:  Thank you, Dora*mon!
 line 34  Yumemi: Who are you calling that?!
 line 35  Yumemi: Well, we'll be going home. Take care~!
@@ -241,16 +241,16 @@ line 44  Marisa: It felt so much like a real shrine that I got a\n\s\s\s\s\s\s\s
 line 45  Reimu:  Marisa, "dizzy"? You fell flat on your face...
 line 46  Marisa: Well, you know. Um.
 line 47  Marisa: Anyway, is the cleaning going well?
-line 48  Reimu:  About that. When I ask Rukoto to clean...
+line 48  Reimu:  About that. When I ask Ruukoto to clean...
 line 49  \s\s\s\s\s\s\s\sshe starts cleaning with a really happy look.
 line 50  Reimu:  But she cleans with a broom, and she's super clumsy\n\s\s\s\s\s\s\s\sat it.
 line 51  Reimu:  It takes forever, and I end up having to help\n\s\s\s\s\s\s\s\sanyway.
 line 52  Reimu:  Honestly, they've got science good enough to build\n\s\s\s\s\s\s\s\san android, so why not make her actually useful?
 line 53  Marisa: Maybe it's a hobby.
-line 54  Rukoto: Um~. Where was I supposed to clean again?
+line 54  Ruukoto: Um~. Where was I supposed to clean again?
 line 55  Reimu:  Clean anywhere you like.
-line 56  Rukoto: O~kay!
-line 57  Marisa: A-Anyway, what does Rukoto run on?
+line 56  Ruukoto: O~kay!
+line 57  Marisa: A-Anyway, what does Ruukoto run on?
 line 58  Reimu:  That's the mystery.
 line 59  \s\s\s\s\s\s\s\sShe doesn't seem to eat anything, and she has no\n\s\s\s\s\s\s\s\sfuel cap anywhere,
 line 60  \s\s\s\s\s\s\s\sbut they said she runs semi-permanently.
@@ -258,7 +258,7 @@ line 61  Marisa: Doesn't "semi-permanently" just mean longer than her\n\s\s\s\s\
 line 62  Reimu:  True. Then maybe she has some kind of battery that\n\s\s\s\s\s\s\s\scan't be replaced.
 line 63  Marisa: Who knows~. Maybe she sucks out your life force\n\s\s\s\s\s\s\s\snight after night, Reimu~.
 line 64  Reimu:  Eww, don't scare me~. Jeez.
-line 65  Rukoto: ~~
+line 65  Ruukoto: ~~
 line 66  \s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\sEND
 
 # x's story.
