@@ -55,11 +55,11 @@ SETUP_EFFECTS_HELP_6           = \s\s\s\s\s\s\s\s\s\s\s\sfor machines without FM
 SETUP_EFFECTS_HELP_7           = No effects: if for some reason you'd\s\s\s\s\s\s\s\s\s\s
 SETUP_EFFECTS_HELP_8           = \s\s\s\s\s\s\s\s\s\s\s\srather have silence\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s
 SETUP_EFFECTS_HELP_9           = You can change these later in the Option menu.
-MUSIC_ROOM_GAME_1              = \sVol.1 Highly Responsive to Prayers\s
-MUSIC_ROOM_GAME_2              = \sVol.2 Story of Eastern Wonderland\s\s
-MUSIC_ROOM_GAME_3              = \sVol.3 Phantasmagoria of Dim.Dream\s\s
-MUSIC_ROOM_GAME_4              = \s\s\s\s\s\s\sVol.4 Lotus Land Story\s\s\s\s\s\s\s
-MUSIC_ROOM_GAME_5              = \s\s\s\s\s\s\s\sVol.5 Mystic Square\s\s\s\s\s\s\s\s\s
+MUSIC_ROOM_GAME_1              = \s\s\s1. Highly Responsive to Prayers\s\s
+MUSIC_ROOM_GAME_2              = \s\s\s2. Story of Eastern Wonderland\s\s\s
+MUSIC_ROOM_GAME_3              = \s\s\s3. Phantasmagoria of Dim.Dream\s\s\s
+MUSIC_ROOM_GAME_4              = \s\s\s\s\s\s\s\s4. Lotus Land Story\s\s\s\s\s\s\s\s\s
+MUSIC_ROOM_GAME_5              = \s\s\s\s\s\s\s\s\s\s5. Mystic Square\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_1_1           = No.1          A Sacred Lot\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_1_2           = No.2     Eternal Shrine Maiden\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_1_3           = No.3   The Positive and Negative\s\s\s\s
@@ -84,7 +84,7 @@ MUSIC_ROOM_TRACK_2_6           = No.6       Illusory Dreamland\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_7           = No.7       Staking Your Life\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_8           = No.8    Himorogi, Burning Violet\s\s\s\s
 MUSIC_ROOM_TRACK_2_9           = No.9       Love-Colored Magic\s\s\s\s\s\s\s
-MUSIC_ROOM_TRACK_2_10          = No.10Eastern Wonderland ～ Wild Dance
+MUSIC_ROOM_TRACK_2_10          = No.10Eastern Wonderland～Wild Dance\s
 MUSIC_ROOM_TRACK_2_11          = No.11       Complete Darkness\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_12          = No.12          Extra Love\s\s\s\s\s\s\s\s\s\s\s
 MUSIC_ROOM_TRACK_2_13          = No.13     The Tank Girl's Dream\s\s\s\s\s
@@ -2137,7 +2137,7 @@ line 13.7    \sflower. You might even glimpse
 line 13.8    \sparadise. (Mostly a mystery)
 
 [music/_music1.txt]
-line 0.0    No.1 <Eastern Wonderland ～ Pure Land>
+line 0.0    No.1 <Eastern Wonderland～Pure Land>
 line 0.4    \sTouhou Fuumaroku - Title theme
 delete 0.5
 line 0.6    \s*For 86-compatible sound only
@@ -2174,7 +2174,7 @@ line 8.0    No.9 <Love-Colored Magic>
 line 8.4    \sTouhou Fuumaroku - Marisa's theme
 delete 8.5
 line 8.6    \s*For 86-compatible sound only
-line 9.0    No.10 <Eastern Wonderland～Wild Dance>
+line 9.0    No.10<Eastern Wonderland～Wild Dance>
 line 9.4    \sTouhou Fuumaroku - Final stage theme
 line 9.5    ( Remix )
 line 9.6    \s*For 86-compatible sound only

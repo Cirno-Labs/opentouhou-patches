@@ -9,7 +9,7 @@
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H,
         dialogue rows wider than a box or boxes with too many rows, and
-        menu help lines that reach the right edge.
+        menu and music room text that reaches further than the original's.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -36,6 +36,15 @@ DIALOGUE_BOX_ROWS = 3
 # its cell's right edge blank, a half-width one inks it, so ours end in a
 # blank column.
 RIGHT_ALIGNED_STRINGS = "MAIN_MENU_HELP_"
+# The music room's game title sits between arrows drawn on the picture:
+# ours keep inside the columns the original's text takes. A track name
+# keeps inside the selection box, as wide as the original's row.
+SPAN_STRINGS = "MUSIC_ROOM_GAME_"
+BOXED_STRINGS = "MUSIC_ROOM_TRACK_"
+# A music room comment starts at x 320; the original's rows take at most
+# 38 columns. A title row takes no more than the original's, or 36.
+MUSIC_LINE_WIDTH = 38
+MUSIC_TITLE_WIDTH = 36
 VERDICT_ENTRIES = 35
 VERDICT_SIZE = 30
 
@@ -340,6 +349,14 @@ def string_problems(key: str, text: str, default: str) -> list[str]:
     found = []
     if key.startswith(RIGHT_ALIGNED_STRINGS) and not text.endswith("\\s"):
         found.append(f"{key} is right-aligned: end it with \\s")
+    if key.startswith(SPAN_STRINGS):
+        ours, theirs = span(text), span(default)
+        if ours[0] < theirs[0] or ours[1] > theirs[1]:
+            found.append(f"{key} inks columns {ours[0]}-{ours[1]}, outside the original's {theirs[0]}-{theirs[1]}")
+    if key.startswith(BOXED_STRINGS):
+        last, box = span(text)[1], max(row_widths(default))
+        if last >= box:
+            found.append(f"{key} inks column {last}, past the {box}-column box")
     return found
 
 
@@ -359,6 +376,7 @@ PICTURES = {
 def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -> int:
     units = all_units(game)
     keys = {path.lower(): {key for key, _ in found} for path, found in units.items()}
+    section_paths = {path.lower(): path for path in units}
     for path, tracks in zip(music_paths(), MUSIC_TRACKS):
         keys[path] |= {
             f"{track}.{line}" for track in range(tracks) for line in range(MUSIC_LINES)
@@ -427,6 +445,15 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 print(f"{where}: [{section}] has no key {words[1:2]}")
                 problems += 1
             used.setdefault(section, set()).add(words[1])
+            if section.startswith("music/") and words[0] == "line" and len(words) > 2:
+                width = span(line.split(None, 2)[2])[1] + 1
+                limit = MUSIC_LINE_WIDTH
+                if words[1].endswith(".0"):
+                    original = dict(units[section_paths[section]]).get(words[1], "")
+                    limit = max(span(original)[1] + 1, MUSIC_TITLE_WIDTH)
+                if width > limit:
+                    print(f"{where}: music row {words[1]} is {width} columns, over {limit}")
+                    problems += 1
             if section.startswith("main/_dm") and words[0] != "delete" and len(words) > 1:
                 row_key = (section, words[1])
                 where_row, row = rows.get(row_key, (where, ""))
