@@ -831,3 +831,54 @@ line 14.13 \shear in the game? No: this boss lasts
 line 14.14 \sa long time (she's tough), so you will
 line 14.15 \salways hear it to the end.
 delete 14.16
+
+[op2.pi]
+image images/OP2.png
+
+[opa.pi]
+image images/OPA.png
+
+[opb.pi]
+image images/OPB.png
+
+[opc.pi]
+image images/OPC.png
+
+[op_h.bft]
+image images/OP_H.png
+
+[eye.pi]
+image images/EYE.png
+
+[endft.bft]
+image images/ENDFT.png 160 0
+
+[bomb1.bft]
+image images/BOMB1.png
+
+[mikoft.bft]
+image images/GAIJI_POWER.png 3184 0
+image images/GAIJI_PLAYER.png 3216 0
+image images/GAIJI_BOMB.png 3264 0
+image images/GAIJI_HI.png 3296 0
+image images/GAIJI_POWER.png 1568 0
+image images/GAIJI_BOMB.png 1824 0
+image images/GAIJI_PLAYER.png 1856 0
+
+[ed02.pi]
+image images/ED02.png 524 88
+
+[ed03.pi]
+image images/ED03.png 118 202
+image images/ED03_2.png 324 200
+
+[ed04.pi]
+image images/ED04.png 78 222
+image images/ED04_2.png 532 104
+
+[ed05.pi]
+image images/ED05.png 320 24
+image images/ED05_2.png 70 313
+
+[ed08.pi]
+image images/ED08.png 12 16

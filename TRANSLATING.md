@@ -59,8 +59,8 @@ original has them.
 
 Pictures with Japanese drawn into them (logos, select portraits, staff
 cards, HUD gaiji, handwriting in endings) get English patches: PNGs
-drawn by a script in tools/ (tools/th04_images.py,
-tools/th05_images.py), applied with `image` edits. Not one pixel of a
+drawn by a script in tools/ (tools/th02_images.py,
+tools/th04_images.py, tools/th05_images.py), applied with `image` edits. Not one pixel of a
 patch may come from an original picture, not even cropped or recoloured:
 draw the lettering and the background under it ourselves.
 
@@ -87,6 +87,8 @@ draw the lettering and the background under it ourselves.
    sheet it clears the pixel, so CDG patches are opaque boxes. A
    multi-image file (CDG, BFT) is one sheet with its images side by
    side; a gaiji sheet is one row of 16x16 glyphs, glyph N at x = N*16.
+   Patch a gaiji sheet with one small PNG per label at its glyphs' x:
+   a sheet-wide PNG would clear every other glyph.
 5. Composite-check. Paste every patch over the decoded original in the
    scratch directory, as the game would (nearest palette colour, alpha
    rules above), scale it up and look at it: no Japanese left showing,
