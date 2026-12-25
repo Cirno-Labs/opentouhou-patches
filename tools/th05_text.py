@@ -7,8 +7,9 @@
         text: keep it out of git.
     th05_text.py check TRANSLATION GAME_DIR STRINGS_H
         Reports sections and keys the port lacks, missing keys, strings
-        whose printf conversions differ from the defaults in STRINGS_H, and
-        dialogue rows wider than a box or boxes with too many rows.
+        whose printf conversions differ from the defaults in STRINGS_H,
+        dialogue rows wider than a box or boxes with too many rows, and
+        menu help lines that reach the right edge.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -31,6 +32,10 @@ MUSIC_LINE_SIZE = 40
 # holds 3 rows.
 DIALOGUE_LINE_WIDTH = 30
 DIALOGUE_BOX_ROWS = 3
+# The menu's help line is right-aligned at x 624: a full-width glyph leaves
+# its cell's right edge blank, a half-width one inks it, so ours end in a
+# blank column.
+RIGHT_ALIGNED_STRINGS = "MAIN_MENU_HELP_"
 VERDICT_ENTRIES = 35
 VERDICT_SIZE = 30
 
@@ -322,6 +327,22 @@ def row_widths(text: str) -> list[int]:
     return [len(row.encode("cp932", "replace")) for row in plain.split("\n")]
 
 
+def span(text: str) -> tuple[int, int]:
+    """The first and last inked column of a one-row text, from 0."""
+    plain = text.replace("\\s", " ")
+    left = len(plain) - len(plain.lstrip(" 　"))
+    left = len(plain[:left].encode("cp932", "replace"))
+    return left, len(plain.rstrip(" 　").encode("cp932", "replace")) - 1
+
+
+def string_problems(key: str, text: str, default: str) -> list[str]:
+    """Where a [strings] row reaches further than the original's."""
+    found = []
+    if key.startswith(RIGHT_ALIGNED_STRINGS) and not text.endswith("\\s"):
+        found.append(f"{key} is right-aligned: end it with \\s")
+    return found
+
+
 def conversions(text: str) -> list[str]:
     return re.findall(r"%[-+ #0]*\d*(?:\.\d+)?[hlLzjt]*[diouxXeEfgGcspn%]", text)
 
@@ -386,6 +407,10 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             elif conversions(text) != conversions(strings[key]):
                 print(f"{where}: {key} changes its conversions")
                 problems += 1
+            else:
+                for problem in string_problems(key, text.strip(), strings[key]):
+                    print(f"{where}: {problem}")
+                    problems += 1
             seen_strings.add(key)
             continue
         words = line.split()
