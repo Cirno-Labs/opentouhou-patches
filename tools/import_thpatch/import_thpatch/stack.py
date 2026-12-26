@@ -111,6 +111,19 @@ def merge_files(tree: Json, paths: list[pathlib.Path]) -> Json:
     return tree
 
 
+def resolve(repos: pathlib.Path, repo: str, dependency: str) -> str:
+    """Returns the repo/patch that dependency names: itself when it names a
+    repo, else the patch in repo, or else in the first other repo that has
+    it."""
+    if "/" in dependency:
+        return dependency
+    if not (repos / repo / dependency / "patch.js").is_file():
+        for other in sorted(repos.iterdir()):
+            if (other / dependency / "patch.js").is_file():
+                return f"{other.name}/{dependency}"
+    return f"{repo}/{dependency}"
+
+
 class PatchStack:
     """The patches that a top patch pulls in, in the order they apply."""
 
@@ -129,8 +142,7 @@ class PatchStack:
             return
         seen.add(ref)
         for dependency in patch_js.get("dependencies", []):
-            dependency_ref = dependency if "/" in dependency else f"{repo}/{dependency}"
-            self._add(repos, dependency_ref, game, build, recursive, seen)
+            self._add(repos, resolve(repos, repo, dependency), game, build, recursive, seen)
         self.patches.append(
             Patch(
                 id=ref,

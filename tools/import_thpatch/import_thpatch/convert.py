@@ -295,20 +295,25 @@ def script_files(game: Game, stack: PatchStack) -> dict[str, dict[str, Table]]:
     return files
 
 
-def translation(game: Game, stack: PatchStack, source: str) -> dict[str, str]:
-    """Returns the TOML files of game's translation, by their path in the
-    game's folder."""
+def translation(game: Game, stack: PatchStack, pack: str, source: str, latin: bool) -> dict[str, str]:
+    """Returns the TOML files of game's translation from the stack of
+    thpatch's pack, by their path in the game's folder. latin lays the text out
+    for Latin letters too, for a translation that does not need the patch
+    latin."""
     settings = stack.load_settings()
+    layout = layout_section(settings)
+    if latin:
+        layout = {"": {"latin": True, **layout.get("", {})}}
     files = {
         "strings.toml": strings_section(game, stack),
         "spells.toml": spells_section(stack),
         "stages.toml": stages_section(stack),
         "music.toml": music_section(game, stack),
-        "layout.toml": layout_section(settings),
+        "layout.toml": layout,
         "notes.toml": notes_section(settings),
         **script_files(game, stack),
     }
-    header = f"Imported from thpatch's lang_en at {source}; do not edit."
+    header = f"Imported from thpatch's {pack} at {source}; do not edit."
     return {path: toml_file(header, tables) for path, tables in files.items() if any(tables.values())}
 
 

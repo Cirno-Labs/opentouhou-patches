@@ -1,16 +1,19 @@
-"""Imports thpatch's lang_en into two opentouhou patches for th06-th10.
+"""Imports thpatch's language packs into opentouhou patches for th06-th10.
 
-    import-thpatch REPOS OUT --source COMMIT [--game thNN ...]
+    import-thpatch REPOS OUT --source COMMIT [--lang CODE ...] [--game thNN ...]
 
 REPOS is a thpatch mirror: a directory of patch repositories (thpatch/,
-nmlgc/). OUT receives two patches. "latin" holds what the nmlgc patches
-of the stack give: their game files and fonts, and a layout.toml that
-lays the text out for Latin letters. "en", which needs latin, holds the
-game files and fonts of the other patches and the translation of the
-whole stack. Each has patch.ini, credits.txt, fonts/ and per game, in
-thNN/, the TOML files of its translation and the game files, pictures
-included. Executable
-patches (binhacks) are never imported.
+nmlgc/). OUT receives the patch "latin" and one patch per language, named
+by its code: lang_de becomes "de". "latin" holds what the nmlgc patches
+of lang_en's stack give: their game files and fonts, and a layout.toml
+that lays the text out for Latin letters. A language whose stack holds
+all of them needs latin and holds the game files and fonts of its other
+patches; any other language holds those of its whole stack. Each holds
+the translation of its whole stack. Each patch has patch.ini,
+credits.txt, fonts/ and per game, in thNN/, the TOML files of its
+translation and the game files, pictures included. Executable patches
+(binhacks) are never imported. A language with no files of its own for
+th06-th10 is skipped.
 """
 
 import argparse
@@ -19,17 +22,18 @@ import logging
 import pathlib
 import shutil
 
-from import_thpatch.convert import latin_translation, translation
+from import_thpatch.convert import BASE_TSA, latin_translation, translation
 from import_thpatch.games import GAMES, Game
 from import_thpatch.stack import Patch, PatchStack
 
 log = logging.getLogger("import_thpatch")
 
-TOP = "thpatch/lang_en"
+LANGUAGE_REPO = "thpatch/"
 LATIN_REPO = "nmlgc/"
+PACK_SUFFIX = " language pack"
 
 CREDITS = """\
-{what} for {games}, imported from thpatch's lang_en patch stack
+{what} for {games}, imported from thpatch's {pack} patch stack
 ({patches}) at {source}.
 
 The translations are by the contributors of the Touhou Patch Center
@@ -90,6 +94,7 @@ class Output:
     language: str
     needs: str
     what: str
+    pack: str
     games: list[str] = dataclasses.field(default_factory=list)
     patches: list[str] = dataclasses.field(default_factory=list)
     fonts: dict[str, pathlib.Path] = dataclasses.field(default_factory=dict)
@@ -116,7 +121,11 @@ class Output:
             (self.dir / "fonts").mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, self.dir / "fonts" / name)
         credits = CREDITS.format(
-            what=self.what, games=", ".join(self.games), patches=", ".join(self.patches), source=source
+            what=self.what,
+            games=", ".join(self.games),
+            pack=self.pack,
+            patches=", ".join(self.patches),
+            source=source,
         )
         (self.dir / "credits.txt").write_text(credits, encoding="utf-8")
         lines = [f"title = {self.title}", f"version = thpatch-{source}"]
@@ -132,24 +141,67 @@ class Output:
         log.info("wrote %s", self.dir)
 
 
+def language_name(top: Patch, code: str) -> str:
+    """Returns the name of the language of the pack top: its title without
+    " language pack", or code when it has no title."""
+    title = top.patch_js.get("title")
+    return title.replace(PACK_SUFFIX, "") if isinstance(title, str) and title else code
+
+
+def import_language(
+    repos: pathlib.Path, out: pathlib.Path, code: str, games: list[Game], latin: dict[str, set[str]], source: str
+) -> bool:
+    """Writes the patch of the language code to out/code. Returns False
+    when the pack has no files of its own for games, or needs a patch that
+    the mirror lacks."""
+    pack = f"lang_{code}"
+    try:
+        stacks = {
+            game.id: PatchStack(repos, LANGUAGE_REPO + pack, game.id, game.build, game.recursive) for game in games
+        }
+    except FileNotFoundError as error:
+        log.warning("%s needs a patch that the mirror lacks (%s); skipped", pack, error.filename)
+        return False
+    if not any(stack.patches[-1].game for stack in stacks.values()):
+        log.warning("%s has no files for %s; skipped", pack, ", ".join(stacks))
+        return False
+    needs_latin = all(latin[id] <= {p.id for p in stack.patches} for id, stack in stacks.items())
+    name = language_name(stacks[games[0].id].patches[-1], code)
+    output = Output(
+        out / code, f"{name} (thpatch)", code, "latin" if needs_latin else "", f"{name} text and pictures", pack
+    )
+    for game in games:
+        stack = stacks[game.id]
+        own = [p for p in stack.patches if not (needs_latin and p.id in latin[game.id])]
+        lays_latin = not needs_latin and stack.has(BASE_TSA)
+        output.add(game, own, translation(game, stack, pack, source, lays_latin))
+    output.finish(source)
+    return True
+
+
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     parser.add_argument("repos", type=pathlib.Path)
     parser.add_argument("out", type=pathlib.Path)
     parser.add_argument("--source", required=True, help="the thpatch commit the mirror holds")
+    parser.add_argument("--lang", action="append", help="a thpatch language code, such as de; en by default")
     parser.add_argument("--game", action="append", choices=sorted(GAMES))
     args = parser.parse_args(argv)
     logging.basicConfig(format="%(levelname)s: %(message)s", level=logging.INFO)
 
-    latin = Output(args.out / "latin", "Latin script (thpatch)", "", "", "The layout and pictures for Latin letters")
-    en = Output(args.out / "en", "English (thpatch)", "en", "latin", "English text and pictures")
-    for id in args.game or sorted(GAMES):
-        game = GAMES[id]
-        stack = PatchStack(args.repos, TOP, game.id, game.build, game.recursive)
-        latin.add(game, [p for p in stack.patches if is_latin(p)], latin_translation(game, stack, args.source))
-        en.add(game, [p for p in stack.patches if not is_latin(p)], translation(game, stack, args.source))
+    games = [GAMES[id] for id in args.game or sorted(GAMES)]
+    latin = Output(
+        args.out / "latin", "Latin script (thpatch)", "", "", "The layout and pictures for Latin letters", "lang_en"
+    )
+    latin_ids: dict[str, set[str]] = {}
+    for game in games:
+        stack = PatchStack(args.repos, LANGUAGE_REPO + "lang_en", game.id, game.build, game.recursive)
+        patches = [p for p in stack.patches if is_latin(p)]
+        latin_ids[game.id] = {p.id for p in patches}
+        latin.add(game, patches, latin_translation(game, stack, args.source))
     latin.finish(args.source)
-    en.finish(args.source)
+    for code in args.lang or ["en"]:
+        import_language(args.repos, args.out, code, games, latin_ids, args.source)
 
 
 if __name__ == "__main__":

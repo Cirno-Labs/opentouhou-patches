@@ -188,3 +188,26 @@ def test_th10_music_titles_are_numbered(tmp_path: pathlib.Path) -> None:
     stack = PatchStack(make_th10_repos(tmp_path), "thpatch/lang_en", "th10", "v1.00a", True)
     tables = music_section(GAMES["th10"], stack)
     assert list(tables["1"].items())[:3] == [("title", "No.1 Theme One"), ("rows.1", "1. Theme One"), ("rows.2", "Line")]
+
+
+def test_import_writes_each_language(tmp_path: pathlib.Path) -> None:
+    repos = make_repos(tmp_path / "repos")
+    write(repos / "thpatch/lang_de/patch.js", {"title": "German language pack", "dependencies": ["lang_en"]})
+    write(repos / "thpatch/lang_de/th07/spells.js", {"0": "Zeichen A"})
+    write(repos / "thpatch/lang_bn/patch.js", {"title": "Bengali language pack", "dependencies": ["base_tsa"]})
+    write(repos / "thpatch/lang_bn/th07/spells.js", {"0": "Card"})
+    write(repos / "thpatch/lang_xx/patch.js", {"dependencies": ["lang_en"]})
+    write(repos / "thpatch/lang_xx/th11/spells.js", {"0": "Other game"})
+    write(repos / "thpatch/lang_sr/patch.js", {"dependencies": ["nmglc/twenty_four_hour_clock"]})
+    langs = ["--lang", "en", "--lang", "de", "--lang", "bn", "--lang", "xx", "--lang", "sr"]
+    main([str(repos), str(tmp_path / "out"), "--source", "abc1234", "--game", "th07", *langs])
+    out = tmp_path / "out"
+    assert sorted(p.name for p in out.iterdir()) == ["bn", "de", "en", "latin"]
+    de = (out / "de/patch.ini").read_text()
+    assert de.startswith("title = German (thpatch)\nversion = thpatch-abc1234\nlanguage = de\nneeds = latin\n")
+    assert read_toml(out / "de/th07/spells.toml") == {"0": "Zeichen A"}
+    assert (out / "de/th07/data/ascii/ascii.png").read_text() == "high"
+    assert "thpatch's lang_de patch stack" in (out / "de/credits.txt").read_text()
+    assert "needs" not in (out / "bn/patch.ini").read_text()
+    assert read_toml(out / "bn/th07/layout.toml") == {"latin": True}
+    assert (out / "bn/th07/data/ascii/ascii.png").read_text() == "low"
