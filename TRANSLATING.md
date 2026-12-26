@@ -28,6 +28,9 @@ English text and tools that hold no game text get committed.
 5. Check it mechanically: `tools/th04_text.py check TRANSLATION GAME_DIR
    STRINGS_H` reports unknown sections and keys, missing or doubled
    strings, changed printf conversions and units left in Japanese.
+   `tools/pc98_boxes.py` lays out the dialogue, endings, cutscenes and
+   music room of th02-th05 as the port draws them, and reports each
+   line that leaves its box.
 6. Commit in small steps: the reader, then one commit per kind of text.
 
 ## Layout

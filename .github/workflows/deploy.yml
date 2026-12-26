@@ -18,6 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: Check the PC-98 text boxes
+        run: python3 -I tools/pc98_boxes.py
+
       - name: Build
         run: python3 -I tools/build_repo.py . build
 
