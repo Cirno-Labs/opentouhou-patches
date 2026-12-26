@@ -12,6 +12,10 @@ everything taken from them (Japanese lines, dumps, pictures) out of git:
 extract into a scratch directory outside the repository. Only our own
 English text and tools that hold no game text get committed.
 
+Patches imported from thpatch are never committed either: they go
+from import-thpatch's output to the server through `tools/publish`
+(README.md, Serving), which numbers each game's versions.
+
 ## Steps
 
 1. Dump the text by key. `tools/th04_text.py dump GAME_DIR OUT_DIR`
