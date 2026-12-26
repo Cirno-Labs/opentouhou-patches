@@ -97,7 +97,7 @@ def test_import_writes_the_patch(tmp_path: pathlib.Path) -> None:
     out = tmp_path / "out/en"
     game = out / "th07"
     for path in game.rglob("*.toml"):
-        assert path.read_text().startswith("# Imported from thpatch's lang_en at abc1234")
+        assert path.read_text().startswith("# Imported from thpatch's lang_en; do not edit.")
         read_toml(path)
     assert not (game / "translation.txt").exists()
     assert not (game / "stages.toml").exists()
@@ -128,6 +128,7 @@ def test_import_writes_the_patch(tmp_path: pathlib.Path) -> None:
     assert "version = thpatch-abc1234\nlanguage = en\nneeds = latin\ngames = th07\n" in manifest
     assert "credits = credits.txt" in manifest
     assert "thpatch/lang_en" in (out / "credits.txt").read_text()
+    assert "abc1234" not in (out / "credits.txt").read_text()
 
 
 def test_import_puts_nmlgc_files_in_latin(tmp_path: pathlib.Path) -> None:
