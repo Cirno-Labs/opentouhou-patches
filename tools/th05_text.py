@@ -5,7 +5,9 @@
         keyed the way the port's translator keys it
         (src/th05/assets/translator/apply.h). OUT_DIR holds the game's own
         text: keep it out of git.
-    th05_text.py check TRANSLATION GAME_DIR STRINGS_H
+    th05_text.py check PACK GAME_DIR STRINGS_H
+        PACK is the game's folder of the language pack, such as
+        lang_en/th05.
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H,
         dialogue rows wider than a box or boxes with too many rows, and
@@ -18,6 +20,8 @@ Nothing here holds game text; it is all read from the user's files.
 import pathlib
 import re
 import sys
+
+import pc98_legacy
 
 OPENING = "怪綺談1.DAT"
 GAME = "怪綺談2.DAT"
@@ -465,11 +469,10 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     rows: dict[tuple[str, str], tuple[str, str]] = {}
     row_key = None
     music_rows: dict[tuple[str, int, int], tuple[str, str]] = {}
-    for number, raw in enumerate(translation.read_text(encoding="utf-8").splitlines(), 1):
+    for where, raw in pc98_legacy.lines(translation, keys):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
             continue
-        where = f"{translation.name}:{number}"
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
             if section != "strings" and section not in keys and section not in PICTURES:
@@ -513,7 +516,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             if words[0] != "image" or len(words) not in (2, 4):
                 print(f"{where}: not an image edit: {line.strip()}")
                 problems += 1
-            elif not (translation.parent / words[1]).is_file():
+            elif not (translation / words[1]).is_file():
                 print(f"{where}: no image {words[1]}")
                 problems += 1
             continue
