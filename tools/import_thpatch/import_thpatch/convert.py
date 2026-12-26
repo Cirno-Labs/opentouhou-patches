@@ -295,7 +295,7 @@ def script_files(game: Game, stack: PatchStack) -> dict[str, dict[str, Table]]:
     return files
 
 
-def translation(game: Game, stack: PatchStack, pack: str, source: str, latin: bool) -> dict[str, str]:
+def translation(game: Game, stack: PatchStack, pack: str, latin: bool) -> dict[str, str]:
     """Returns the TOML files of game's translation from the stack of
     thpatch's pack, by their path in the game's folder. latin lays the text out
     for Latin letters too, for a translation that does not need the patch
@@ -313,15 +313,15 @@ def translation(game: Game, stack: PatchStack, pack: str, source: str, latin: bo
         "notes.toml": notes_section(settings),
         **script_files(game, stack),
     }
-    header = f"Imported from thpatch's {pack} at {source}; do not edit."
+    header = f"Imported from thpatch's {pack}; do not edit."
     return {path: toml_file(header, tables) for path, tables in files.items() if any(tables.values())}
 
 
-def latin_translation(game: Game, stack: PatchStack, source: str) -> dict[str, str] | None:
+def latin_translation(game: Game, stack: PatchStack) -> dict[str, str] | None:
     """Returns the translation of game in the patch latin, which lays the
     text out for Latin letters as nmlgc/base_tsa's binhacks do, or None when
     the stack has no base_tsa."""
     if not stack.has(BASE_TSA):
         return None
-    header = f"Imported from thpatch's {BASE_TSA} at {source}; do not edit."
+    header = f"Imported from thpatch's {BASE_TSA}; do not edit."
     return {"layout.toml": toml_file(header, {"": {"latin": True}})}

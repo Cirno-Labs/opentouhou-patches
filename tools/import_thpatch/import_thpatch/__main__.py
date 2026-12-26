@@ -21,6 +21,8 @@ same file. Without DIR, ANM files are left out and pictures copied
 whole, so the nightly import, which needs the games' data, runs on the
 desktop. Executable patches (binhacks) are never imported. A language
 with no files of its own for th06-th10 is skipped.
+COMMIT goes only into the version of patch.ini, never into a file of the
+patch, so a new import changes only the files whose content changes.
 """
 
 import argparse
@@ -44,7 +46,7 @@ PACK_SUFFIX = " language pack"
 
 CREDITS = """\
 {what} for {games}, imported from thpatch's {pack} patch stack
-({patches}) at {source}.
+({patches}).
 
 The translations are by the contributors of the Touhou Patch Center
 (https://www.thpatch.net/) and, for the parts taken from it, the Touhou
@@ -176,7 +178,6 @@ class Output:
         patches: list[Patch],
         translation: dict[str, str] | None,
         originals: Originals,
-        source: str,
         below: Below,
     ) -> Below:
         """Adds the files of game that patches give, over what the patches
@@ -186,7 +187,7 @@ class Output:
             return below
         game_out = self.dir / game.id
         game_out.mkdir(parents=True, exist_ok=True)
-        header = f"Imported from thpatch's {self.pack} at {source}; do not edit."
+        header = f"Imported from thpatch's {self.pack}; do not edit."
         below = copy_game_files(game, patches, game_out, originals, header, below, self.dir.name)
         for path, text in (translation or {}).items():
             (game_out / path).parent.mkdir(parents=True, exist_ok=True)
@@ -207,7 +208,6 @@ class Output:
             games=", ".join(self.games),
             pack=self.pack,
             patches=", ".join(self.patches),
-            source=source,
         )
         (self.dir / "credits.txt").write_text(credits, encoding="utf-8")
         lines = [f"title = {self.title}", f"version = thpatch-{source}"]
@@ -263,9 +263,9 @@ def import_language(
         stack = stacks[game.id]
         own = [p for p in stack.patches if not (needs_latin and p.id in latin[game.id])]
         lays_latin = not needs_latin and stack.has(BASE_TSA)
-        text = translation(game, stack, pack, source, lays_latin)
+        text = translation(game, stack, pack, lays_latin)
         below = latin_laid[game.id] if needs_latin else Below()
-        output.add(game, own, text, originals[game.id], source, below)
+        output.add(game, own, text, originals[game.id], below)
     output.finish(source)
     return True
 
@@ -294,8 +294,8 @@ def main(argv: list[str] | None = None) -> None:
         stack = PatchStack(args.repos, LANGUAGE_REPO + "lang_en", game.id, game.build, game.recursive)
         patches = [p for p in stack.patches if is_latin(p)]
         latin_ids[game.id] = {p.id for p in patches}
-        text = latin_translation(game, stack, args.source)
-        latin_laid[game.id] = latin.add(game, patches, text, originals[game.id], args.source, Below())
+        text = latin_translation(game, stack)
+        latin_laid[game.id] = latin.add(game, patches, text, originals[game.id], Below())
     latin.finish(args.source)
     for code in args.lang or ["en"]:
         import_language(args.repos, args.out, code, games, latin_ids, args.source, originals, latin_laid)
