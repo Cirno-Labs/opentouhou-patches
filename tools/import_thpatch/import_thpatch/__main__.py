@@ -15,9 +15,12 @@ credits.txt, fonts/ and per game, in thNN/, the TOML files of its
 translation and the game files, pictures included. An ANM file is
 never copied: the import compares it with the game's own, which it reads
 from the archives of DIR, and writes the difference as anm/<name>.toml.
-Without DIR, ANM files are left out. Executable patches
-(binhacks) are never imported. A language with no files of its own for
-th06-th10 is skipped.
+A picture that lies over the image of an ANM entry is cut down to the
+pieces that change the image as the port loads it, in [pieces] of the
+same file. Without DIR, ANM files are left out and pictures copied
+whole, so the nightly import, which needs the games' data, runs on the
+desktop. Executable patches (binhacks) are never imported. A language
+with no files of its own for th06-th10 is skipped.
 """
 
 import argparse
@@ -30,6 +33,7 @@ from import_thpatch import archive
 from import_thpatch.anm_edit import edits
 from import_thpatch.convert import BASE_TSA, latin_translation, translation
 from import_thpatch.games import GAMES, Game
+from import_thpatch.picture_trim import Below, normalize, trim
 from import_thpatch.stack import Patch, PatchStack
 
 log = logging.getLogger("import_thpatch")
@@ -49,12 +53,12 @@ https://creativecommons.org/licenses/by-sa/4.0/
 """
 
 
-# The game's own ANM files by file name, or None without the game's data.
+# The game's own files by lower-case path, or None without the game's data.
 type Originals = dict[str, bytes] | None
 
 
 def originals_of(game: Game, data: pathlib.Path | None) -> Originals:
-    """Returns the ANM files of game from its archives in the folder of data
+    """Returns the files of game from its archives in the folder of data
     whose name starts with the game's id, such as th06_102h."""
     if data is None:
         return None
@@ -62,8 +66,7 @@ def originals_of(game: Game, data: pathlib.Path | None) -> Originals:
     if not dirs:
         log.warning("%s: %s has no folder of the game; its ANM files are left out", game.id, data)
         return None
-    files = archive.read_files(game.id, dirs[0])
-    return {key.rsplit("/", 1)[-1]: value for key, value in files.items() if key.endswith(".anm")}
+    return archive.read_files(game.id, dirs[0])
 
 
 def is_latin(patch: Patch) -> bool:
@@ -71,47 +74,69 @@ def is_latin(patch: Patch) -> bool:
     return patch.id.startswith(LATIN_REPO)
 
 
-def write_anm_edits(
-    game: Game, key: str, patched: pathlib.Path, originals: Originals, out: pathlib.Path, header: str
-) -> None:
-    """Writes the edits that turn the game's ANM file key into the copy
-    patched as anm/<name>.toml under out, after the comment header, with
-    the pictures they name."""
-    name = key.rsplit("/", 1)[-1].removesuffix(".anm")
-    original = originals.get(f"{name}.anm") if originals is not None else None
-    if original is None:
+def anm_edits(game: Game, key: str, patched: pathlib.Path, originals: Originals) -> tuple[str, dict[str, bytes]]:
+    """Returns the edits that turn the game's ANM file key into the copy
+    patched, as the text of anm/<name>.toml, and the pictures they name."""
+    name = key.rsplit("/", 1)[-1]
+    found = [data for path, data in (originals or {}).items() if path.rsplit("/", 1)[-1] == name]
+    if not found:
         log.warning("%s: %s is left out: no original to compare it with", game.id, key)
-        return
-    text, pictures = edits(name, original, patched.read_bytes())
-    if not text:
-        return
-    for path, data in [(f"anm/{name}.toml", f"# {header}\n\n{text}".encode()), *pictures.items()]:
-        if data:
-            (out / path).parent.mkdir(parents=True, exist_ok=True)
-            (out / path).write_bytes(data)
+        return "", {}
+    return edits(name.removesuffix(".anm"), found[0], patched.read_bytes())
 
 
-def copy_game_files(game: Game, patches: list[Patch], out: pathlib.Path, originals: Originals, header: str) -> None:
+def copy_game_files(
+    game: Game,
+    patches: list[Patch],
+    out: pathlib.Path,
+    originals: Originals,
+    header: str,
+    below: Below,
+    folder: str,
+) -> Below:
     """Copies the files that the game takes from patches: every file but
     thcrap's own (.js, .jdiff) and the ANM files, the last patch's copy of
     each. The ANM files that patches may change become edits of the
-    game's own, which originals holds by file name."""
+    game's own, which originals holds, and the pictures that lie over
+    their images become pieces over what the patches below lay, in
+    anm/folder. Returns what the patches up to these lay."""
     files: dict[str, list[pathlib.Path]] = {}
     for patch in patches:
         for key, file in patch.game.items():
             files.setdefault(key, []).append(file.winner())
+    texts: dict[str, str] = {}
+    written: dict[str, bytes] = {}
+    anms: dict[str, bytes] = {}
+    for key, copies in files.items():
+        if key.endswith(".anm") and game.is_interface_anm(key):
+            name = key.rsplit("/", 1)[-1]
+            anms[name] = copies[-1].read_bytes()
+            texts[name.removesuffix(".anm")], pictures = anm_edits(game, key, copies[-1], originals)
+            written.update(pictures)
+    trimmed: set[str] = set()
+    if originals is not None:
+        pictures = {normalize(k): c[-1].read_bytes() for k, c in files.items() if k.lower().endswith(".png")}
+        pieces, below = trim(game.embeds_images, originals, below, pictures, anms, folder)
+        for name, table in pieces.tables.items():
+            texts[name] = "\n".join(text for text in (texts.get(name, ""), table) if text)
+        written.update(pieces.files)
+        trimmed = pieces.trimmed
+    for name, text in texts.items():
+        if text:
+            written[f"anm/{name}.toml"] = f"# {header}\n\n{text}".encode()
+    for path, data in written.items():
+        if data:
+            (out / path).parent.mkdir(parents=True, exist_ok=True)
+            (out / path).write_bytes(data)
     for key, copies in sorted(files.items()):
-        if key.endswith((".js", ".jdiff")):
-            continue
-        if key.endswith(".anm"):
-            if game.is_interface_anm(key):
-                write_anm_edits(game, key, copies[-1], originals, out, header)
+        if key.endswith((".js", ".jdiff", ".anm")) or normalize(key) in trimmed:
             continue
         if game.embeds_images and len(copies) > 1:
             log.warning("%s: %s is laid from %d patches; only the last is kept", game.id, key, len(copies))
         target = out / key
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(copies[-1], target)
+    return below
 
 
 def fonts_of(patches: list[Patch]) -> dict[str, pathlib.Path]:
@@ -146,22 +171,30 @@ class Output:
     fonts: dict[str, pathlib.Path] = dataclasses.field(default_factory=dict)
 
     def add(
-        self, game: Game, patches: list[Patch], translation: dict[str, str] | None, originals: Originals, source: str
-    ) -> None:
-        """Adds the files of game that patches give, and the TOML files of
-        translation, by their path in the game's folder."""
+        self,
+        game: Game,
+        patches: list[Patch],
+        translation: dict[str, str] | None,
+        originals: Originals,
+        source: str,
+        below: Below,
+    ) -> Below:
+        """Adds the files of game that patches give, over what the patches
+        below lay, and the TOML files of translation, by their path in the
+        game's folder. Returns what the patches up to these lay."""
         if not patches and translation is None:
-            return
+            return below
         game_out = self.dir / game.id
         game_out.mkdir(parents=True, exist_ok=True)
         header = f"Imported from thpatch's {self.pack} at {source}; do not edit."
-        copy_game_files(game, patches, game_out, originals, header)
+        below = copy_game_files(game, patches, game_out, originals, header, below, self.dir.name)
         for path, text in (translation or {}).items():
             (game_out / path).parent.mkdir(parents=True, exist_ok=True)
             (game_out / path).write_text(text, encoding="utf-8")
         self.games.append(game.id)
         self.patches.extend(p.id for p in patches if p.id not in self.patches)
         self.fonts.update(fonts_of(patches))
+        return below
 
     def finish(self, source: str) -> None:
         """Writes the fonts, credits.txt and patch.ini."""
@@ -205,10 +238,11 @@ def import_language(
     latin: dict[str, set[str]],
     source: str,
     originals: dict[str, Originals],
+    latin_laid: dict[str, Below],
 ) -> bool:
     """Writes the patch of the language code to out/code. Returns False
     when the pack has no files of its own for games, or needs a patch that
-    the mirror lacks."""
+    the mirror lacks. latin_laid holds what latin lays, by game."""
     pack = f"lang_{code}"
     try:
         stacks = {
@@ -229,7 +263,9 @@ def import_language(
         stack = stacks[game.id]
         own = [p for p in stack.patches if not (needs_latin and p.id in latin[game.id])]
         lays_latin = not needs_latin and stack.has(BASE_TSA)
-        output.add(game, own, translation(game, stack, pack, source, lays_latin), originals[game.id], source)
+        text = translation(game, stack, pack, source, lays_latin)
+        below = latin_laid[game.id] if needs_latin else Below()
+        output.add(game, own, text, originals[game.id], source, below)
     output.finish(source)
     return True
 
@@ -253,14 +289,16 @@ def main(argv: list[str] | None = None) -> None:
         args.out / "latin", "Latin script (thpatch)", "", "", "The layout and pictures for Latin letters", "lang_en"
     )
     latin_ids: dict[str, set[str]] = {}
+    latin_laid: dict[str, Below] = {}
     for game in games:
         stack = PatchStack(args.repos, LANGUAGE_REPO + "lang_en", game.id, game.build, game.recursive)
         patches = [p for p in stack.patches if is_latin(p)]
         latin_ids[game.id] = {p.id for p in patches}
-        latin.add(game, patches, latin_translation(game, stack, args.source), originals[game.id], args.source)
+        text = latin_translation(game, stack, args.source)
+        latin_laid[game.id] = latin.add(game, patches, text, originals[game.id], args.source, Below())
     latin.finish(args.source)
     for code in args.lang or ["en"]:
-        import_language(args.repos, args.out, code, games, latin_ids, args.source, originals)
+        import_language(args.repos, args.out, code, games, latin_ids, args.source, originals, latin_laid)
 
 
 if __name__ == "__main__":
