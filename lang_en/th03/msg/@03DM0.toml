@@ -48,8 +48,8 @@
 46 = "Yumemi: Anyway, I can give you something, but there are\n        conditions."
 47 = "Ellen:  What are they?"
 48 = "Yumemi: First, you help me with my research."
-49 = ["Yumemi: I've been searching for magic with this ", {color = 2}, "Possibility\n        Space Traveler", {color = 1}, ". I want to prove magic power exists,\n        so I want to see your power. And second,"]
-50 = "Yumemi: your magic power must be truly great."
+49 = ["Yumemi: I've been searching for magic with this ", {color = 2}, "Possibility\n        Space Traveler", {color = 1}, ". I want to prove magic power exists,\n        so I want to see your power. And second:"]
+50 = "Yumemi: Your magic power must be truly great."
 51 = "Yumemi: So, if you meet those two conditions, I'll grant\n        you a wish, as long as it's within my means."
 52 = "Ellen:  You'll grant my wish～? Yaaay!"
 53 = "Yumemi: Then it's agreed."
