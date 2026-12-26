@@ -9,7 +9,9 @@
         Lays out the script lines in place: pads "Name:" to 8 columns,
         starts a line written "line KEY > text" under the last speaker's
         text, and breaks rows before column 60, under the text too.
-    th03_text.py check TRANSLATION GAME_DIR STRINGS_H
+    th03_text.py check PACK GAME_DIR STRINGS_H
+        PACK is the game's folder of the language pack, such as
+        lang_en/th03.
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H, and
         script rows that reach the right edge, counting the text of the
@@ -21,6 +23,8 @@ Nothing here holds game text; it is all read from the user's files.
 import pathlib
 import re
 import sys
+
+import pc98_legacy
 
 ARCHIVES = ("夢時空1.dat", "夢時空2.dat")
 CHARACTERS = 9
@@ -299,12 +303,10 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     # A line edit's text, with the text of the block after it when that
     # goes into the same span: where, room, text.
     pending: tuple[str, int, str] | None = None
-    text = translation.read_text(encoding="utf-8")
-    for number, raw in enumerate(text.splitlines(), 1):
+    for where, raw in pc98_legacy.lines(translation, keys):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
             continue
-        where = f"{translation.name}:{number}"
         if pending and line[0] not in " \t":
             problems += check_rows(*pending)
             pending = None
@@ -346,7 +348,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
                 problems += 1
             seen_strings.add(key)
         elif words[0] == "image":
-            picture = translation.parent / words[1]
+            picture = translation / words[1]
             if not picture.is_file():
                 print(f"{where}: no picture {words[1]}")
                 problems += 1

@@ -29,9 +29,10 @@ from import-thpatch's output to the server through `tools/publish`
    indentation and `gaiji` blocks come out the same everywhere.
 4. Read the whole translation through once more for names, terms, voice
    and typos.
-5. Check it mechanically: `tools/th04_text.py check TRANSLATION GAME_DIR
-   STRINGS_H` reports unknown sections and keys, missing or doubled
-   strings, changed printf conversions and units left in Japanese.
+5. Check it mechanically: `tools/th04_text.py check PACK GAME_DIR
+   STRINGS_H`, with PACK the game's folder such as lang_en/th04,
+   reports unknown sections and keys, missing or doubled strings,
+   changed printf conversions and units left in Japanese.
    `tools/pc98_boxes.py` lays out the dialogue, endings, cutscenes and
    music room of th02-th05 as the port draws them, and reports each
    line that leaves its box.

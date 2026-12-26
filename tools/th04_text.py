@@ -5,7 +5,9 @@
         keyed the way the port's translator keys it
         (src/th04/assets/translator/apply.h). OUT_DIR holds the game's own
         text: keep it out of git.
-    th04_text.py check TRANSLATION GAME_DIR STRINGS_H
+    th04_text.py check PACK GAME_DIR STRINGS_H
+        PACK is the game's folder of the language pack, such as
+        lang_en/th04.
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H, and
         dialogue rows wider than a box or boxes with too many rows, a ~
@@ -18,6 +20,8 @@ Nothing here holds game text; it is all read from the user's files.
 import pathlib
 import re
 import sys
+
+import pc98_legacy
 
 OPENING = "幻想郷ed.dat"
 GAME = "東方幻想.郷"
@@ -377,11 +381,10 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     section = None
     rows: dict[tuple[str, str], tuple[str, str]] = {}
     row_key = None
-    for number, raw in enumerate(translation.read_text(encoding="utf-8").splitlines(), 1):
+    for where, raw in pc98_legacy.lines(translation, keys):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
             continue
-        where = f"{translation.name}:{number}"
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
             row_key = None
@@ -430,7 +433,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             continue
         words = line.split()
         if words[0] == "image":
-            if len(words) not in (2, 4) or not (translation.parent / words[1]).is_file():
+            if len(words) not in (2, 4) or not (translation / words[1]).is_file():
                 print(f"{where}: no picture {words[1:2]}")
                 problems += 1
             continue

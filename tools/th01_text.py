@@ -3,7 +3,9 @@
     th01_text.py dump HEADER OUT_DIR
         writes OUT_DIR/strings.txt: every key of the port's
         src/th01/strings.h with its default, one "KEY<TAB>TEXT" a line
-    th01_text.py check TRANSLATION GAME_DIR HEADER
+    th01_text.py check PACK GAME_DIR HEADER
+        PACK is the game's folder of the language pack, such as
+        lang_en/th01.
         Reports missing, unknown and repeated keys, strings that change
         their conversions or outgrow their place on screen, text that is
         not printable ASCII, a ~ (the font draws an overline), and image
@@ -19,6 +21,8 @@ import re
 import sys
 
 from PIL import Image
+
+import pc98_legacy
 
 SCREEN = (640, 400)
 
@@ -136,11 +140,10 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     problems = 0
     seen: set[str] = set()
     section = None
-    for number, raw in enumerate(translation.read_text(encoding="utf-8").splitlines(), 1):
+    for where, raw in pc98_legacy.lines(translation, ()):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
             continue
-        where = f"{translation.name}:{number}"
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
             continue
@@ -155,7 +158,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
         if section != "strings":
             words = line.split()
             if words[0] == "image":
-                problems += check_image(where, section or "", words, translation.parent, game)
+                problems += check_image(where, section or "", words, translation, game)
             else:
                 print(f"{where}: [{section}] takes only image edits")
                 problems += 1

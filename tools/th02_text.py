@@ -5,7 +5,9 @@
         keyed the way the port's translator keys it
         (src/th02/assets/translator/apply.h). OUT_DIR holds the game's own
         text: keep it out of git.
-    th02_text.py check TRANSLATION GAME_DIR STRINGS_H
+    th02_text.py check PACK GAME_DIR STRINGS_H
+        PACK is the game's folder of the language pack, such as
+        lang_en/th02.
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H,
         dialogue lines past a box's width, a ~ (the font draws an
@@ -18,6 +20,8 @@ Nothing here holds game text; it is all read from the user's files.
 import pathlib
 import re
 import sys
+
+import pc98_legacy
 
 ARCHIVE = "東方封魔.録"
 KEY = 0x12
@@ -198,11 +202,10 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     seen_strings: set[str] = set()
     used: dict[str, set[str]] = {}
     section = None
-    for number, raw in enumerate(translation.read_text(encoding="utf-8").splitlines(), 1):
+    for where, raw in pc98_legacy.lines(translation, keys):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
         if not line.strip():
             continue
-        where = f"{translation.name}:{number}"
         if line.startswith("["):
             section = line.strip("[]").replace("\\", "/").lower()
             continue
@@ -244,7 +247,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             if not picture or len(words) not in (2, 4):
                 print(f"{where}: malformed image edit")
                 problems += 1
-            elif not (translation.parent / words[1]).is_file():
+            elif not (translation / words[1]).is_file():
                 print(f"{where}: no picture {words[1]}")
                 problems += 1
             continue
