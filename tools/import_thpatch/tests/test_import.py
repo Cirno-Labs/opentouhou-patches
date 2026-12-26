@@ -40,6 +40,7 @@ def make_repos(root: pathlib.Path) -> pathlib.Path:
     write(root / "thpatch/lang_en/th07/end00.end.jdiff", {"3": {"lines": []}})
     write(root / "thpatch/lang_en/th07/data/ascii/ascii.png", "high")
     write(root / "thpatch/lang_en/th07/data/st01.anm", "not an interface ANM")
+    write(root / "thpatch/lang_en/th07/data/title/title01.anm", "an interface ANM")
     return root
 
 
@@ -120,6 +121,8 @@ def test_import_writes_the_patch(tmp_path: pathlib.Path) -> None:
     assert read_toml(game / "end/end00.toml") == {"lines": {"3.0": ""}}
     assert (game / "data/ascii/ascii.png").read_text() == "high"
     assert not (game / "data/st01.anm").exists()
+    assert not (game / "data/title/title01.anm").exists()
+    assert not (game / "anm").exists()
     assert not (out / "fonts").exists()
     manifest = (out / "patch.ini").read_text()
     assert "version = thpatch-abc1234\nlanguage = en\nneeds = latin\ngames = th07\n" in manifest
