@@ -41,6 +41,15 @@ class Game:
     # with nmlgc/base_tsa in the stack.
     base_tsa_comment_row: int
     strings: tuple[StringLoc, ...]
+    # Whether the strings keep thcrap's layout markup, for a game that
+    # draws them as markup; the others get plain text.
+    strings_keep_markup: bool = False
+    # The string id that formats a music room title from the tune's number
+    # and title, or None for the bare title.
+    music_title_format: str | None = None
+    # The string id that formats a "@" row of musiccmt.js from the tune's
+    # number and title.
+    music_note_format: str = "Music Room Numbered Title"
 
     def script_kind(self, path: str) -> str | None:
         """Returns "dialogue", "ending" or None for the file at path."""
@@ -579,5 +588,8 @@ GAMES: dict[str, Game] = {
         ending_prefix="e",
         base_tsa_comment_row=0,
         strings=TH10_STRINGS,
+        strings_keep_markup=True,
+        music_title_format="Music Room Numbered Title",
+        music_note_format="Music Room Note Title",
     ),
 }

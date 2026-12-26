@@ -3,7 +3,7 @@ stack.
 
 docs/TRANSLATIONS.md in the port describes the files. Their contents
 are those that the port's thcrap loader (src/thcrap/mods.c) built from
-the same patches: the same strings, as plain text, and the other text with
+the same patches: the same strings, as plain text unless the game keeps markup, and the other text with
 its markup and translator notes.
 """
 
@@ -17,7 +17,6 @@ from import_thpatch.text import plain_text, toml_file, toml_key
 log = logging.getLogger(__name__)
 
 BASE_TSA = "nmlgc/base_tsa"
-NUMBERED_TITLE = "Music Room Numbered Title"
 TUNE_COUNT = 32
 COMMENT_ROWS = 8
 SPELL_COMMENT_LINES = 2
@@ -79,12 +78,14 @@ def strings_section(game: Game, stack: PatchStack) -> dict[str, Table]:
         text = definitions.get(id) if id is not None else None
         if not isinstance(text, str):
             continue
+        if not game.strings_keep_markup:
+            text = plain_text(text)
         key = string.name.lower()
         family, _, rest = key.partition("_")
         if rest:
-            families.setdefault(family, {})[toml_key(rest)] = plain_text(text)
+            families.setdefault(family, {})[toml_key(rest)] = text
         else:
-            alone[toml_key(key)] = plain_text(text)
+            alone[toml_key(key)] = text
     for family in families:
         if toml_key(family) in alone:
             raise ValueError(f"string {family} is also the name of a family")
@@ -138,12 +139,18 @@ def stages_section(stack: PatchStack) -> dict[str, Table]:
     return {"": table}
 
 
+def _format_title(definitions: Json, format_id: str | None, track: int, title: str) -> str:
+    """Returns title in the stringdefs.js format format_id, given the
+    track's number, or the bare title when the patches lack the format."""
+    format = definitions.get(format_id) if format_id is not None else None
+    return format % (track, title) if isinstance(format, str) else title
+
+
 def music_section(game: Game, stack: PatchStack) -> dict[str, Table]:
     """Returns music.toml: [T] with title and rows.N, T from 1."""
     themes = stack.load_json("themes.js", root=True) or {}
     comments = stack.load_json("musiccmt.js", root=False) or {}
     definitions = stack.load_json("stringdefs.js", root=True) or {}
-    numbered = definitions.get(NUMBERED_TITLE)
     first_row = game.base_tsa_comment_row if stack.has(BASE_TSA) else 0
     tables: dict[str, Table] = {}
     for track in range(1, TUNE_COUNT + 1):
@@ -151,15 +158,14 @@ def music_section(game: Game, stack: PatchStack) -> dict[str, Table]:
         theme = themes.get(f"{game.id}_{track:02d}")
         theme = theme if isinstance(theme, str) else None
         if theme is not None:
-            table["title"] = theme
+            table["title"] = _format_title(definitions, game.music_title_format, track, theme)
         rows = comments.get(str(track))
         rows = rows if isinstance(rows, list) else []
         for row in range(first_row, COMMENT_ROWS if rows else 0):
             index = row - first_row
             text = rows[index] if index < len(rows) and isinstance(rows[index], str) else ""
             if text == "@":
-                title = theme or ""
-                text = numbered % (track, title) if isinstance(numbered, str) else title
+                text = _format_title(definitions, game.music_note_format, track, theme or "")
             table[f"rows.{row + 1}"] = text
         if table:
             tables[str(track)] = table

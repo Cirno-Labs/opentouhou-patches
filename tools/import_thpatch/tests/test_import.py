@@ -3,7 +3,13 @@ import pathlib
 import tomllib
 
 from import_thpatch.__main__ import main
-from import_thpatch.convert import dialogue_section, ending_section, music_section, spells_section
+from import_thpatch.convert import (
+    dialogue_section,
+    ending_section,
+    music_section,
+    spells_section,
+    strings_section,
+)
 from import_thpatch.games import GAMES
 from import_thpatch.stack import PatchStack, key_of_name, merge
 from import_thpatch.text import plain_text, toml_file, toml_string
@@ -155,3 +161,30 @@ def test_spell_comments_make_a_table_per_card(tmp_path: pathlib.Path) -> None:
         "0": {"name": "Sign A", "owner": "Cirno", "rows": {"1": "One", "2": ""}},
         "2": {"owner": "X"},
     }
+
+
+def make_th10_repos(root: pathlib.Path) -> pathlib.Path:
+    write(root / "thpatch/lang_en/patch.js", {})
+    write(
+        root / "thpatch/lang_en/stringdefs.js",
+        {
+            "locked": "<r$x$y> locked",
+            "Music Room Numbered Title": "No.%d %s",
+            "Music Room Note Title": "%d. %s",
+        },
+    )
+    write(root / "thpatch/lang_en/th10/stringlocs.v1.00a.js", {"Rx6ecf4": "locked"})
+    write(root / "thpatch/lang_en/themes.js", {"th10_01": "Theme One"})
+    write(root / "thpatch/lang_en/th10/musiccmt.js", {"1": ["@", "Line"]})
+    return root
+
+
+def test_th10_strings_keep_markup(tmp_path: pathlib.Path) -> None:
+    stack = PatchStack(make_th10_repos(tmp_path), "thpatch/lang_en", "th10", "v1.00a", True)
+    assert strings_section(GAMES["th10"], stack)["music"]["room_locked"] == "<r$x$y> locked"
+
+
+def test_th10_music_titles_are_numbered(tmp_path: pathlib.Path) -> None:
+    stack = PatchStack(make_th10_repos(tmp_path), "thpatch/lang_en", "th10", "v1.00a", True)
+    tables = music_section(GAMES["th10"], stack)
+    assert list(tables["1"].items())[:3] == [("title", "No.1 Theme One"), ("rows.1", "1. Theme One"), ("rows.2", "Line")]
