@@ -1,12 +1,14 @@
 """Publishes into a data dir through the real receiver, which lives in the
 infra repository and which PATCHES_RECEIVE names."""
 
+import hashlib
 import io
 import os
 import pathlib
 import subprocess
 import sys
 import tarfile
+from unittest import mock
 
 import pytest
 
@@ -95,6 +97,27 @@ def test_a_publish_keeps_the_other_patches(src: pathlib.Path, tmp_path: pathlib.
         "published src2: 1 new objects, 0 already stored, 2 new versions",
     ]
     assert store_lines(data, "patches.ini")[-3:] == ["[latin]", "title = Latin", "games = th07"]
+
+
+def test_an_unlisted_patch_is_stored_but_not_named(src: pathlib.Path, tmp_path: pathlib.Path) -> None:
+    data = tmp_path / "data"
+    name = "thcrap.thpatch.lang_en"
+    write_tree(src, {f"{name}/patch.ini": "title = lang_en\ngames = th06\nlisted = no\n", f"{name}/patch.js": "{}"})
+    run(src, data, "src1")
+    assert f"[{name}]" not in store_lines(data, "patches.ini")
+    files_txt = (data / "store" / name / "files.txt").read_bytes()
+    assert (data / "store" / name / "v" / f"{hashlib.sha256(files_txt).hexdigest()}.txt").read_bytes() == files_txt
+
+
+def test_the_receiver_refuses_a_listed_patch_left_out(
+    src: pathlib.Path, tmp_path: pathlib.Path, capfd: pytest.CaptureFixture[str]
+) -> None:
+    data = tmp_path / "data"
+    with mock.patch("publish.__main__.index_ini", return_value=b"[latin]\ntitle = Latin\n"):
+        with pytest.raises(ReceiverError):
+            run(src, data, "src1")
+    assert "leaves out en, whose patch.ini does not say listed = no" in capfd.readouterr().err
+    assert not (data / "store" / "patches.ini").exists()
 
 
 def test_a_removed_patch_keeps_its_history(src: pathlib.Path, tmp_path: pathlib.Path) -> None:

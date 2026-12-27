@@ -9,7 +9,9 @@ server's receiver, or a local data dir, given as a path with a "/".
 Every game whose files changed gets its next version, printed one per
 line; only the bodies the server lacks are sent. Only the patches in SRC
 change, and --remove takes a patch out of patches.ini while its files
-and history stay. With --dry-run it prints the plan and sends nothing.
+and history stay. A patch whose patch.ini says "listed = no" is stored
+but never named in patches.ini, so othpatch never offers it. With
+--dry-run it prints the plan and sends nothing.
 """
 
 import argparse
