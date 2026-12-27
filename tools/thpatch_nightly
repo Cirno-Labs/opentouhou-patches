@@ -1,7 +1,9 @@
 #!/bin/bash
 # Brings the store up to date with thpatch: updates the mirror of every
 # lang_* patch, imports every language it holds and publishes what
-# changed. A day on which thpatch changed nothing publishes nothing.
+# changed, with thpatch's own patches of lang_en's stack as they are,
+# unlisted, for the original games under thcrap. A day on which thpatch
+# changed nothing publishes nothing.
 #
 #     tools/thpatch_nightly MIRROR TARGET
 #
@@ -24,5 +26,7 @@ for dir in "$mirror"/thpatch/lang_*/; do
 done
 uv run --frozen --project "$root/tools/import_thpatch" import-thpatch \
     "$mirror" "$out/patches" --source "$date" "${langs[@]}"
+uv run --frozen --project "$root/tools/import_thpatch" export-thcrap \
+    "$mirror" "$out/patches" --lang en >/dev/null
 uv run --frozen --project "$root/tools/publish" publish \
     "$out/patches" --source "thpatch-$date" --to "$target"
