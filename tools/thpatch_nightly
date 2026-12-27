@@ -1,0 +1,28 @@
+#!/bin/bash
+# Brings the store up to date with thpatch: updates the mirror of every
+# lang_* patch, imports every language it holds and publishes what
+# changed. A day on which thpatch changed nothing publishes nothing.
+#
+#     tools/thpatch_nightly MIRROR TARGET
+#
+# MIRROR is kept between runs, so that only what changed is downloaded.
+# TARGET is publish's --to: the server's ssh login, or a local data dir.
+set -euo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd)
+mirror=$1
+target=$2
+out=$(mktemp -d -p "${TMPDIR:-/var/tmp}" thpatch-nightly.XXXXXX)
+trap 'rm -rf "$out"' EXIT
+
+uv run --frozen --project "$root/tools/import_thpatch" fetch-thpatch "$mirror"
+# The date of the last change of the mirror, which fetch-thpatch keeps.
+date=$(cat "$mirror/source.txt")
+langs=()
+for dir in "$mirror"/thpatch/lang_*/; do
+    dir=${dir%/}
+    langs+=(--lang "${dir##*/lang_}")
+done
+uv run --frozen --project "$root/tools/import_thpatch" import-thpatch \
+    "$mirror" "$out/patches" --source "$date" "${langs[@]}"
+uv run --frozen --project "$root/tools/publish" publish \
+    "$out/patches" --source "thpatch-$date" --to "$target"
