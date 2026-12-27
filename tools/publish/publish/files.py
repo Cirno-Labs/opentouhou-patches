@@ -48,6 +48,12 @@ class Patch:
     def games(self) -> list[str]:
         return self.ini["games"].split()
 
+    @property
+    def listed(self) -> bool:
+        """Whether patches.ini names the patch: always, unless its
+        patch.ini says "listed = no"."""
+        return self.ini.get("listed", "yes") == "yes"
+
 
 def is_safe_name(name: str) -> bool:
     """Returns whether name may be a patch name or a part of a path, as
@@ -121,7 +127,7 @@ def scan(folder: pathlib.Path) -> list[File]:
 
 def read_patch(folder: pathlib.Path) -> Patch:
     """Reads the patch in folder. Its name must be safe, and its patch.ini
-    must give a title and its games."""
+    must give a title and its games, and listed, if given, as yes or no."""
     if not is_safe_name(folder.name):
         raise PatchError(f"{folder.name!r} is not a valid patch name")
     ini_bytes = (folder / "patch.ini").read_bytes()
@@ -132,6 +138,8 @@ def read_patch(folder: pathlib.Path) -> Patch:
     for game in ini["games"].split():
         if not is_safe_name(game):
             raise PatchError(f"patch.ini of {folder.name} names the game {game!r}")
+    if ini.get("listed", "yes") not in ("yes", "no"):
+        raise PatchError(f"patch.ini of {folder.name} says listed = {ini['listed']!r}, not yes or no")
     return Patch(folder.name, folder, ini, ini_bytes, scan(folder))
 
 
@@ -164,13 +172,17 @@ def parse_files_txt(text: str) -> list[File]:
 
 
 def index_ini(old: str, patches: list[Patch], remove: list[str]) -> bytes:
-    """Writes patches.ini: the sections of old, without those of remove,
-    and one section per patch of patches with its title, language and
-    games, all in byte order of the names."""
+    """Writes patches.ini: the sections of old, without those of remove
+    and of the unlisted patches, and one section per listed patch of
+    patches with its title, language and games, all in byte order of the
+    names."""
     sections = index_sections(old)
     for name in remove:
         sections.pop(name, None)
     for patch in patches:
+        if not patch.listed:
+            sections.pop(patch.name, None)
+            continue
         lines = [f"[{patch.name}]", f"title = {patch.ini['title']}"]
         if patch.ini.get("language"):
             lines.append(f"language = {patch.ini['language']}")

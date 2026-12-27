@@ -74,6 +74,19 @@ def test_index_keeps_the_other_patches(tmp_path: pathlib.Path) -> None:
     assert index == "[aa]\ntitle = A\nlanguage = aa\n\n[de]\ntitle = Deutsch\ngames = th07\n"
 
 
+def test_index_leaves_out_an_unlisted_patch(tmp_path: pathlib.Path) -> None:
+    make_patch(tmp_path / "src/thcrap.thpatch.lang_en", {}, "title = lang_en\ngames = th06\nlisted = no\n")
+    old = "[thcrap.thpatch.lang_en]\ntitle = Old\n\n[aa]\ntitle = A\n"
+    index = index_ini(old, read_patches(tmp_path / "src"), []).decode()
+    assert index == "[aa]\ntitle = A\n"
+
+
+def test_listed_must_be_yes_or_no(tmp_path: pathlib.Path) -> None:
+    make_patch(tmp_path / "src/en", {}, "title = English\ngames = th06\nlisted = false\n")
+    with pytest.raises(PatchError, match="listed = 'false'"):
+        read_patches(tmp_path / "src")
+
+
 @pytest.mark.parametrize(
     "path", ["", "a//b", "./a", "a/..", "a:b", "a\\b", "a*", "a?", 'a"', "a<", "a>", "a|", "a\x01", "a\n"]
 )
