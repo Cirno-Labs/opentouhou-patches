@@ -1,7 +1,6 @@
 """Imports thpatch's language packs into opentouhou patches for th06-th10.
 
     import-thpatch REPOS OUT --source COMMIT [--lang CODE ...] [--game thNN ...]
-                   [--data DIR]
 
 REPOS is a thpatch mirror: a directory of patch repositories (thpatch/,
 nmlgc/). OUT receives the patch "latin" and one patch per language, named
@@ -12,10 +11,7 @@ all of them needs latin and holds the game files and fonts of its other
 patches; any other language holds those of its whole stack. Each holds
 the translation of its whole stack. Each patch has patch.ini,
 credits.txt, fonts/ and per game, in thNN/, the TOML files of its
-translation and the game files, pictures included. An ANM file is
-never copied: the import compares it with the game's own, which it reads
-from the archives of DIR, and writes the difference as anm/<name>.toml.
-Without DIR, ANM files are left out. Executable patches
+translation and the game files, pictures included. Executable patches
 (binhacks) are never imported. A language with no files of its own for
 th06-th10 is skipped.
 COMMIT goes only into the version of patch.ini, never into a file of the
@@ -28,8 +24,6 @@ import logging
 import pathlib
 import shutil
 
-from import_thpatch import archive
-from import_thpatch.anm_edit import edits
 from import_thpatch.convert import BASE_TSA, latin_translation, translation
 from import_thpatch.games import GAMES, Game
 from import_thpatch.stack import Patch, PatchStack
@@ -51,53 +45,15 @@ https://creativecommons.org/licenses/by-sa/4.0/
 """
 
 
-# The game's own ANM files by file name, or None without the game's data.
-type Originals = dict[str, bytes] | None
-
-
-def originals_of(game: Game, data: pathlib.Path | None) -> Originals:
-    """Returns the ANM files of game from its archives in the folder of data
-    whose name starts with the game's id, such as th06_102h."""
-    if data is None:
-        return None
-    dirs = sorted(data.glob(f"{game.id}*"))
-    if not dirs:
-        log.warning("%s: %s has no folder of the game; its ANM files are left out", game.id, data)
-        return None
-    files = archive.read_files(game.id, dirs[0])
-    return {key.rsplit("/", 1)[-1]: value for key, value in files.items() if key.endswith(".anm")}
-
-
 def is_latin(patch: Patch) -> bool:
     """Returns whether patch goes to the patch latin."""
     return patch.id.startswith(LATIN_REPO)
 
 
-def write_anm_edits(
-    game: Game, key: str, patched: pathlib.Path, originals: Originals, out: pathlib.Path, header: str
-) -> None:
-    """Writes the edits that turn the game's ANM file key into the copy
-    patched as anm/<name>.toml under out, after the comment header, with
-    the pictures they name."""
-    name = key.rsplit("/", 1)[-1].removesuffix(".anm")
-    original = originals.get(f"{name}.anm") if originals is not None else None
-    if original is None:
-        log.warning("%s: %s is left out: no original to compare it with", game.id, key)
-        return
-    text, pictures = edits(name, original, patched.read_bytes())
-    if not text:
-        return
-    for path, data in [(f"anm/{name}.toml", f"# {header}\n\n{text}".encode()), *pictures.items()]:
-        if data:
-            (out / path).parent.mkdir(parents=True, exist_ok=True)
-            (out / path).write_bytes(data)
-
-
-def copy_game_files(game: Game, patches: list[Patch], out: pathlib.Path, originals: Originals, header: str) -> None:
+def copy_game_files(game: Game, patches: list[Patch], out: pathlib.Path) -> None:
     """Copies the files that the game takes from patches: every file but
-    thcrap's own (.js, .jdiff) and the ANM files, the last patch's copy of
-    each. The ANM files that patches may change become edits of the
-    game's own, which originals holds by file name."""
+    thcrap's own (.js, .jdiff) and the ANM files that patches may not
+    replace, the last patch's copy of each."""
     files: dict[str, list[pathlib.Path]] = {}
     for patch in patches:
         for key, file in patch.game.items():
@@ -105,9 +61,7 @@ def copy_game_files(game: Game, patches: list[Patch], out: pathlib.Path, origina
     for key, copies in sorted(files.items()):
         if key.endswith((".js", ".jdiff")):
             continue
-        if key.endswith(".anm"):
-            if game.is_interface_anm(key):
-                write_anm_edits(game, key, copies[-1], originals, out, header)
+        if key.endswith(".anm") and not game.is_interface_anm(key):
             continue
         if game.embeds_images and len(copies) > 1:
             log.warning("%s: %s is laid from %d patches; only the last is kept", game.id, key, len(copies))
@@ -147,15 +101,14 @@ class Output:
     patches: list[str] = dataclasses.field(default_factory=list)
     fonts: dict[str, pathlib.Path] = dataclasses.field(default_factory=dict)
 
-    def add(self, game: Game, patches: list[Patch], translation: dict[str, str] | None, originals: Originals) -> None:
+    def add(self, game: Game, patches: list[Patch], translation: dict[str, str] | None) -> None:
         """Adds the files of game that patches give, and the TOML files of
         translation, by their path in the game's folder."""
         if not patches and translation is None:
             return
         game_out = self.dir / game.id
         game_out.mkdir(parents=True, exist_ok=True)
-        header = f"Imported from thpatch's {self.pack}; do not edit."
-        copy_game_files(game, patches, game_out, originals, header)
+        copy_game_files(game, patches, game_out)
         for path, text in (translation or {}).items():
             (game_out / path).parent.mkdir(parents=True, exist_ok=True)
             (game_out / path).write_text(text, encoding="utf-8")
@@ -197,13 +150,7 @@ def language_name(top: Patch, code: str) -> str:
 
 
 def import_language(
-    repos: pathlib.Path,
-    out: pathlib.Path,
-    code: str,
-    games: list[Game],
-    latin: dict[str, set[str]],
-    source: str,
-    originals: dict[str, Originals],
+    repos: pathlib.Path, out: pathlib.Path, code: str, games: list[Game], latin: dict[str, set[str]], source: str
 ) -> bool:
     """Writes the patch of the language code to out/code. Returns False
     when the pack has no files of its own for games, or needs a patch that
@@ -228,7 +175,7 @@ def import_language(
         stack = stacks[game.id]
         own = [p for p in stack.patches if not (needs_latin and p.id in latin[game.id])]
         lays_latin = not needs_latin and stack.has(BASE_TSA)
-        output.add(game, own, translation(game, stack, pack, lays_latin), originals[game.id])
+        output.add(game, own, translation(game, stack, pack, lays_latin))
     output.finish(source)
     return True
 
@@ -240,14 +187,10 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--source", required=True, help="the thpatch commit the mirror holds")
     parser.add_argument("--lang", action="append", help="a thpatch language code, such as de; en by default")
     parser.add_argument("--game", action="append", choices=sorted(GAMES))
-    parser.add_argument(
-        "--data", type=pathlib.Path, help="a folder of the games' own files, one folder per game, such as th06_102h"
-    )
     args = parser.parse_args(argv)
     logging.basicConfig(format="%(levelname)s: %(message)s", level=logging.INFO)
 
     games = [GAMES[id] for id in args.game or sorted(GAMES)]
-    originals = {game.id: originals_of(game, args.data) for game in games}
     latin = Output(
         args.out / "latin", "Latin script (thpatch)", "", "", "The layout and pictures for Latin letters", "lang_en"
     )
@@ -256,10 +199,10 @@ def main(argv: list[str] | None = None) -> None:
         stack = PatchStack(args.repos, LANGUAGE_REPO + "lang_en", game.id, game.build, game.recursive)
         patches = [p for p in stack.patches if is_latin(p)]
         latin_ids[game.id] = {p.id for p in patches}
-        latin.add(game, patches, latin_translation(game, stack), originals[game.id])
+        latin.add(game, patches, latin_translation(game, stack))
     latin.finish(args.source)
     for code in args.lang or ["en"]:
-        import_language(args.repos, args.out, code, games, latin_ids, args.source, originals)
+        import_language(args.repos, args.out, code, games, latin_ids, args.source)
 
 
 if __name__ == "__main__":
