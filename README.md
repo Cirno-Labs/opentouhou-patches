@@ -37,15 +37,23 @@ are skipped without it.
 
 ## th06-th10 from thpatch
 
-`tools/import_thpatch` turns thpatch's `lang_en` patch stack (a mirror
-of its repositories, `thpatch/` and `nmlgc/`) into an opentouhou patch
-`en` for th06-th10: a `translation.txt` per game, the pictures and fonts
-of the stack, and a `credits.txt` per game. It never imports executable
+`tools/import_thpatch` turns thpatch's language patches into opentouhou
+patches for th06-th10, one per language (`en`, `de`, ...): the text of
+each game as TOML files, the pictures, ANM files and fonts of the patch
+stack, whole, and a `credits.txt` per game. It never imports executable
 patches. Run it with uv:
 
     cd tools/import_thpatch
-    uv run import-thpatch MIRROR OUT --source COMMIT
+    uv run fetch-thpatch MIRROR
+    uv run import-thpatch MIRROR OUT --source DATE --lang en
     uv run pytest
 
+`fetch-thpatch` keeps MIRROR a copy of every `lang_*` patch and its
+dependencies, only the folders of the games that the importer knows, and
+downloads only what changed upstream. A game the importer learns is
+fetched on the next run.
+
 The output holds pictures edited from the original games, so it is
-never committed: `tools/publish` sends it to the store.
+never committed: `tools/publish` sends it to the store. On the server,
+a timer runs `tools/thpatch_nightly MIRROR DATA` every night: it fetches,
+imports every language and publishes what changed.
