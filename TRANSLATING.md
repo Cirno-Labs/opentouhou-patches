@@ -12,9 +12,8 @@ everything taken from them (Japanese lines, dumps, pictures) out of git:
 extract into a scratch directory outside the repository. Only our own
 English text and tools that hold no game text get committed.
 
-Patches imported from thpatch are never committed either: they go
-from import-thpatch's output to the server through `tools/publish`
-(README.md, Serving), which numbers each game's versions.
+Patches from thpatch are never committed either: the patches server
+folds them in when it builds (README.md, Serving).
 
 ## Steps
 
