@@ -1,14 +1,16 @@
 """Draws th04's picture patches in lang_en: plain fills and English text.
 
 Every pixel here is drawn by this script; nothing comes from the game.
-The port pastes each PNG at the position its `image` edit names and maps
-every opaque pixel to the nearest color of the picture's palette. On a
-PI picture or a CDG file without alpha, a transparent pixel keeps the
-original's; on a CDG file with alpha or a BFT font, it clears it.
+tools/pc98_images.py lays the pieces drawn here out as one image per
+picture. The port maps every opaque pixel to the nearest color of the
+picture's palette. On a PI picture or a CDG file without alpha, a
+transparent pixel keeps the original's; on a CDG file with alpha or a
+BFT font, it clears it.
 
-    tools/th04_images.py [NAME...]
+    tools/th04_images.py [PICTURE...]
 
-writes lang_en/th04/images/NAME.png for the named pictures, or for all.
+writes lang_en/th04/images/PICTURE.png for the named pictures, such as
+op/OP1.PI, or for all.
 """
 
 import dataclasses
@@ -21,7 +23,9 @@ from collections.abc import Callable
 
 from PIL import Image, ImageDraw, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th04/images"
+import pc98_images
+
+FOLDER = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th04"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF_ITALIC = FONTS / "liberation/LiberationSerif-Italic.ttf"
 SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"
@@ -593,11 +597,54 @@ def ending_best_clothes() -> Canvas:
     return canvas
 
 
+# The pictures that get an image, by their path in the game's data, with
+# the pieces drawn here that go on each.
+FILES = {
+    "op/OP1.PI": pc98_images.DataFile(640, 400, False, [("OP1", 0, 0)]),
+    "op/OP0B.PI": pc98_images.DataFile(640, 108, False, [("OP0B", 0, 0)]),
+    "op/OP1B.PI": pc98_images.DataFile(640, 108, False, [("OP1B", 0, 0)]),
+    "op/OP2B.PI": pc98_images.DataFile(640, 108, False, [("OP2B", 0, 0)]),
+    "op/OP3B.PI": pc98_images.DataFile(640, 108, False, [("OP3B", 0, 0)]),
+    "op/OP4B.PI": pc98_images.DataFile(640, 108, False, [("OP4B", 0, 0)]),
+    "op/OP5B.PI": pc98_images.DataFile(640, 108, False, [("OP5B", 0, 0)]),
+    "op/MS.PI": pc98_images.DataFile(640, 400, False, [("MS", 0, 0)]),
+    "main/EYE0.CDG": pc98_images.DataFile(384, 176, False, [("EYE0", 0, 0)]),
+    "main/EYE1.CDG": pc98_images.DataFile(384, 176, False, [("EYE1", 0, 0)]),
+    "main/EYE2.CDG": pc98_images.DataFile(384, 176, False, [("EYE2", 0, 0)]),
+    "main/EYE3.CDG": pc98_images.DataFile(384, 176, False, [("EYE3", 0, 0)]),
+    "main/EYE4.CDG": pc98_images.DataFile(384, 176, False, [("EYE4", 0, 0)]),
+    "main/GAMEFT.BFT": pc98_images.DataFile(4096, 16, True, [
+        ("GAMEFT_reimu", 3488, 0),
+        ("GAMEFT_marks", 3680, 0),
+        ("GAMEFT_pause", 3840, 0),
+    ]),
+    "op/GAMEFT.BFT": pc98_images.DataFile(4096, 16, True, [
+        ("GAMEFT_reimu", 3488, 0),
+        ("GAMEFT_marks", 3680, 0),
+    ]),
+    "op/SFF1.CDG": pc98_images.DataFile(256, 72, True, [("SFF1", 0, 0)]),
+    "op/SFF1B.CDG": pc98_images.DataFile(256, 71, False, [("SFF1B", 0, 0)]),
+    "op/SFF3.CDG": pc98_images.DataFile(320, 37, True, [("SFF3", 0, 0)]),
+    "op/SFF3B.CDG": pc98_images.DataFile(320, 36, True, [("SFF3B", 0, 0)]),
+    "op/SFF5.CDG": pc98_images.DataFile(512, 32, True, [("SFF5", 0, 0)]),
+    "op/SFF5B.CDG": pc98_images.DataFile(512, 32, True, [("SFF5B", 0, 0)]),
+    "op/SFF6.CDG": pc98_images.DataFile(448, 32, True, [("SFF6", 0, 0)]),
+    "op/SFF6B.CDG": pc98_images.DataFile(448, 32, True, [("SFF6B", 0, 0)]),
+    "op/SFF9.CDG": pc98_images.DataFile(128, 32, True, [("SFF9", 0, 0)]),
+    "op/SFF9B.CDG": pc98_images.DataFile(128, 32, False, [("SFF9B", 0, 0)]),
+    "op/ED01.PI": pc98_images.DataFile(640, 400, False, [("ED01", 0, 0)]),
+    "op/ED03.PI": pc98_images.DataFile(640, 400, False, [("ED03", 0, 0)]),
+    "op/ED08.PI": pc98_images.DataFile(640, 400, False, [("ED08", 0, 0)]),
+    "op/ED10.PI": pc98_images.DataFile(640, 400, False, [("ED10", 0, 0)]),
+    "op/ED12.PI": pc98_images.DataFile(640, 400, False, [("ED12", 0, 0)]),
+    "op/ED13.PI": pc98_images.DataFile(640, 400, False, [("ED13", 0, 0)]),
+    "op/ED14.PI": pc98_images.DataFile(640, 400, False, [("ED14", 0, 0)]),
+    "op/ED15.PI": pc98_images.DataFile(640, 400, False, [("ED15", 0, 0)]),
+}
+
+
 def main() -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
-    for name in sys.argv[1:] or PICTURES:
-        PICTURES[name]().image.save(OUT / f"{name}.png")
-        print(name)
+    pc98_images.main(FOLDER, FILES, lambda: {name: draw().image for name, draw in PICTURES.items()})
 
 
 if __name__ == "__main__":

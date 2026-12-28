@@ -1,24 +1,27 @@
 """Draws th01's picture patches in lang_en: our own backgrounds and English.
 
 Every pixel here is drawn by this script; nothing comes from the game.
-The port pastes each PNG at the position its `image` edit names and maps
-every opaque pixel to the nearest color of the picture's palette; a
-transparent pixel keeps the original's. An ending sheet holds four
-320x200 frames, at (0, 0), (320, 0), (0, 200) and (320, 200).
+Each patch is a piece at a place on a picture; tools/pc98_images.py lays
+a picture's pieces out as its one image. The port maps every opaque
+pixel to the nearest color of the picture's palette; a transparent pixel
+keeps the original's. An ending sheet holds four 320x200 frames, at
+(0, 0), (320, 0), (0, 200) and (320, 200).
 
-    tools/th01_images.py [NAME...]
+    tools/th01_images.py [PICTURE...]
 
-writes lang_en/th01/images/NAME.png for the named patches, or for all.
+writes lang_en/th01/images/PICTURE.png for the named pictures, such as
+ED2A.GRP, or for all.
 """
 
 import pathlib
 import random
-import sys
 from collections.abc import Callable
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th01/images"
+import pc98_images
+
+FOLDER = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th01"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF = FONTS / "liberation/LiberationSerif-Regular.ttf"
 HAND = FONTS / "TTF/Comic.TTF"
@@ -753,13 +756,12 @@ def endb_b_close() -> Image.Image:
 
 
 def main() -> None:
-    names = sys.argv[1:] or list(PATCHES)
-    OUT.mkdir(parents=True, exist_ok=True)
-    for name in names:
-        picture, x, y, draw = PATCHES[name]
-        image = draw()
-        image.save(OUT / f"{name}.png")
-        print(f"[{picture}] image images/{name}.png {x} {y}  {image.size}")
+    # Every picture is a 640x400 GRP, which has no transparency.
+    files: dict[str, pc98_images.DataFile] = {}
+    for name, (picture, x, y, _) in PATCHES.items():
+        file = files.setdefault(picture, pc98_images.DataFile(640, 400, False, []))
+        file.pieces.append((name, x, y))
+    pc98_images.main(FOLDER, files, lambda: {name: p[3]() for name, p in PATCHES.items()})
 
 
 if __name__ == "__main__":

@@ -1,20 +1,27 @@
 """Draws th03's picture patches in lang_en: fills, dither and English text.
 
 Every pixel here is drawn by this script; nothing comes from the game.
-On a PI picture, and on the CDG and CD2 sprites here (they have no
-alpha plane), a transparent pixel keeps the original's, so those patches
-are opaque boxes; on a BFT font it clears the pixel.
+tools/pc98_images.py lays the pieces drawn here out as one image per
+picture. On a PI picture a transparent pixel keeps the original's; on a
+CDG or CD2 sheet or a BFT font it clears the pixel, so the sheet patches
+are opaque boxes.
+
+    tools/th03_images.py [PICTURE...]
+
+writes lang_en/th03/images/PICTURE.png for the named pictures, such as
+LOGO.CD2, or for all.
 """
 
 import itertools
 import math
 import pathlib
 import random
-import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th03/images"
+import pc98_images
+
+FOLDER = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th03"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF_ITALIC = FONTS / "liberation/LiberationSerif-Italic.ttf"
 SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"
@@ -785,7 +792,7 @@ def endings() -> dict[str, Image.Image]:
     }
 
 
-# Groups of PNGs, by the name given on the command line.
+# The pieces, in the groups that are drawn together.
 PICTURES = {
     "TL": lambda: {"TL01": tl01(), "TL02": tl02()},
     "LOGO": lambda: {"LOGO": logo(), "LOGO5": logo5()},
@@ -796,12 +803,46 @@ PICTURES = {
 }
 
 
+# The pictures that get an image, by their path in the game's data, with
+# the pieces drawn here that go on each.
+FILES = {
+    "TL01.PI": pc98_images.DataFile(640, 400, False, [("TL01", 0, 0)]),
+    "TL02.PI": pc98_images.DataFile(640, 400, False, [("TL02", 0, 0)]),
+    "LOGO.CD2": pc98_images.DataFile(1280, 72, True, [("LOGO", 0, 0)]),
+    "LOGO5.CDG": pc98_images.DataFile(256, 72, True, [("LOGO5", 0, 0)]),
+    "CHNAME.BFT": pc98_images.DataFile(1152, 16, True, [("CHNAME", 0, 0)]),
+    "STF1.CDG": pc98_images.DataFile(256, 48, True, [("STF1", 0, 0)]),
+    "STF4.CDG": pc98_images.DataFile(320, 40, True, [("STF4", 0, 0)]),
+    "STF6.CDG": pc98_images.DataFile(512, 32, True, [("STF6", 0, 0)]),
+    "STF7.CDG": pc98_images.DataFile(448, 32, True, [("STF7", 0, 0)]),
+    "STF9.CDG": pc98_images.DataFile(192, 36, True, [("STF9", 0, 0)]),
+    "STF10.CDG": pc98_images.DataFile(128, 138, True, [("STF10", 0, 116)]),
+    "MIKOFT.BFT": pc98_images.DataFile(4096, 16, True, [
+        ("MIKOFT_199", 3184, 0),
+        ("MIKOFT_201", 3216, 0),
+        ("MIKOFT_204", 3264, 0),
+    ]),
+    "DM1F.PI": pc98_images.DataFile(640, 400, False, [("DM1F", 0, 0)]),
+    "DM3A.PI": pc98_images.DataFile(640, 400, False, [("DM3A", 0, 0)]),
+    "DM3D.PI": pc98_images.DataFile(640, 400, False, [("DM3D", 0, 0)]),
+    "DM1D.PI": pc98_images.DataFile(640, 400, False, [("DM1D", 0, 0)]),
+    "DM1E.PI": pc98_images.DataFile(640, 400, False, [("DM1E", 0, 0)]),
+    "DM3B.PI": pc98_images.DataFile(640, 400, False, [("DM3B", 0, 0)]),
+    "DM3C.PI": pc98_images.DataFile(640, 400, False, [("DM3C", 0, 0)]),
+    "DM2A.PI": pc98_images.DataFile(640, 400, False, [("DM2A", 0, 0)]),
+    "DM3F.PI": pc98_images.DataFile(640, 400, False, [("DM3F", 0, 0)]),
+    "DM3K.PI": pc98_images.DataFile(640, 400, False, [("DM3K", 0, 0)]),
+    "DM3N.PI": pc98_images.DataFile(640, 400, False, [("DM3N", 0, 0)]),
+    "DM3P.PI": pc98_images.DataFile(640, 400, False, [("DM3P", 0, 0)]),
+}
+
+
+def pieces() -> dict[str, Image.Image]:
+    return {name: image for group in PICTURES.values() for name, image in group().items()}
+
+
 def main() -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
-    for group in sys.argv[1:] or PICTURES:
-        for name, image in PICTURES[group]().items():
-            image.save(OUT / f"{name}.png")
-            print(name)
+    pc98_images.main(FOLDER, FILES, pieces)
 
 
 if __name__ == "__main__":

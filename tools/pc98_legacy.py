@@ -6,9 +6,10 @@ translation.txt, for the thNN_text.py checks.
 Each text file of msg/, end/ and text/ becomes the section of the data
 file whose base name it has, out of sections (the data files that the
 check knows); a file that matches none keeps its own path as the section
-name, which the check reports as unknown. images.toml gives one section
-per data file, strings.toml the [strings] section. where names the TOML
-file and the key that a line came from.
+name, which the check reports as unknown. Each image images/PATH.png
+gives the section of the data file at PATH, with one image line;
+strings.toml gives the [strings] section. where names the file and the
+key that a line came from.
 """
 
 import pathlib
@@ -115,16 +116,12 @@ def lines(folder: pathlib.Path, sections: Iterable[str]) -> list[tuple[str, str]
         # The header names strings in capitals; the games ignore case.
         for key, text in flatten("", data):
             out.append((f"strings.toml {key}", f"{key.upper()} = {escape(text)}"))
-    images = folder / "images.toml"
-    if images.is_file():
-        data = tomllib.loads(images.read_text(encoding="utf-8"))
-        for name, entries in data.items():
-            out.append(("images.toml", f"[{name}]"))
-            for entry in entries:
-                where = ""
-                if "x" in entry or "y" in entry:
-                    where = f" {entry.get('x', 0)} {entry.get('y', 0)}"
-                out.append((f"images.toml {name}", f"image {entry['path']}{where}"))
+    images = folder / "images"
+    for path in sorted(images.rglob("*.png")):
+        rel = path.relative_to(folder).as_posix()
+        name = path.relative_to(images).as_posix().removesuffix(".png")
+        out.append((rel, f"[{name}]"))
+        out.append((rel, f"image {rel}"))
     for sub in FOLDERS:
         for path in sorted((folder / sub).glob("*.toml")):
             rel = path.relative_to(folder).as_posix()

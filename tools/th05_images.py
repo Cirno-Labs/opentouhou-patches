@@ -1,17 +1,26 @@
 """Draws th05's picture patches in lang_en: fills, starfields and English text.
+
 Every pixel here is drawn by this script; nothing comes from the game.
-On a PI picture a transparent pixel keeps the original's; on a CDG
-sprite it clears the pixel.
+tools/pc98_images.py lays the pieces drawn here out as one image per
+picture. On a PI picture or a CDG sprite without alpha a transparent
+pixel keeps the original's; on a CDG sprite with alpha or the gaiji it
+clears the pixel.
+
+    tools/th05_images.py [PICTURE...]
+
+writes lang_en/th05/images/PICTURE.png for the named pictures, such as
+op/op1.pi, or for all.
 """
 import dataclasses
 import math
 import pathlib
 import random
-import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th05/images"
+import pc98_images
+
+FOLDER = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th05"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF = FONTS / "liberation/LiberationSerif-Regular.ttf"
 SERIF_BOLD = FONTS / "liberation/LiberationSerif-Bold.ttf"
@@ -585,7 +594,7 @@ def backdrops() -> dict[str, Image.Image]:
     return {name: backdrop(name) for name in BACKDROPS}
 
 
-# Groups of PNGs, by the name given on the command line.
+# The pieces, in the groups that are drawn together.
 PICTURES = {
     "OP1": lambda: {"OP1": op1()},
     "MS": lambda: {"MS": ms()},
@@ -598,12 +607,74 @@ PICTURES = {
 }
 
 
+# The pictures that get an image, by their path in the game's data, with
+# the pieces drawn here that go on each.
+FILES = {
+    "op/op1.pi": pc98_images.DataFile(640, 400, False, [("OP1", 0, 0)]),
+    "op/ms.pi": pc98_images.DataFile(640, 400, False, [("MS", 0, 0)]),
+    "main/eye.cdg": pc98_images.DataFile(288, 130, False, [("EYE", 0, 36)]),
+    "op/sl00.cdg": pc98_images.DataFile(224, 160, False, [
+        ("SL00_NAME", 5, 24),
+        ("SL00_TITLE", 5, 46),
+        ("SL00_SHOT", 5, 90),
+    ]),
+    "op/sl01.cdg": pc98_images.DataFile(224, 160, False, [
+        ("SL01_NAME", 98, 18),
+        ("SL01_TITLE", 118, 47),
+        ("SL01_SHOT", 112, 94),
+    ]),
+    "op/sl02.cdg": pc98_images.DataFile(224, 160, False, [
+        ("SL02_NAME", 136, 15),
+        ("SL02_TITLE", 136, 46),
+        ("SL02_SHOT", 108, 85),
+        ("SL02_SHOT_2", 110, 103),
+    ]),
+    "op/sl03.cdg": pc98_images.DataFile(224, 160, False, [
+        ("SL03_NAME", 1, 27),
+        ("SL03_TITLE", 1, 53),
+        ("SL03_SHOT", 1, 91),
+    ]),
+    "op/stf00.cdg": pc98_images.DataFile(256, 48, True, [("STF00", 0, 0)]),
+    "op/stf04.cdg": pc98_images.DataFile(320, 48, True, [("STF04", 0, 0)]),
+    "op/stf07.cdg": pc98_images.DataFile(320, 64, True, [("STF07", 0, 0)]),
+    "op/stf08.cdg": pc98_images.DataFile(352, 80, True, [("STF08", 0, 0)]),
+    "ZUN.COM": pc98_images.DataFile(4096, 16, True, [
+        ("GAIJI_70", 1792, 0),
+        ("GAIJI_71", 1808, 0),
+        ("GAIJI_72", 1824, 0),
+        ("GAIJI_DA", 3488, 0),
+        ("GAIJI_DC", 3520, 0),
+        ("GAIJI_DE", 3552, 0),
+        ("GAIJI_E6", 3680, 0),
+        ("GAIJI_E7", 3696, 0),
+        ("GAIJI_E8", 3712, 0),
+        ("GAIJI_ED", 3792, 0),
+        ("GAIJI_F0", 3840, 0),
+        ("GAIJI_F2", 3872, 0),
+        ("GAIJI_F4", 3904, 0),
+        ("GAIJI_FB", 4016, 0),
+        ("GAIJI_FD", 4048, 0),
+    ]),
+    "op/ed02.pi": pc98_images.DataFile(640, 400, False, [
+        ("ED02", 322, 21),
+        ("ED02_2", 40, 352),
+    ]),
+    "op/ed03.pi": pc98_images.DataFile(640, 400, False, [("ED03", 40, 346)]),
+    "op/ed04.pi": pc98_images.DataFile(640, 400, False, [("ED04", 416, 314)]),
+    "op/edbk0.pi": pc98_images.DataFile(640, 400, False, [("EDBK0", 362, 280)]),
+    "op/edbk1.pi": pc98_images.DataFile(640, 400, False, [("EDBK1", 362, 280)]),
+    "op/edbk2.pi": pc98_images.DataFile(640, 400, False, [("EDBK2", 362, 280)]),
+    "op/exed03.pi": pc98_images.DataFile(640, 400, False, [("EXED03", 40, 346)]),
+    "op/exed04.pi": pc98_images.DataFile(640, 400, False, [("EXED04", 416, 314)]),
+}
+
+
+def pieces() -> dict[str, Image.Image]:
+    return {name: image for group in PICTURES.values() for name, image in group().items()}
+
+
 def main() -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
-    for group in sys.argv[1:] or PICTURES:
-        for name, image in PICTURES[group]().items():
-            image.save(OUT / f"{name}.png")
-            print(name)
+    pc98_images.main(FOLDER, FILES, pieces)
 
 
 if __name__ == "__main__":
