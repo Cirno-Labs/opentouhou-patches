@@ -1,25 +1,27 @@
 """Draws th02's picture patches in lang_en: plain fills and English text.
 
 Every pixel here is drawn by this script; nothing comes from the game.
-The port pastes each PNG at the position its `image` edit names and maps
-every opaque pixel to the nearest color of the picture's palette. On a
-PI picture a transparent pixel keeps the original's; on a BFT font or
-gaiji sheet it clears it.
+tools/pc98_images.py lays the pieces drawn here out as one image per
+picture. The port maps every opaque pixel to the nearest color of the
+picture's palette. On a PI picture a transparent pixel keeps the
+original's; on a BFT font or gaiji sheet it clears it.
 
-    tools/th02_images.py [NAME...]
+    tools/th02_images.py [PICTURE...]
 
-writes lang_en/th02/images/NAME.png for the named pictures, or for all.
+writes lang_en/th02/images/PICTURE.png for the named pictures, such as
+op2.pi, or for all.
 """
 
 import math
 import pathlib
 import random
-import sys
 from collections.abc import Callable
 
 from PIL import Image, ImageDraw, ImageFont
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th02/images"
+import pc98_images
+
+FOLDER = pathlib.Path(__file__).resolve().parent.parent / "lang_en/th02"
 FONTS = pathlib.Path("/usr/share/fonts")
 SERIF_BOLD = FONTS / "liberation/LiberationSerif-Bold.ttf"
 SERIF_BOLD_ITALIC = FONTS / "liberation/LiberationSerif-BoldItalic.ttf"
@@ -419,11 +421,45 @@ def ending_sketch_name() -> Image.Image:
     return image
 
 
+# The pictures that get an image, by their path in the game's data, with
+# the pieces drawn here that go on each.
+FILES = {
+    "op2.pi": pc98_images.DataFile(640, 400, False, [("OP2", 0, 0)]),
+    "opa.pi": pc98_images.DataFile(640, 171, False, [("OPA", 0, 0)]),
+    "opb.pi": pc98_images.DataFile(640, 171, False, [("OPB", 0, 0)]),
+    "opc.pi": pc98_images.DataFile(640, 171, False, [("OPC", 0, 0)]),
+    "op_h.bft": pc98_images.DataFile(128, 32, True, [("OP_H", 0, 0)]),
+    "eye.pi": pc98_images.DataFile(256, 80, False, [("EYE", 0, 0)]),
+    "endft.bft": pc98_images.DataFile(960, 32, True, [("ENDFT", 160, 0)]),
+    "bomb1.bft": pc98_images.DataFile(432, 24, True, [("BOMB1", 0, 0)]),
+    "mikoft.bft": pc98_images.DataFile(4096, 16, True, [
+        ("GAIJI_POWER", 3184, 0),
+        ("GAIJI_PLAYER", 3216, 0),
+        ("GAIJI_BOMB", 3264, 0),
+        ("GAIJI_HI", 3296, 0),
+        ("GAIJI_POWER", 1568, 0),
+        ("GAIJI_BOMB", 1824, 0),
+        ("GAIJI_PLAYER", 1856, 0),
+    ]),
+    "ed02.pi": pc98_images.DataFile(640, 400, False, [("ED02", 524, 88)]),
+    "ed03.pi": pc98_images.DataFile(640, 400, False, [
+        ("ED03", 118, 202),
+        ("ED03_2", 324, 200),
+    ]),
+    "ed04.pi": pc98_images.DataFile(640, 400, False, [
+        ("ED04", 78, 222),
+        ("ED04_2", 532, 104),
+    ]),
+    "ed05.pi": pc98_images.DataFile(640, 400, False, [
+        ("ED05", 320, 24),
+        ("ED05_2", 70, 313),
+    ]),
+    "ed08.pi": pc98_images.DataFile(640, 400, False, [("ED08", 12, 16)]),
+}
+
+
 def main() -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
-    for name in sys.argv[1:] or PICTURES:
-        PICTURES[name]().save(OUT / f"{name}.png")
-        print(name)
+    pc98_images.main(FOLDER, FILES, lambda: {name: draw() for name, draw in PICTURES.items()})
 
 
 if __name__ == "__main__":

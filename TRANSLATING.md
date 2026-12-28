@@ -81,8 +81,8 @@ original has them.
 
 Pictures with Japanese drawn into them (logos, select portraits, staff
 cards, HUD gaiji, handwriting in endings) get English patches: PNGs
-drawn by a script in tools/ (tools/th01_images.py, tools/th02_images.py,
-tools/th04_images.py, tools/th05_images.py), applied through images.toml. Not one pixel of a
+drawn by a script in tools/ (tools/th01_images.py to
+tools/th05_images.py), one PNG per data file. Not one pixel of a
 patch may come from an original picture, not even cropped or recoloured:
 draw the lettering and the background under it ourselves.
 
@@ -103,24 +103,28 @@ draw the lettering and the background under it ourselves.
    shrinking it into unreadability. Draw by palette index when the same
    frame comes in two palettes (th05's ExED pictures are sepia copies of
    the ED ones) and colour each copy with its own palette.
-4. Write the edits. images.toml lists the PNGs under the data file's
-   path, `"op/slb1.pi" = [{path = "images/slb1.png", x = 32, y = 200}]`,
-   x and y being where the PNG's top left lands. On a PI a
-   transparent pixel keeps the original; on a CDG sprite or a gaiji
-   sheet it clears the pixel, so CDG patches are opaque boxes. A
-   multi-image file (CDG, BFT) is one sheet with its images side by
-   side; a gaiji sheet is one row of 16x16 glyphs, glyph N at x = N*16.
-   Patch a gaiji sheet with one small PNG per label at its glyphs' x:
-   a sheet-wide PNG would clear every other glyph.
+4. Lay the patches out. The image of the data file at PATH is
+   images/PATH.png, such as images/op/slb1.pi.png, at the file's whole
+   size. A multi-image file (CDG, BFT) is one sheet with its images
+   side by side; a gaiji sheet is one row of 16x16 glyphs, glyph N at
+   x = N*16. A pixel under half alpha keeps the original's. Opaque
+   #FF00FF clears the pixel on a sheet with transparency (a BFT font,
+   the gaiji, a CDG with an alpha plane) and keeps it elsewhere; every
+   other opaque pixel takes the nearest palette colour. The script
+   draws each patch as a piece and tools/pc98_images.py lays the pieces
+   of a file out at their x and y in its FILES table: a clear pixel of
+   a piece becomes #FF00FF where the file has transparency, so a CDG
+   patch is an opaque box and a gaiji label clears the rest of its
+   glyphs. An image of another size than the file is skipped.
 5. Composite-check. Paste every patch over the decoded original in the
    scratch directory, as the game would (nearest palette colour, alpha
    rules above), scale it up and look at it: no Japanese left showing,
    nothing clipped, no seam between the box and the picture, English
    readable at 1x. Fix and redraw until it is. The composites stay in
    scratch.
-6. Run the check (`tools/thNN_text.py check`): it reports
-   image edits in a file it does not know, malformed ones and missing
-   PNGs. It does not look at the pixels; step 5 does.
+6. Run the check (`tools/thNN_text.py check`): it reports images of
+   a file it does not know. It does not look at the pixels; step 5
+   does.
 
 ## Style
 
