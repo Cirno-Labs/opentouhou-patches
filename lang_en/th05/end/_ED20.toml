@@ -1,23 +1,24 @@
 [lines]
-0  = "        ......And after that"
-1  = "Reimu:  Done cleaning there? Then do this side too."
-2  = "Alice:  *sniff sniff*"
-3  = "Reimu:  Well? Answer me."
-4  = "Alice:  Why do I have to do this～"
-5  = "Reimu:  Got a problem with it? You're so weak, though."
-6  = "Alice:  I'm sorry."
-7  = "Reimu:  Running wild here? You'll work for me a while."
-8  = "Alice:  *sniff sniff sniff*～"
-9  = "        So even Makai's magician was no match for Reimu."
-10 = "        ---------------------------------------------"
-11 = "        EXTRA END 1"
-12 = "        Congratulations!!"
-13 = "        ---------------------------------------------"
+0  = "                       After that..."
+1  = ["   Reimu: Well, if you're done sweeping over there,\n          clean over here as well, please!", {gaiji = 6}]
+2  = ["   Alice: (Sob sob) ", {gaiji = 9}]
+3  = "   Reimu: Is that all you have to say?"
+4  = ["   Alice: Why do I have to do something like this?", {gaiji = 9}]
+5  = "   Reimu: What, are you complaining, even though\n          you're so weak?"
+6  = ["   Alice: I'm sorry.", {gaiji = 9}]
+7  = ["   Reimu: As punishment for wreaking havoc in this\n          world, you're going to work for me for a\n          while.", {gaiji = 6}]
+8  = ["   Alice: (Sob sob) ", {gaiji = 9}]
+9  = "          In the end, even the magicians of Makai\n          were no match for Reimu."
+10 = "　　　　============================================"
+11 = "　　　　　　　　ＥＸＴＲＡ　ＥＮＤＩＮＧ　＃１"
+12 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+13 = "　　　　============================================"
 
-[after]
-1 = [{gaiji = 6}]
-2 = [{gaiji = 9}]
-4 = [{gaiji = 9}]
-6 = [{gaiji = 9}]
-7 = [{gaiji = 6}]
-8 = [{gaiji = 9}]
+[before]
+2 = [{color = 11}]
+3 = [{color = 15}]
+4 = [{color = 11}]
+5 = [{color = 15}]
+6 = [{color = 11}]
+7 = [{color = 15}]
+8 = [{color = 11}]

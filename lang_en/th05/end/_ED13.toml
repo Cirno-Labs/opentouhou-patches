@@ -1,65 +1,64 @@
 [lines]
-0  = "Shinki: You're so strong～"
-1  = "Yuuka:  Tell me something I don't know."
-2  = "Shinki: By the way, what did you come to Makai for～"
-3  = "Yuuka:  Like I said, I was bored, so I just came to play."
-4  = "Shinki: What's that supposed to mean?"
-5  = "Yuuka:  I just love picking on the weak."
-6  = "Shinki: *sniff sniff sniff*"
-7  = "Yuuka:  Well, I suppose I'll go home now."
-8  = "Shinki: Really? Then please, the sooner the better."
-9  = "Yuuka:  Bye, I might come again."
-10 = "Shinki: Please never come back."
-11 = "        ...And so, before anyone knew it,"
-12 = "Yuuka:  Hmm, magic is nice too～"
-13 = "Yuuka:  Maybe I should learn to use magic too?"
-14 = "Yuuka:  Then I might become even more unbeatable!"
-15 = "Yuuka:  That settles it! Time to practice magic."
-16 = "Yuuka:  ...Hmmm."
-17 = "Yuuka:  So, how do you use magic, anyway?"
-18 = "Yuuka:  Like this?"
-19 = "Yuuka:  Hmmm."
-20 = "Yuuka:  It's dangerous here, so let's go somewhere open～"
-21 = "        ...After that"
-22 = "Yuuka:  This spot looks just right."
-23 = "Yuuka:  Hyaaah!...."
-24 = "Yuuka:  Take that!!...."
-25 = "Yuuka:  Hmmm."
-26 = "Yuuka:  Somehow, I feel like that's not quite it..."
-27 = "Yuuka:  Amamika Muimui Torte de Pui!!"
-28 = "Yuuka:  Hmmm."
-29 = "Yuuka:  I really don't get how this works..."
-30 = "Yuuka:  ......"
-31 = "Yuuka:  Come to think of it, around here somewhere......"
-32 = "Yuuka:  There she is."
-33 = "Yuuka:  That girl's a magician, isn't she?"
-34 = "Yuuka:  I'll just steal how to use magic from her～"
-35 = "Yuuka:  ......"
-36 = "Yuuka:  If I tail her quietly, she'll use magic sometime"
-37 = "Yuuka:  And I've dressed up like a magician, at least."
-38 = "Yuuka:  Not that ordinary people can see it, I suppose."
-39 = "Yuuka:  ......"
-40 = "Yuuka:  Hurry up and use some magic～"
-41 = "Marisa: ......"
-42 = "Marisa: Somehow I feel a really creepy stare～"
-43 = "        To Yuuka, power is everything. Now with magic too,"
-44 = "        she seems even more of a menace. Well, um."
-45 = "        ---------------------------------------------"
-46 = "        GOOD END 4"
-47 = "        Well done!!"
-48 = "        ---------------------------------------------"
+0  = ["  Shinki: You're strong...", {gaiji = 9}]
+1  = "   Yuuka: Oh, NOW you say that."
+2  = ["  Shinki: Anyway, what did you come to Makai for? ", {gaiji = 9}]
+3  = "   Yuuka: Like I said, since I had time to spare\n          I came to play."
+4  = "  Shinki: Are you serious?"
+5  = ["   Yuuka: I like picking on the weak. ", {gaiji = 6}]
+6  = "  Shinki: (Sob sob)"
+7  = ["   Yuuka: Well, it's about time for me to head\n          back. ", {gaiji = 6}]
+8  = ["  Shinki: Really? Then please, with all due haste!", {gaiji = 6}]
+9  = "   Yuuka: Bye, I might come back someday."
+10 = "  Shinki: No, please don't ever come back again."
+11 = "                   After some time..."
+12 = "   Yuuka: Hmmm, magic looks so wonderful!"
+13 = "   Yuuka: I wonder, can I learn to use magic too?"
+14 = "   Yuuka: If I can, then I could become the most\n          powerful by far!"
+15 = ["   Yuuka: It's decided! I'll give it a try! ", {gaiji = 6}]
+16 = "   Yuuka: Hmm..."
+17 = "   Yuuka: But, how does one use magic anyway?"
+18 = "   Yuuka: Like this?"
+19 = "   Yuuka: Hmm."
+20 = "   Yuuka: It could be dangerous to practice here,\n          I should go somewhere with more space."
+21 = "                       Soon after..."
+22 = "   Yuuka: This place should be perfect."
+23 = "   Yuuka: Eeh-ii!..."
+24 = "   Yuuka: Terya!!..."
+25 = "   Yuuka: Hmm..."
+26 = "   Yuuka: Somehow, that doesn't seem quite right..."
+27 = "   Yuuka: Amamika-Muimui-Torte-De-Pui!!"
+28 = "   Yuuka: Hmm..."
+29 = "   Yuuka: I guess I don't understand how to use it\n          after all..."
+30 = "   Yuuka: ・・・・・・"
+31 = "   Yuuka: Come to think about it, if I remember\n          correctly, somewhere around here..."
+32 = ["   Yuuka: Ah, there she is! ", {gaiji = 6}]
+33 = ["   Yuuka: That girl is a magician as I recall.", {gaiji = 6}]
+34 = "   Yuuka: I'll steal the trick to using magic\n          from her!"
+35 = "   Yuuka: ・・・・・・"
+36 = ["   Yuuka: If I'm like this and follow her in secret,\n          I'll definitely learn how to use magic! ", {gaiji = 6}]
+37 = "   Yuuka: I've made myself up to look like a magician,\n          too."
+38 = ["   Yuuka: And I say that, but ordinary people can't\n          see me. ", {gaiji = 6}]
+39 = "   Yuuka: ・・・・・・"
+40 = ["   Yuuka: I sure hope she uses some soon. ", {gaiji = 6}]
+41 = ["  Marisa: ・・・・・・", {gaiji = 9}]
+42 = ["  Marisa: Somehow, I get the unpleasant feeling\n          that I'm being watched... ", {gaiji = 9}, {gaiji = 9}]
+43 = "  To Yuuka, power is everything. It seems that she"
+44 = "  began to pursue magic, and became even more of\n  a troublesome individual. Oh, well..."
+45 = "　　　　============================================"
+46 = "　　　　　　　　ＧＯＯＤ　ＥＮＤＩＮＧ　＃４"
+47 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+48 = "　　　　============================================"
 
-[after]
-0  = [{gaiji = 9}]
-2  = [{gaiji = 9}]
-5  = [{gaiji = 6}]
-7  = [{gaiji = 6}]
-8  = [{gaiji = 6}]
-15 = [{gaiji = 6}]
-32 = [{gaiji = 6}]
-33 = [{gaiji = 6}]
-36 = [{gaiji = 6}]
-38 = [{gaiji = 6}]
-40 = [{gaiji = 6}]
-41 = [{gaiji = 9}]
-42 = [{gaiji = 9}, {gaiji = 9}]
+[before]
+0  = [{color = 11}]
+1  = [{color = 15}]
+2  = [{color = 11}]
+3  = [{color = 15}]
+4  = [{color = 11}]
+5  = [{color = 15}]
+6  = [{color = 11}]
+7  = [{color = 15}]
+8  = [{color = 11}]
+9  = [{color = 15}]
+10 = [{color = 11}]
+41 = [{color = 11}]

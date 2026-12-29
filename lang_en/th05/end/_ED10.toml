@@ -1,99 +1,97 @@
 [lines]
-0  = "Reimu:  All bark and no bite!"
-1  = "Shinki: Why are you so strong～"
-2  = "Reimu:  I'm normal. Totally normal."
-3  = "Shinki: Anyway, what was it you came to Makai for again?"
-4  = "Reimu:  Like I said～!"
-5  = "        Monsters keep pouring into the human world lately!"
-6  = "Reimu:  You're Makai's god, so do something about it!!"
-7  = "Shinki: Fine. In honor of your strength, I'll see to it..."
-8  = "Reimu:  Please do."
-9  = "Shinki: Yes, yes."
-10 = "Reimu:  Well then, I'll be off."
-11 = "Shinki: *sniff sniff*..."
-12 = "        (She just trashes the place and goes home...)"
-13 = "        ...And so, before anyone knew it,"
-14 = "Reimu:  Finally, peace is restored."
-15 = "        (It felt peaceful here all along, though."
-16 = "Reimu:  Now, what should I do next?"
-17 = "Reimu:  ...."
-18 = "Reimu:  For now, I guess I'll sweep the shrine grounds..."
-19 = "Reimu:  ......"
-20 = "Reimu:  Haaah, I ended up bored after all..."
-21 = "Reimu:  Nothing's as boring as peace～"
-22 = "Reimu:  ...Hmmm."
-23 = "Reimu:  ...Huh?"
-24 = "Reimu:  What's that? Something's shining over there..."
-25 = "Reimu:  ...?"
-26 = "Reimu:  Ah!?"
-27 = "Reimu:  It's getting closer..."
-28 = "Reimu:  Oh, it looks like a monster..."
-29 = "Reimu:  Left behind in this world after all that mess?"
-30 = "Reimu:  Well, I could exterminate it, but..."
-31 = "Reimu:  It's partly my fault, too, so I'll let it be."
-32 = "Reimu:  Hmmm."
-33 = "Reimu:  Bored. Maybe I'll catch it and keep it as a pet."
-34 = "Reimu:  Wait, what kind of shrine is this, anyway?"
-35 = "Reimu:  Hm?"
-36 = "Reimu:  Ah!?"
-37 = "Reimu:  Hey, wait!"
-38 = "Reimu:  What's going on?"
-39 = "        Suddenly there are more and more monsters!"
-40 = "Reimu:  That woman (Shinki) better keep her promise～!"
-41 = "Shinki: You called?"
-42 = "Reimu:  Yes, I called!"
-43 = "Shinki: ..."
-44 = "Reimu:  ..."
-45 = "Reimu:  So why are YOU here～"
-46 = "Shinki: Sorry, they just won't listen to me."
-47 = "Shinki: Well, um, Makai folk learned to open holes here"
-48 = "Shinki: on their own. They come without my say-so."
-49 = "Reimu:  So you mean..."
-50 = "Shinki: Yes, it seems now anyone can come from anywhere."
-51 = "Reimu:  \"It seems\"...? Hey!"
-52 = "Shinki: Sorry～ Nothing I can do about it anymore."
-53 = "Reimu:  And you call yourself a god?"
-54 = "Shinki: Well, um..."
-55 = "Shinki: So, I'll leave the rest to you."
-56 = "Reimu:  Hey, you!"
-57 = "Shinki: Bye!"
-58 = "Reimu:  Get back here～!"
-59 = "Reimu:  What am I supposed to do?"
-60 = "Reimu:  ......"
-61 = "Reimu:  I'll get you back for this, I swear～!!"
-62 = "Reimu:  You'd better be ready～!!"
-63 = "Shinki: ..."
-64 = "        In the end, monsters or not, with Reimu around"
-65 = "        the Hakurei Shrine never knows quiet. Well, um."
-66 = "        ---------------------------------------------"
-67 = "        GOOD END 1"
-68 = "        Well done!!"
-69 = "        ---------------------------------------------"
+0  = "   Reimu: Looks like your bark is louder than your bite!"
+1  = ["  Shinki: How could you be this strong? ", {gaiji = 9}]
+2  = ["   Reimu: It's normal, normal.", {gaiji = 6}]
+3  = "  Shinki: Anyway, what business did you have in\n          Makai again?"
+4  = "   Reimu: Like I've been saying!"
+5  = "          Recently, there's been too many\n          demons coming to the human world!"
+6  = "   Reimu: Since you're the god of their world,\n          do something about it!!"
+7  = "  Shinki: I guess I have no choice. In deference to that\n          strength of yours, I shall do something\n          about it..."
+8  = "   Reimu: Yes, please do."
+9  = ["  Shinki: Fine, fine. ", {gaiji = 9}]
+10 = ["   Reimu: Well then, I'll be leaving. ", {gaiji = 6}]
+11 = "  Shinki: (Sob sob)"
+12 = "          (She just wrecked this place and went home...)"
+13 = "                   After some time..."
+14 = ["   Reimu: Peace has finally returned. ", {gaiji = 6}]
+15 = ["          (This place always feels peaceful though. ", {gaiji = 9}, ")"]
+16 = "   Reimu: Now, I wonder what I should do."
+17 = "   Reimu: ・・・・"
+18 = "   Reimu: For now, I'll start by sweeping the grounds..."
+19 = "   Reimu: ・・・・・・"
+20 = "   Reimu: Aaah, in the end, I have nothing else to do..."
+21 = "   Reimu: When it's peaceful, I get so bored."
+22 = "   Reimu: Uugh."
+23 = "   Reimu: ...Huh?"
+24 = "   Reimu: What's this?\n          Something is shining over there..."
+25 = ["   Reimu: ・・・", {gaiji = 8}]
+26 = "   Reimu: Ah?"
+27 = "   Reimu: It's getting closer..."
+28 = "   Reimu: Ah, so it was just a demon..."
+29 = "   Reimu: I wonder if she was left behind in\n          this world after the incident?"
+30 = "   Reimu: Well, it's okay if I just get rid of\n          her, but..."
+31 = ["   Reimu: This time, I don't know if I'm really\n          that responsible for this, so why don't\n          I just leave her alone... ", {gaiji = 9}]
+32 = "   Reimu: Hmm."
+33 = ["   Reimu: Well, since I have time to spare, maybe\n          I should catch her and keep her as a pet? ", {gaiji = 9}]
+34 = ["   Reimu: Yeah, my home is one weird shrine.", {gaiji = 9}, {gaiji = 9}]
+35 = "   Reimu: Hm?"
+36 = "   Reimu: Aah?"
+37 = ["   Reimu: Er, hey!", {gaiji = 9}, {gaiji = 9}]
+38 = "   Reimu: What is going on?"
+39 = ["          The demons started multiplying\n          all of a sudden!", {gaiji = 9}, {gaiji = 9}]
+40 = ["   Reimu: I hope that Shinki is keeping her promise...", {gaiji = 20}]
+41 = "  Shinki: You called?"
+42 = ["   Reimu: I did.", {gaiji = 20}]
+43 = "  Shinki: ・・・"
+44 = "   Reimu: ・・・"
+45 = ["   Reimu: So, what are you doing here?", {gaiji = 9}]
+46 = ["  Shinki: I'm sorry, they aren't listening to me. ", {gaiji = 9}]
+47 = ["  Shinki: No, well, you see, somehow, the denizens of\n          Makai found out about the human world and\n          managed to obtain the power to make a hole\n          in the barrier. ", {gaiji = 9}]
+48 = ["  Shinki: And with that, it seems they made it here\n          without any relation to me. ", {gaiji = 9}]
+49 = "   Reimu: So that means..."
+50 = "  Shinki: Yes, I guess that means it ended up so that\n          they can now come over here at any time,\n          in any place."
+51 = ["   Reimu: Hey, what do you mean by \"I guess that means\"?", {gaiji = 9}]
+52 = ["  Shinki: Sorry, but I can't do anything\n          about it anymore. ", {gaiji = 9}]
+53 = ["   Reimu: But even so, you're a god!", {gaiji = 9}]
+54 = ["  Shinki: Er, well, you see...", {gaiji = 9}]
+55 = "  Shinki: Anyway, have a nice day."
+56 = ["   Reimu: Hey, you! ", {gaiji = 9}]
+57 = ["  Shinki: See ya! ", {gaiji = 9}]
+58 = ["   Reimu: Heeey!", {gaiji = 20}]
+59 = ["   Reimu: What am I supposed to do now? ", {gaiji = 9}]
+60 = "   Reimu: ・・・・・・"
+61 = "   Reimu: I'm definitely getting my revenge, got it!!"
+62 = "   Reimu: Be prepared!!"
+63 = ["  Shinki: ", {gaiji = 9}, {gaiji = 9}]
+64 = "  In the end, whether the demons were there or not,"
+65 = "  as long as Reimu was there, the uproar at the\n  Hakurei Shrine would not be settled. Oh, well."
+66 = "　　　　============================================"
+67 = "　　　　　　　　ＧＯＯＤ　ＥＮＤＩＮＧ　＃１"
+68 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+69 = "　　　　============================================"
 
-[after]
-1  = [{gaiji = 9}]
-2  = [{gaiji = 6}]
-9  = [{gaiji = 9}]
-10 = [{gaiji = 6}]
-14 = [{gaiji = 6}]
-15 = [{gaiji = 9}, ")"]
-31 = [{gaiji = 9}]
-33 = [{gaiji = 9}]
-34 = [{gaiji = 9}, {gaiji = 9}]
-37 = [{gaiji = 9}, {gaiji = 9}]
-39 = [{gaiji = 9}, {gaiji = 9}]
-40 = [{gaiji = 20}]
-42 = [{gaiji = 20}]
-45 = [{gaiji = 9}]
-46 = [{gaiji = 9}]
-47 = [{gaiji = 9}]
-48 = [{gaiji = 9}]
-51 = [{gaiji = 9}]
-52 = [{gaiji = 9}]
-53 = [{gaiji = 9}]
-54 = [{gaiji = 9}]
-56 = [{gaiji = 9}]
-57 = [{gaiji = 9}]
-58 = [{gaiji = 20}]
-59 = [{gaiji = 9}]
-63 = [{gaiji = 9}, {gaiji = 9}]
+[before]
+1  = [{color = 11}]
+2  = [{color = 15}]
+3  = [{color = 11}]
+4  = [{color = 15}]
+7  = [{color = 11}]
+8  = [{color = 15}]
+9  = [{color = 11}]
+10 = [{color = 15}]
+11 = [{color = 11}]
+41 = [{color = 11}]
+42 = [{color = 15}]
+43 = [{color = 11}]
+44 = [{color = 15}]
+46 = [{color = 11}]
+49 = [{color = 15}]
+50 = [{color = 11}]
+51 = [{color = 15}]
+52 = [{color = 11}]
+53 = [{color = 15}]
+54 = [{color = 11}]
+56 = [{color = 15}]
+57 = [{color = 11}]
+58 = [{color = 15}]
+63 = [{color = 11}]

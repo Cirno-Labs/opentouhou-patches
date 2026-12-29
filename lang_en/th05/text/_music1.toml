@@ -1,123 +1,141 @@
 [0]
 title  = "No.1 <Eastern Wonderland～Pure Land>"
-rows.4 = " Touhou Fuumaroku - Title theme"
+rows.1 = "     東方封魔録  Title theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [1]
-title  = "No.2 <Hakurei ～ Eastern Wind>"
-rows.4 = " Touhou Fuumaroku - Stage 1 theme"
+title  = "No.2     << 博麗 ～ Eastern Wind >>"
+rows.1 = "     東方封魔録  Stage 1 theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [2]
-title  = "No.3 <She's in a temper!!>"
-rows.4 = " Touhou Fuumaroku - Rika's theme 1"
+title  = "No.3      << She's in a Temper!! >>"
+rows.1 = "     東方封魔録  Rika's theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [3]
 title  = "No.4 <End of Daylight>"
-rows.4 = " Touhou Fuumaroku - Stage 2 theme"
+rows.1 = "     東方封魔録  Stage 2 theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [4]
 title  = "No.5 <Power of Darkness>"
-rows.4 = " Touhou Fuumaroku - Meira's theme"
+rows.1 = "     東方封魔録  Meira's theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [5]
 title  = "No.6 <Illusory Dreamland>"
-rows.4 = " Touhou Fuumaroku - Stage 3 theme"
+rows.1 = "     東方封魔録  Stage 3 theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [6]
 title  = "No.7 <Staking Your Life>"
-rows.4 = " Touhou Fuumaroku - Stage 3 boss theme"
+rows.1 = "     東方封魔録  Stage 3 boss theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 rows.7 = false
 
 [7]
 title  = "No.8 <Himorogi, Burning Violet>"
-rows.4 = " Touhou Fuumaroku - Stage 4 theme"
-rows.5 = "( Remix )"
-rows.6 = " *For 86-compatible sound only"
+rows.1 = "     東方封魔録  Stage 4 theme"
+rows.4 = ""
+rows.5 = ""
+rows.6 = ""
 
 [8]
 title  = "No.9 <Love-Colored Magic>"
-rows.4 = " Touhou Fuumaroku - Marisa's theme"
+rows.1 = "     東方封魔録  Marisa's theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [9]
 title  = "No.10<Eastern Wonderland～Wild Dance>"
-rows.4 = " Touhou Fuumaroku - Final stage theme"
-rows.5 = "( Remix )"
-rows.6 = " *For 86-compatible sound only"
+rows.1 = "     東方封魔録  Final Stage theme"
+rows.4 = ""
+rows.5 = ""
+rows.6 = ""
 
 [10]
 title  = "No.11 <Complete Darkness>"
-rows.4 = " Touhou Fuumaroku - Mima's theme"
-rows.5 = "( Remix )"
-rows.6 = " *For 86-compatible sound only"
+rows.1 = "     東方封魔録  Mima's theme"
+rows.4 = ""
+rows.5 = ""
+rows.6 = ""
 
 [11]
 title  = "No.12 <Extra Love>"
-rows.3 = " Touhou Fuumaroku - Extra Stage theme"
-rows.4 = false
-rows.5 = " *For 86-compatible sound only"
-rows.6 = false
+rows.1 = "     東方封魔録  Extra Stage theme"
+rows.3 = ""
+rows.4 = ""
+rows.5 = ""
+rows.6 = ""
 
 [12]
 title  = "No.13 <The Tank Girl's Dream>"
-rows.4 = " Touhou Fuumaroku - Rika's theme 2"
+rows.1 = "     東方封魔録  Rika's 2nd theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [13]
 title  = "No.14 <Forest of Tohno>"
-rows.4 = " Touhou Fuumaroku - Ending theme"
+rows.1 = "     東方封魔録  Ending theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [14]
 title  = "No.15 <Folk Tale Wonderland>"
-rows.4 = " Touhou Fuumaroku - Staff roll theme"
+rows.1 = "     東方封魔録  Staff Roll theme"
+rows.4 = ""
 rows.5 = false
-rows.6 = " *For 86-compatible sound only"
+rows.6 = ""
 
 [15]
 title  = "No.16 <Hakurei Shrine Grounds>"
-rows.2 = " Touhou Fuumaroku - Unused tune 1"
-rows.3 = false
-rows.4 = " I meant it for Stage 1... Reiiden's"
-rows.5 = " tunes were dark, so this time I"
-rows.6 = " wanted something bright, and it came"
-rows.7 = " out like this. But in the end,"
-rows.8 = " scrapped (^^;;;;"
-rows.9 = " *For 86-compatible sound only"
+rows.1 = "     東方封魔録  Unused music 1"
+rows.2 = "I made this, intending for it to be"
+rows.3 = "the first stage theme, but..."
+rows.4 = "Since the early songs in HRtP were so"
+rows.5 = "dark, I thought I'd make this one"
+rows.6 = "brighter, and it ended up like this."
+rows.7 = "However, I threw it out. (^^;"
+rows.8 = ""
+rows.9 = ""
 
 [16]
 title  = "No.17 <As the Sun Sets>"
-rows.2 = " Touhou Fuumaroku - Unused tune 2"
-rows.3 = false
-rows.4 = " I meant it for Stage 2. It's not"
-rows.5 = " bad... but it felt halfway, so"
-rows.6 = " scrapped."
-rows.7 = " *For 86-compatible sound only"
-rows.9 = false
+rows.1 = "     東方封魔録  Unused music 2"
+rows.2 = "I was going to use this for stage 2."
+rows.3 = "It's not bad, but...   It felt"
+rows.4 = "half-hearted, so I threw it out."
+rows.5 = ""
+rows.6 = ""
+rows.7 = ""
+rows.9 = ""
 
 [17]
 title  = "No.18 <Sealing Finale>"
-rows.2 = " Touhou Fuumaroku - Unused tune 3"
-rows.3 = " It was planned for the staff roll..."
-rows.4 = " Such a breezy groove, unthinkable"
-rows.5 = " now～ (^^;;; I kind of like this"
-rows.6 = " style, but for the balance of the"
-rows.7 = " whole game, scrapped."
-rows.8 = " *For 86-compatible sound only"
-rows.9 = false
+rows.1 = "     東方封魔録  Unused music 3"
+rows.2 = "I had planned on using this for the"
+rows.3 = "staff roll, but... The rhythm is so"
+rows.4 = "light it's almost unthinkable now.(^^;"
+rows.5 = "It has a rather fine pedigree, but it"
+rows.6 = "didn't balance well with the other"
+rows.7 = "songs in the game, so I threw it out."
+rows.8 = ""
+rows.9 = ""

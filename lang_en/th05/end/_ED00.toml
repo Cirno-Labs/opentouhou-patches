@@ -1,25 +1,24 @@
 [lines]
-0  = "Shinki: Heh heh heh..."
-1  = "        Did you really think that was enough to beat me?"
-2  = "Reimu:  D-darn it..."
-3  = "Shinki: Long way to go yet. Come back when you're ready!!"
-4  = "        ......And after that"
-5  = "Reimu:  Aww, there are so many monsters here～"
-6  = "        And this is supposed to be a shrine～"
-7  = "Reimu:  I'll have to go to Makai again someday..."
-8  = "Reimu:  Hmmm."
-9  = "Reimu:  But still..."
-10 = "Reimu:  Training is such a pain..."
-11 = "Reimu:  ......Hmmm."
-12 = "Reimu:  Oh well, let's just go to Makai one more time."
-13 = "        So, barely trained, she headed for Makai again."
-14 = "        ---------------------------------------------"
-15 = "        BAD END 1"
-16 = "        Aim for a no-continue clear!"
-17 = "        ---------------------------------------------"
+0  = "  Shinki: Hmhmhm..."
+1  = "          Were you planning to defeat me with that\n          amount of power?"
+2  = ["   Reimu: D-damn it!", {gaiji = 9}]
+3  = "  Shinki: You still have a long way to go.\n          Don't come again!!"
+4  = "                       After that..."
+5  = ["   Reimu: Aah, even though it's my shrine,", {gaiji = 9}]
+6  = ["          there are so many demons here...", {gaiji = 9}, {gaiji = 9}]
+7  = ["   Reimu: I have to go back to Makai at some point. ", {gaiji = 9}, {gaiji = 9}]
+8  = "   Reimu: Ugh."
+9  = "   Reimu: But still..."
+10 = "   Reimu: Having to train is really bothersome, huh..."
+11 = "   Reimu: ...Uhmmmm."
+12 = "   Reimu: Well, whatever, let's go to Makai once more."
+13 = "          And with that, without having trained\n          sufficiently, she headed for Makai once more."
+14 = "　　　　============================================"
+15 = "　　　　　　　　ＢＡＤ　ＥＮＤＩＮＧ　＃１"
+16 = "       Try to clear the game without using continues!"
+17 = "　　　　============================================"
 
-[after]
-2 = [{gaiji = 9}]
-5 = [{gaiji = 9}]
-6 = [{gaiji = 9}, {gaiji = 9}]
-7 = [{gaiji = 9}, {gaiji = 9}]
+[before]
+0 = [{color = 11}]
+2 = [{color = 15}]
+3 = [{color = 11}]

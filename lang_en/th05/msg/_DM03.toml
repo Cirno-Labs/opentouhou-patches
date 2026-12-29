@@ -1,106 +1,81 @@
 [lines]
-"0.0.0"  = "Reimu: Hmm, something feels\n       fishy here..."
-"0.1.0"  = "??: You're finally here!"
-"0.2.0"  = "Yuki: We've been waiting,"
-"0.2.1"  = "      guest from another\n      world."
-"0.3.0"  = "Mai: ......?"
-"0.4.0"  = "Yuki: We'll be your"
-"0.4.1"  = "      opponents."
-"0.5.0"  = "Reimu: In what?"
-"0.6.0"  = "Mai: ...Anyway, you're not"
-"0.6.1"  = "     getting past here..."
-"0.7.0"  = "Reimu: Hmm, so there's"
-"0.7.1"  = "       something up ahead."
-"0.8.0"  = "Yuki: You think you can beat"
-"0.8.1"  = "      the two of us?"
-"0.9.0"  = "Mai: ......"
-"0.10.0" = "Reimu: I wonder how I'd even"
-"0.10.1" = "       manage to lose."
-"0.11.0" = "Yuki: That ticks me off～"
-"0.11.1" = "      Mai, let's take her\n      down!!"
-"0.12.0" = "Mai: ....."
-"1.0.0"  = "Marisa: Ugh, I've got no idea"
-"1.0.1"  = "        where I'm supposed to\n        go..."
-"1.1.0"  = "??: No need to worry!"
-"1.2.0"  = "Yuki: We'll guide you from\n      here on."
-"1.3.0"  = "Marisa: \"We\"?"
-"1.4.0"  = "Mai: ......"
-"1.5.0"  = "Marisa: I see."
-"1.6.0"  = "Marisa: So, where are you"
-"1.6.1"  = "        guiding me to?"
-"1.7.0"  = "Yuki: Why, to the place where"
-"1.7.1"  = "      your soul rests forever,\n      of course."
-"1.8.0"  = "Marisa: Oh, how nice."
-"1.9.0"  = "Mai: ......"
-"1.10.0" = "Marisa: I'll catch up later,"
-"1.10.1" = "        so go on ahead."
-"1.11.0" = "Yuki: Aw, but it's such a nice\n      place."
-"1.12.0" = "Mai: I'll do the guiding..."
-"1.13.0" = "Yuki: Mai, let's take her\n      down!!"
-"1.14.0" = "Mai: ....."
-"2.0.0"  = "Mima: I might be getting a\n      little tired."
-"2.1.0"  = "??: Why not take a rest～?"
-"2.2.0"  = "Yuki: Nice to meet you, guest"
-"2.2.1"  = "      from another world."
-"2.3.0"  = "Mai: ......!"
-"2.4.0"  = "Yuki: I'll guide you to a"
-"2.4.1"  = "      world where you can rest\n      forever."
-"2.5.0"  = "Mima: Sorry to say, that's the"
-"2.5.1"  = "      world I came from..."
-"2.6.0"  = "Mai: ...?!"
-"2.6.1"  = "     I see, so that's why..."
-"2.7.0"  = "Yuki: ?"
-"2.8.0"  = "Mima: So instead, I'll be the"
-"2.8.1"  = "      one taking you there."
-"2.9.0"  = "Mai: Yuki, stop babbling. I'll"
-"2.9.1"  = "     take care of her..."
-"2.9.2"  = false
-"2.10.0" = "Yuki: Mai?"
-"2.11.0" = "Mima: Looks like you mean\n      business."
-"2.12.0" = "Yuki: That ticks me off～"
-"2.12.1" = "      Mai, let's take her\n      down!!"
-"2.13.0" = "Mai: Understood..."
-"3.0.0"  = "Yuuka: You're all too weak."
-"3.0.1"  = "       Anyone stronger around?"
-"3.0.2"  = false
-"3.1.0"  = "??: Oh, do you mean me?"
-"3.2.0"  = "Yuki: Nice to meet you, guest"
-"3.2.1"  = "      from another world."
-"3.3.0"  = "Yuuka: So, are you strong～?"
-"3.4.0"  = "??: ..."
-"3.5.0"  = "Mai: ......?"
-"3.6.0"  = "Yuki: We'll be your"
-"3.6.1"  = "      opponents."
-"3.7.0"  = "Yuuka: I see, two at once."
-"3.7.1"  = "       This might be fun."
-"3.8.0"  = "Yuki: Whether it's fun depends"
-"3.8.1"  = "      on your skill."
-"3.9.0"  = "Yuki: I really hope you make\n      it fun."
-"3.10.0" = "Yuuka: Well, go ahead and\n       try."
-"3.11.0" = "Yuki: Mai, let's take her\n      down!!"
-"3.12.0" = "Mai: ....."
-
-[after]
-"0.2.1"  = [{gaiji = 6}]
-"0.4.1"  = [{gaiji = 6}]
-"0.5.0"  = [{gaiji = 9}]
-"0.7.1"  = [{gaiji = 6}]
-"0.10.1" = [{gaiji = 3}]
-"0.11.0" = [{gaiji = 20}]
-"0.12.0" = [{gaiji = 6}]
-"1.7.1"  = [{gaiji = 6}]
-"1.9.0"  = [{gaiji = 6}]
-"1.10.1" = [{gaiji = 6}]
-"1.11.0" = [{gaiji = 6}]
-"1.14.0" = [{gaiji = 6}]
-"2.2.1"  = [{gaiji = 6}]
-"2.4.1"  = [{gaiji = 6}]
-"2.12.0" = [{gaiji = 20}]
-"2.13.0" = [{gaiji = 6}]
-"3.0.0"  = [{gaiji = 6}]
-"3.2.1"  = [{gaiji = 6}]
-"3.6.1"  = [{gaiji = 6}]
-"3.7.1"  = [{gaiji = 6}]
-"3.8.1"  = [{gaiji = 6}]
-"3.10.0" = [{gaiji = 6}]
-"3.12.0" = [{gaiji = 6}]
+"0.0.0"  = "Hm, something's fishy here..."
+"0.1.0"  = "I see you've finally made it!"
+"0.2.0"  = "We've been waiting, guest from"
+"0.2.1"  = ["another world.", {gaiji = 6}]
+"0.3.0"  = "...?"
+"0.4.0"  = "You'll be playing with us this"
+"0.4.1"  = ["time. ", {gaiji = 6}]
+"0.5.0"  = ["Playing what? ", {gaiji = 4}]
+"0.6.0"  = "...In any case, you will go"
+"0.6.1"  = "no further..."
+"0.7.0"  = "Ah, so that means there's"
+"0.7.1"  = ["something just ahead, then. ", {gaiji = 6}]
+"0.8.0"  = "Do you think you can actually"
+"0.8.1"  = ["defeat both of us?", {box = true}, "        Black Witch\n          Ｙｕｋｉ"]
+"0.9.0"  = ["...", {box = true}, "        White Witch\n          Ｍａｉ"]
+"0.10.0" = "I wonder how I would lose in"
+"0.10.1" = ["the first place.", {gaiji = 3}]
+"0.11.0" = ["Now you've said it!!", {gaiji = 20}]
+"0.11.1" = ["", {box = true}, "Mai, let's get her!!"]
+"0.12.0" = ["... ", {gaiji = 6}]
+"1.0.0"  = "This isn't good..."
+"1.0.1"  = "I have no idea where\nI should be going..."
+"1.1.0"  = "No need to worry!"
+"1.2.0"  = ["We'll guide you from here on.", {box = true}, "        Black Witch\n          Ｙｕｋｉ"]
+"1.3.0"  = "We?"
+"1.4.0"  = ["...", {box = true}, "        White Witch\n          Ｍａｉ"]
+"1.5.0"  = "Ah, there you are."
+"1.6.0"  = "So, where are you going to"
+"1.6.1"  = "guide me?"
+"1.7.0"  = "To a place where your soul"
+"1.7.1"  = ["may rest in eternal peace,\nof course.", {gaiji = 6}]
+"1.8.0"  = "Well, isn't that lovely!"
+"1.9.0"  = ["... ", {gaiji = 6}]
+"1.10.0" = "I'll catch up later, so why"
+"1.10.1" = ["don't you go on ahead?", {gaiji = 6}]
+"1.11.0" = ["Oh, but it's such a nice\nplace.", {gaiji = 6}]
+"1.12.0" = "I will guide you..."
+"1.13.0" = "Mai, let's get her!!"
+"1.14.0" = ["... ", {gaiji = 6}]
+"2.0.0"  = "Hm, I think I'm getting tired."
+"2.1.0"  = "Maybe you should go lay down\nthen!"
+"2.2.0"  = "Welcome, guest from another"
+"2.2.1"  = ["world.", {gaiji = 6}, {box = true}, "        Black Witch\n          Ｙｕｋｉ"]
+"2.3.0"  = ["...!", {box = true}, "        White Witch\n          Ｍａｉ"]
+"2.4.0"  = "I'll lead you to a place where"
+"2.4.1"  = ["you can rest for eternity.", {gaiji = 6}]
+"2.5.0"  = "Unfortunately, that's actually"
+"2.5.1"  = "where I came from..."
+"2.6.0"  = "...!?"
+"2.6.1"  = "I see, is that so..."
+"2.7.0"  = "?"
+"2.8.0"  = "That means I'll be the one to"
+"2.8.1"  = "lead you there."
+"2.9.0"  = "Yuki, stop grumbling, okay?"
+"2.9.1"  = "I'll beat her for you..."
+"2.9.2"  = ""
+"2.10.0" = "Mai?"
+"2.11.0" = "You look ready to go."
+"2.12.0" = ["You're getting on my nerves!", {gaiji = 20}]
+"2.12.1" = "Mai, let's get her!!"
+"2.13.0" = ["Okay... ", {gaiji = 6}]
+"3.0.0"  = "Everyone is a little too weak."
+"3.0.1"  = "I wonder if there's anyone"
+"3.0.2"  = ["stronger around.", {gaiji = 6}]
+"3.1.0"  = "Oh, like me?"
+"3.2.0"  = "Welcome, guest from another"
+"3.2.1"  = ["world.", {gaiji = 6}, {box = true}, "        Black Witch\n          Ｙｕｋｉ"]
+"3.3.0"  = "Are you actually strong?"
+"3.4.0"  = "..."
+"3.5.0"  = ["...?", {box = true}, "        White Witch\n          Ｍａｉ"]
+"3.6.0"  = ["We'll be your opponents.", {gaiji = 6}]
+"3.6.1"  = ""
+"3.7.0"  = "I see, both of you at once?"
+"3.7.1"  = ["This might be interesting.", {gaiji = 6}]
+"3.8.0"  = "Well, that all depends on how"
+"3.8.1"  = ["strong you are. ", {gaiji = 6}]
+"3.9.0"  = "Of course, I hope it's\ninteresting."
+"3.10.0" = ["Well, why don't you give it\na try?", {gaiji = 6}]
+"3.11.0" = "Mai, let's get her!!"
+"3.12.0" = ["... ", {gaiji = 6}]

@@ -1,62 +1,77 @@
 [lines]
-0  = "Shinki: I lost..."
-1  = "Mima:   Makai's god is only so-so after all."
-2  = "Shinki: What ARE you～?"
-3  = "Mima:   Like I said～ I'm the human world's god. (A lie)"
-4  = "Shinki: Hmmm."
-5  = "Shinki: But your world has eight million gods, right?"
-6  = "Mima:   Well, um..."
-7  = "Shinki: Why would one god in eight million come here～"
-8  = "Mima:   Maybe I'd built up a little stress?"
-9  = "Shinki: What's that supposed to mean?"
-10 = "Mima:   Well, I'm done here anyway."
-11 = "Shinki: Huh?"
-12 = "Mima:   Well, so long."
-13 = "Shinki: Please never come back..."
-14 = "        ...And so, before anyone knew it,"
-15 = "Mima:   First real fight in ages. Maybe I'm a bit tired～"
-16 = "Mima:   But..."
-17 = "Mima:   If a weakling like that is a god, why not me too?"
-18 = "Mima:   One in eight million."
-19 = "Mima:   Hmmm..."
-20 = "Mima:   ...So, how does one become a god, anyway?"
-21 = "Mima:   Was she really even a god in the first place?"
-22 = "Mima:   Reimu would've made a much better one."
-23 = "Mima:   ..."
-24 = "Mima:   Staying a ghost does seem like more fun."
-25 = "Mima:   ...Still, hmmm..."
-26 = "        I feel like I'm forgetting something..."
-27 = "Mima:   Hmm, what was it?"
-28 = "Mima:   Well, for now, I'll go to the shrine."
-29 = "        ...After that"
-30 = "Mima:   And so, I tried giving off a proper ghostly air."
-31 = "Reimu:  What's that supposed to be?"
-32 = "Mima:   Well, um..."
-33 = "Reimu:  A bedsheet?"
-34 = "Mima:   I'm a ghost, after all."
-35 = "Reimu:  Honestly, and here I am busy～"
-36 = "Mima:   Huh, busy with what?"
-37 = "Reimu:  There've been so many monsters lately～"
-38 = "Mima:   Ah..."
-39 = "Reimu:  If you're bored, exterminate some for me～"
-40 = "Mima:   That's it, that's what I forgot to tell you..."
-41 = "Reimu:  Huh, what? You'll help me?"
-42 = "Mima:   No, I won't help."
-43 = "        In the end, monsters still fill the shrine, but"
-44 = "        Mima's happy while the fights are fun. Well, um."
-45 = "        ---------------------------------------------"
-46 = "        GOOD END 3"
-47 = "        Well done!!"
-48 = "        ---------------------------------------------"
+0  = "  Shinki: I've lost..."
+1  = "    Mima: Some goddess of Makai you are."
+2  = ["  Shinki: Who are you, anyway?! ", {gaiji = 9}]
+3  = "    Mima: Like I said, I'm the god of the human world.\n          (This is a lie.)"
+4  = ["  Shinki: Erm...", {gaiji = 9}]
+5  = "  Shinki: But if I remember correctly, that world\n          has about eight million gods, right?"
+6  = ["    Mima: Ah, well... ", {gaiji = 9}]
+7  = ["  Shinki: So, why has one of the eight million\n          come here?", {gaiji = 9}]
+8  = "    Mima: To blow off some stress, I guess?"
+9  = "  Shinki: That's a silly excuse."
+10 = "    Mima: Well, I've no more reason to remain here."
+11 = "  Shinki: Excuse me?"
+12 = "    Mima: Then, I'll leave it at that."
+13 = "  Shinki: Please, don't ever come here again..."
+14 = "                   After some time..."
+15 = "    Mima: It's been so long since I've fought like\n          that. I'm worn-out..."
+16 = "    Mima: But still..."
+17 = "    Mima: If someone that weak could become a god,\n          then I wonder if I can, too?"
+18 = ["    Mima: One out of eight million... ", {gaiji = 9}]
+19 = "    Mima: Hmm..."
+20 = "    Mima: So, what do I do to become a god, anyway?"
+21 = ["    Mima: For that matter, was she actually a god?", {gaiji = 9}]
+22 = "    Mima: If she was, then maybe Reimu might be close\n          to becoming one, too."
+23 = "    Mima: ・・・"
+24 = ["    Mima: Well, being a phantom is so much more fun.", {gaiji = 19}]
+25 = "    Mima: Even so, hmm..."
+26 = "          I feel like I'm forgetting something..."
+27 = "    Mima: Hmm, what was it?"
+28 = "    Mima: Oh well, I'll head to the shrine for now."
+29 = "                       After that..."
+30 = "    Mima: And that's why I decided to look more\n          like a phantom."
+31 = ["   Reimu: What the heck is this?", {gaiji = 9}]
+32 = ["    Mima: Oh, this? ", {gaiji = 9}]
+33 = "   Reimu: Bed sheets?"
+34 = "    Mima: Do I look like a ghost?"
+35 = "   Reimu: Oh, come on! I'm really busy at the moment."
+36 = "    Mima: Huh? With what?"
+37 = "   Reimu: Recently, the number of demons has been huge!"
+38 = "    Mima: Ah..."
+39 = ["   Reimu: Well, if you've got so much free time,\n          go exterminate some!", {gaiji = 9}]
+40 = "    Mima: That's it, that's what I was forgetting..."
+41 = "   Reimu: Huh, about what? About helping me?"
+42 = "    Mima: No, I wasn't planning to do that."
+43 = "    In the end, though the shrine had been teeming"
+44 = "    with demons, it seems it was fine for Mima since\n    she had fun while fighting. Oh, well..."
+45 = "　　　　============================================"
+46 = "　　　　　　　　ＧＯＯＤ　ＥＮＤＩＮＧ　＃３"
+47 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+48 = "　　　　============================================"
 
-[after]
-2  = [{gaiji = 9}]
-4  = [{gaiji = 9}]
-6  = [{gaiji = 9}]
-7  = [{gaiji = 9}]
-18 = [{gaiji = 9}]
-21 = [{gaiji = 9}]
-24 = [{gaiji = 19}]
-31 = [{gaiji = 9}]
-32 = [{gaiji = 9}]
-39 = [{gaiji = 9}]
+[before]
+0  = [{color = 11}]
+1  = [{color = 15}]
+2  = [{color = 11}]
+3  = [{color = 15}]
+4  = [{color = 11}]
+6  = [{color = 15}]
+7  = [{color = 11}]
+8  = [{color = 15}]
+9  = [{color = 11}]
+10 = [{color = 15}]
+11 = [{color = 11}]
+12 = [{color = 15}]
+13 = [{color = 11}]
+31 = [{color = 11}]
+32 = [{color = 15}]
+33 = [{color = 11}]
+34 = [{color = 15}]
+35 = [{color = 11}]
+36 = [{color = 15}]
+37 = [{color = 11}]
+38 = [{color = 15}]
+39 = [{color = 11}]
+40 = [{color = 15}]
+41 = [{color = 11}]
+42 = [{color = 15}]

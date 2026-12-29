@@ -1,25 +1,31 @@
 [lines]
-0  = "        ......And after that"
-1  = "Alice:  How does it taste?"
-2  = "Mima:   \"How does it taste, my master?\" Like that, see?"
-3  = "Alice:  How does it taste, my master?"
-4  = "Mima:   Still needs work."
-5  = "Alice:  Why do I have to be doing this～"
-6  = "Mima:   Want another round?"
-7  = "Alice:  Waaah～"
-8  = "Mima:   Makai's god (Shinki) had a maid. I wanted one too."
-9  = "Alice:  *sniff* Shouldn't have picked a fight with her."
-10 = "Mima:   Anyway, go make this sake over again."
-11 = "Alice:  Waaah～"
-12 = "        Mima, who briefly got serious about godhood. Hmmm."
-13 = "        ---------------------------------------------"
-14 = "        EXTRA END 3"
-15 = "        Congratulations!!"
-16 = "        ---------------------------------------------"
+0  = "                       After that..."
+1  = "   Alice: How does it taste?"
+2  = "    Mima: It should be \"What do you think of the\n          taste, Master\", right?"
+3  = ["   Alice: What do you think of the taste, Master? ", {gaiji = 5}]
+4  = "    Mima: Not good enough."
+5  = ["   Alice: Why do I have to do something like this?", {gaiji = 9}]
+6  = "    Mima: Shall we continue?"
+7  = ["   Alice: Waaah!", {gaiji = 9}]
+8  = "    Mima: Well, since that Makai goddess Shinki had a\n          maid, I wanted one, too."
+9  = ["   Alice: (Sob sob) I shouldn't have become this\n          person's opponent...", {gaiji = 9}]
+10 = "    Mima: Anyway, brew this booze again."
+11 = ["   Alice: Waaah!", {gaiji = 9}]
+12 = "          And then Mima thought about becoming\n          a god for real. Hmm."
+13 = "　　　　============================================"
+14 = "　　　　　　　　ＥＸＴＲＡ　ＥＮＤＩＮＧ　＃３"
+15 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+16 = "　　　　============================================"
 
-[after]
-3  = [{gaiji = 5}]
-5  = [{gaiji = 9}]
-7  = [{gaiji = 9}]
-9  = [{gaiji = 9}]
-11 = [{gaiji = 9}]
+[before]
+1  = [{color = 11}]
+2  = [{color = 15}]
+3  = [{color = 11}]
+4  = [{color = 15}]
+5  = [{color = 11}]
+6  = [{color = 15}]
+7  = [{color = 11}]
+8  = [{color = 15}]
+9  = [{color = 11}]
+10 = [{color = 15}]
+11 = [{color = 11}]
