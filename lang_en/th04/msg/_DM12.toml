@@ -1,41 +1,32 @@
 [lines]
-"0.0"  = "Marisa: Where's\n        the entrance..."
-"1.0"  = "??: Oh my, humans shouldn't"
-"1.1"  = "    come to a place like this."
-"2.0"  = "Marisa: !! Who's there?"
-"3.0"  = "??: Me? I'm Elly, I keep watch"
-"3.1"  = "    over this place."
-"4.0"  = "Marisa: Perfect timing."
-"4.1"  = "        Where's the entrance?"
-"5.0"  = "Elly: I'm the one who keeps"
-"5.1"  = "      watch here, you know!!"
-"6.0"  = "Elly: Honestly, first that"
-"6.1"  = "      shrine maiden and now"
-"6.2"  = "      you. Humans, I swear."
-"7.0"  = "Marisa: Shrine maiden?!"
-"7.1"  = "        That's gotta be Reimu."
-"8.0"  = "Marisa: And you lost\n        to that shrine"
-"8.1"  = "        maiden, didn't you?"
-"9.0"  = "Elly: Don't be silly～\n      As if I'd ever"
-"9.1"  = "      lose to a human～"
-"10.0" = "Marisa: Oh, reeeally?"
-"10.1" = "        Is thaaat so?"
-"11.0" = "Elly: I couldn't help it!"
-"11.1" = "      I couldn't help it!"
-"12.0" = "Elly: It's been ages since"
-"12.1" = "      I've had a real fight!"
-"14.0" = "Elly: A-anyway."
-"14.1" = "      I can't lose to you!!"
-"15.0" = "Elly: This time I'm serious!!"
-"17.0" = "Elly: Lost again～"
-"18.0" = "Marisa: After Reimu!"
-"19.0" = "Marisa: She's not beating\n        me there!!"
-
-[after]
-"9.1"  = [{gaiji = 9}]
-"10.0" = [{gaiji = 18}]
-"10.1" = [{gaiji = 18}]
-"11.0" = [{gaiji = 9}]
-"11.1" = [{gaiji = 9}]
-"12.1" = [{gaiji = 9}]
-"17.0" = [{gaiji = 9}]
+"0.0"  = "I wonder where the\nentrance is..."
+"1.0"  = "Oh my. Humans are not"
+"1.1"  = "allowed to come inside!"
+"2.0"  = "!!\nWho's there?"
+"3.0"  = "Me?"
+"3.1"  = ["I'm the guardian here, Elly.", {box = true}, "   Gatekeeper of Mugenkan\n          Ｅｌｌｙ"]
+"4.0"  = "Perfect timing."
+"4.1"  = "Where's the entrance?"
+"5.0"  = "I said I'm the guardian here!!"
+"5.1"  = ""
+"6.0"  = "Goodness, first it's the"
+"6.1"  = "shrine maiden, and now you."
+"6.2"  = "I've had enough of you humans!"
+"7.0"  = "Shrine maiden?!"
+"7.1"  = "That's gotta be Reimu."
+"8.0"  = "And I'm betting you lost"
+"8.1"  = "to that shrine maiden."
+"9.0"  = "No way!"
+"9.1"  = ["There's no way I'd lose to\na mere human... ", {gaiji = 9}]
+"10.0" = ["Hmm.", {gaiji = 18}]
+"10.1" = ["I see, is that so?", {gaiji = 18}]
+"11.0" = ["I couldn't help it! ", {gaiji = 9}]
+"11.1" = ["I couldn't help it! ", {gaiji = 9}]
+"12.0" = "It's been a while since"
+"12.1" = ["the last time I fought. ", {gaiji = 4}]
+"14.0" = "A-anyway."
+"14.1" = "I won't lose to you!!"
+"15.0" = "I'm serious this time!!"
+"17.0" = ["I lost again... ", {gaiji = 9}]
+"18.0" = "Time to tail Reimu!"
+"19.0" = "I'm not letting her get\nthere first!!"

@@ -1,28 +1,23 @@
 [lines]
-"0.0"  = "Marisa: Cornered you!"
-"1.0"  = "Yuuka: Oh?"
-"1.1"  = "       And who might you be?"
-"2.0"  = "Marisa: We JUST met!!"
-"3.0"  = "Yuuka: Kidding"
-"4.0"  = "Yuuka: And?"
-"5.0"  = "Marisa: Don't \"and?\" me!!"
-"6.0"  = "Marisa: Enough chitchat,"
-"6.1"  = "        let's do it!!"
-"7.0"  = "Yuuka: D-do what?"
-"8.0"  = "Marisa: FIGHT!!"
-"9.0"  = "Yuuka: Jokes aside..."
-"10.0" = "Yuuka: You did well\n       to make it here."
-"11.0" = "Marisa: Don't\n        underestimate me."
-"12.0" = "Yuuka: Then I'll get serious"
-"13.0" = "Marisa: I've been waiting"
-"13.1" = "        for that. I'm getting\n        serious too."
-"14.0" = "Yuuka: But don't underestimate"
-"14.1" = "       me..."
-"15.0" = "Marisa: Here I come!!"
-"16.0" = "Yuuka: Let's begin!!"
-"17.0" = "Yuuka: Let's begin!!"
-
-[after]
-"3.0"  = [{gaiji = 6}]
-"12.0" = [{gaiji = 6}]
-"14.1" = [{gaiji = 6}]
+"0.0"  = "I caught up with you!"
+"1.0"  = "Oh?"
+"1.1"  = "And who might you be?"
+"2.0"  = "We just met!!"
+"3.0"  = ["Just kidding. ", {gaiji = 6}]
+"4.0"  = "And?"
+"5.0"  = "Don't \"and?\" me!!"
+"6.0"  = "Cut the chitchat and get"
+"6.1"  = "started already!!"
+"7.0"  = "G-get what started?"
+"8.0"  = "The battle!"
+"9.0"  = "Putting the jokes aside..."
+"10.0" = "I'm impressed you made it all\nthe way here."
+"11.0" = "Don't take me lightly."
+"12.0" = ["Well then, I guess I'll start\nbeing serious.", {gaiji = 6}]
+"13.0" = "Finally."
+"13.1" = "I'll be serious too."
+"14.0" = "But if you take me lightly..."
+"14.1" = ["You'll see what happens.", {gaiji = 6}]
+"15.0" = "Here I come!!"
+"16.0" = "Let's begin!!"
+"17.0" = "Let's begin!!"

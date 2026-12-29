@@ -1,105 +1,89 @@
 [lines]
-0  = "        And then........"
-1  = "        Easy-peasy, easy-peasy!"
-2  = "        Ahaha, evil spirits? A breeze for me. Naturally!"
-3  = "        Naturally, but..."
-4  = "        ...still, it's my job, and I don't get paid"
-5  = "        a thing for it..."
-6  = "        Hmmm..."
-7  = "        Maybe the gods in heaven would give me something?"
-8  = "        I am doing good work, after all..."
-9  = "        ...Oh, it's Marisa. Heeey!"
-10 = "Marisa: Yo, I came to hang out."
-11 = "Reimu:  Perfect timing."
-12 = "Marisa: ?"
-13 = "Reimu:  Marisa, give me something."
-14 = "Reimu:  Huh?"
-15 = "Marisa: What's that supposed to mean?"
-16 = "Reimu:  Just kiddiiing, just kidding."
-17 = "Marisa: ...Well, anyway, uh."
-18 = "Marisa: So why'd those guys come over to the human world,"
-19 = "        anyway?"
-20 = "Reimu:  That's just what evil spirits do."
-21 = "Marisa: O-oh, is that so."
-22 = "Marisa: Still, it's no fun the shrine didn't get wrecked."
-23 = "        Want me to wreck it for you?"
-24 = "Reimu:  What's that supposed to mean?"
-25 = "Marisa: Just kiddiiing, just kidding."
-26 = "Reimu:  ......"
-27 = "Marisa: ..Hm? Reimu, what's that bottle in your hand?"
-28 = "Reimu:  Oh, this?"
-29 = "Reimu:  This holds all the evil spirits from this time."
-30 = "Marisa: What's that supposed to mean?"
-31 = "        What on earth would you use that for?"
-32 = "Reimu:  I thought I'd put them to work for me."
-33 = "Marisa: Hey!"
-34 = "        Are you a shrine maiden or an evil spirit tamer?!"
-35 = "Reimu:  I'm kiddiiing～"
-36 = "Reimu:  ...Actually, it's for my collection."
-37 = "Marisa: ......"
-38 = "Marisa: First I've heard of it. Since when do you collect?"
-39 = "Reimu:  Well, y'know..."
-40 = "Marisa: Hmm?"
-41 = "        And then, that night..."
-42 = "Reimu:  Mmm..."
-43 = "Marisa: ...Something's definitely off."
-44 = "        Who brings evil spirits home in a bottle?"
-45 = "        Nobody normal."
-46 = "Marisa: ...Well, she's not exactly normal"
-47 = "Marisa: Either way, that bottle's suspicious..."
-48 = "Marisa: Here goes,"
-49 = "        (click)"
-50 = "        (tiptoe tiptoe)"
-51 = "        (Ehehe～ sound asleep, aren't we～)"
-52 = "        (Bye-bye～, Reimu. I'll borrow this to see what it"
-53 = "        is. Sweet dreams."
-54 = "Marisa: Hmm, actually opening it is kinda scary..."
-55 = "Marisa: It's weirdly cold, huh."
-56 = "Marisa: There really are evil spirits in here, huh..."
-57 = "Marisa: But why'd Reimu bring a thing like this home?"
-58 = "        (Why are you stealing it, then?"
-59 = "Marisa: Whatever, I don't need it. I'll just put it back～"
-60 = "Marisa: !! Did the bottle just move?!"
-61 = "Marisa: ...No, wait!!"
-62 = "        Aaah..."
-63 = "        (CRASH)"
-64 = "Marisa: Ahh. ......"
-65 = "Marisa: ...Oh well, it's fine"
-66 = "        (It's NOT fine, it's NOT fine.)"
-67 = "Marisa: Oh my, look, a bluebird of happiness over there"
-68 = "        G-gotta chase it"
-69 = "        The next morning..."
-70 = "Reimu:  Hmm, where did I put that bottle?"
-71 = "Reimu:  Uh-oh～ The spirits I couldn't finish off there,"
-72 = "        I sealed them up and brought them home,"
-73 = "        meaning to deal with them later..."
-74 = "Reimu:  If the lid ever came off, that'd be trouble～"
-75 = "Marisa: Ahahahahahaha"
-76 = "        Anyway, peaceful-world folks are still at peace."
-77 = "        Honestly......"
-78 = "        ---------------------------------------------"
-79 = "        GOOD END 2"
-80 = "        Congratulations!!"
-81 = "        ---------------------------------------------"
+0  = "                       After that..."
+1  = "          That was pretty easy!"
+2  = "          It's only natural for a shrine maiden to be"
+3  = "          good at exterminating evil spirits!\n          It's only natural, but..."
+4  = "          It's my job and all, but not getting anything"
+5  = "          out of it is a little..."
+6  = "          Hmm."
+7  = "          Maybe the Heavenly Gods don't see it fit to"
+8  = "          do so? Even though I do good..."
+9  = "          Ah, it's Marisa. Hey!"
+10 = "  Marisa: Hey! I'm here to hang out."
+11 = "   Reimu: Good timing!"
+12 = "  Marisa: ?"
+13 = ["   Reimu: Marisa, give me something.", {gaiji = 6}]
+14 = "  Marisa: Huh?"
+15 = ["  Marisa: What's that supposed to mean?", {gaiji = 4}]
+16 = ["   Reimu: Juuust kidding.", {gaiji = 6}]
+17 = "  Marisa: ...Well, if ya say so."
+18 = "  Marisa: By the way, why did those guys come to the"
+19 = ["          human world?", ""]
+20 = "   Reimu: That's just what evil spirits do."
+21 = ["  Marisa: Uh, alright then...", {gaiji = 4}]
+22 = "  Marisa: But it's kinda boring that the shrine didn't"
+23 = "          get wrecked. Want me to bust it up a bit?"
+24 = ["   Reimu: What's that supposed to mean?", {gaiji = 5}]
+25 = ["  Marisa: Juuust kidding.", {gaiji = 6}]
+26 = "   Reimu: ・・・・・・"
+27 = "  Marisa: Hm? Reimu, what's that bottle you got there?"
+28 = "   Reimu: Ah, this one?"
+29 = ["   Reimu: This is where I sealed those evil\n          spirits into.", {gaiji = 6}]
+30 = ["  Marisa: What's up with that?", {gaiji = 4}]
+31 = "          Whaddaya even gonna do with it?"
+32 = ["   Reimu: I thought about using them as my servants.", {gaiji = 6}, {color = 11}]
+33 = "  Marisa: Hey! Are you a shrine maiden or an evil"
+34 = "          spirit summoner?!"
+35 = ["   Reimu: Come on, I was just kidding!", {gaiji = 6}]
+36 = ["   Reimu: Really, I'm going to add this\n          to my collection.", {gaiji = 3}]
+37 = "  Marisa: ・・・・・・"
+38 = "  Marisa: Collecting things like that is what gets\n          your shrine wrecked."
+39 = ["   Reimu: Er, well...", {gaiji = 9}, {color = 11}]
+40 = "  Marisa: Hmm."
+41 = ["                    Later that night...", {box = true}]
+42 = ["   Reimu: Mmm.", {gaiji = 6}]
+43 = "  Marisa: It feels weird after all."
+44 = "          Catching spirits in a bottle and bringing"
+45 = "          them home so ordinarily..."
+46 = ["  Marisa: Well, I can't say she's ordinary...", {gaiji = 9}]
+47 = "  Marisa: Anyway, that bottle is so suspicious..."
+48 = "  Marisa: Here goes..."
+49 = "          (Click)"
+50 = "          (Scoot scoot)"
+51 = "          (Heeheehee. She's sleeping so well.)"
+52 = "          (Later, Reimu. I'm going to examine"
+53 = ["          it a little. Good night.", {gaiji = 6}, ")"]
+54 = "  Marisa: Hmm, just as I thought, it's kinda\n          scary to open it..."
+55 = "  Marisa: It's surprisingly cold, too."
+56 = "  Marisa: Hmm, this really feels like something\n          holding the evil spirits."
+57 = "  Marisa: But why would Reimu bring home"
+58 = ["          something like this?\n          (Why did you steal it?", {gaiji = 9}, ")"]
+59 = "  Marisa: Well, anyhow, I don't need it.\n          I should put it back. There..."
+60 = "  Marisa: !! The bottle has twitched just now?!"
+61 = "  Marisa: N-no, it didn't happen..."
+62 = "          Aah..."
+63 = "          (Shatter!)"
+64 = "  Marisa: Ah..."
+65 = ["  Marisa: Well, no matter...", {gaiji = 9}]
+66 = "          (This is bad, this is bad.)"
+67 = "  Marisa: Ah, look, there's the blue bird of"
+68 = ["          happiness here!", {gaiji = 9}, "\n          I'm going after it!", {gaiji = 9}]
+69 = "                    Next morning..."
+70 = "   Reimu: Hmm, where did that bottle go?"
+71 = "   Reimu: This is bad, that was where I sealed"
+72 = "          the spirits I couldn't exterminate"
+73 = "          back there..."
+74 = "   Reimu: It would be really bad if the lid popped off."
+75 = ["  Marisa: Ahahahahaha...", {gaiji = 4}]
+76 = "          At any rate, for the residents of Gensokyo,"
+77 = "          this world is peaceful as always. Oh well..."
+78 = "　　　　－－－－－－－－－－－－－－－－－－－－－－"
+79 = "　　　　　　　　ＧＯＯＤ　ＥＮＤＩＮＧ　＃２"
+80 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+81 = "　　　　－－－－－－－－－－－－－－－－－－－－－－"
 
-[after]
-13 = [{gaiji = 6}]
-15 = [{gaiji = 9}]
-16 = [{gaiji = 6}]
-21 = [{gaiji = 9}]
-24 = [{gaiji = 5}]
-25 = [{gaiji = 6}]
-29 = [{gaiji = 6}]
-30 = [{gaiji = 9}]
-32 = [{gaiji = 6}]
-35 = [{gaiji = 6}]
-36 = [{gaiji = 3}]
-39 = [{gaiji = 9}]
-42 = [{gaiji = 6}]
-46 = [{gaiji = 9}]
-53 = [{gaiji = 6}, ")"]
-58 = [{gaiji = 9}, ")"]
-65 = [{gaiji = 9}]
-67 = [{gaiji = 9}]
-68 = [{gaiji = 9}]
-75 = [{gaiji = 9}]
+[before]
+14 = [{color = 11}]
+20 = [{color = 15}]
+58 = [{color = 11}]
+66 = [{color = 11}]

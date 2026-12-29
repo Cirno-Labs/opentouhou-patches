@@ -1,39 +1,32 @@
 [lines]
-"0.0"  = "Reimu: What is this place...?"
-"1.0"  = "??: This is the gate to the"
-"1.1"  = "    mansion on the border of"
-"1.2"  = "    dream and reality..."
-"2.0"  = "??: I'm Elly, and I keep watch"
-"2.1"  = "    over this place."
-"3.0"  = "Reimu: And?"
-"4.0"  = "Elly: Yes?"
-"5.0"  = "Reimu: We're fighting,\n       aren't we?"
-"6.0"  = "Elly: W-well, yes, but..."
-"7.0"  = "Elly: What a day this is."
-"7.1"  = "      Humans hardly ever come"
-"7.2"  = "      here, and yet..."
-"8.0"  = "Elly: You're the second one."
-"8.1"  = "      Today alone."
-"9.0"  = "Reimu: Huh?! Who was\n       the first?"
-"10.0" = "Elly: Some magician."
-"11.0" = "Reimu: That's Marisa...\n       has to be."
-"12.0" = "Reimu: So? What happened\n       to her?"
-"13.0" = "Elly: Well, um, you see."
-"14.0" = "Reimu: She got inside,\n       didn't she..."
-"15.0" = "Elly: I couldn't help it!"
-"15.1" = "      I couldn't help it!"
-"16.0" = "Elly: It's been ages since"
-"16.1" = "      I've had a real fight!"
-"18.0" = "Elly: A-anyway."
-"18.1" = "      I can't lose to you!!"
-"20.0" = "Elly: This time I'm serious!!"
-"22.0" = "Elly: I'm a wreck,\n      body and soul..."
-"23.0" = "Reimu: Okay, let's goooo"
-"24.0" = "Reimu: But why\n       is Marisa here..."
-
-[after]
-"6.0"  = [{gaiji = 9}]
-"15.0" = [{gaiji = 9}]
-"15.1" = [{gaiji = 9}]
-"16.1" = [{gaiji = 9}]
-"23.0" = [{gaiji = 18}]
+"0.0"  = "What is this place..."
+"1.0"  = "This is the entrance to the"
+"1.1"  = "mansion on the boundary"
+"1.2"  = "between the dream world and"
+"2.0"  = "the real world..."
+"2.1"  = ["", {box = true}, "I'm the guardian here, Elly.", {box = true}, "   Gatekeeper of Mugenkan\n          Ｅｌｌｙ"]
+"3.0"  = "And?"
+"4.0"  = "Yes?"
+"5.0"  = "We're going to fight, right?"
+"6.0"  = ["W-well, yes.", {gaiji = 4}]
+"7.0"  = "It's been an amazing day"
+"7.1"  = "today. Humans seldom come"
+"7.2"  = "here, but..."
+"8.0"  = "You're the second one"
+"8.1"  = "that's come, just today."
+"9.0"  = "Huh?! Who's the other one?"
+"10.0" = "It was a magician."
+"11.0" = "Marisa... It must be her."
+"12.0" = "So, what happened to her?"
+"13.0" = "Um, that is, well..."
+"14.0" = "She forced her way in, huh..."
+"15.0" = ["I couldn't help it! ", {gaiji = 9}]
+"15.1" = ["I couldn't help it! ", {gaiji = 9}]
+"16.0" = "It's been a while since"
+"16.1" = ["the last time I fought. ", {gaiji = 4}]
+"18.0" = "A-anyway."
+"18.1" = "I won't lose to you!!"
+"20.0" = "I'm serious this time!!"
+"22.0" = "I've been beat up, physically\nand mentally..."
+"23.0" = ["Alright, let's go!", {gaiji = 18}]
+"24.0" = "But why is Marisa here..."

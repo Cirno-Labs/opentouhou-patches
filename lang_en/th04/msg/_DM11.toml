@@ -1,26 +1,22 @@
 [lines]
-"0.0"  = "Marisa: Out of my way,\n        little birdie."
-"1.0"  = "??: Should you really be"
-"1.1"  = "    talking like that?"
-"2.0"  = "Marisa: Just move it."
-"2.1"  = "        I'm in a hurry."
-"3.0"  = "??: Nooope..."
-"4.0"  = "Marisa: Wait, take a good"
-"4.1"  = "        look... you're the one\n        from before..."
-"5.0"  = "??: That's right, the lake's"
-"5.1"  = "    gatekeeper, Kurumi."
-"5.2"  = "    Nice to meet you."
-"6.0"  = "Marisa: I thought you were"
-"6.1"  = "        just some random mook."
-"7.0"  = "Kurumi: ..."
-"8.0"  = "Kurumi: Anyway, whoever tries"
-"8.1"  = "        to pass, magician or"
-"8.2"  = "        not, gets no mercy!!"
-"9.0"  = "Marisa: Yeah, yeah."
-"11.0" = "Marisa: How weak. And you're"
-"11.1" = "        not even human."
-"12.0" = "Kurumi: So frustrating!"
-
-[after]
-"7.0"  = [{gaiji = 5}]
-"12.0" = [{gaiji = 9}]
+"0.0"  = "You're in the way,\nlittle bird."
+"1.0"  = "You might regret saying that."
+"1.1"  = ""
+"2.0"  = "Just get out of the way."
+"2.1"  = "I'm in a hurry."
+"3.0"  = "No can do!"
+"4.0"  = "Now that I take a closer look,"
+"4.1"  = "didn't I just see you?"
+"5.0"  = "That's right! I'm the"
+"5.1"  = "gatekeeper of the lake,"
+"5.2"  = ["Kurumi.", {box = true}, " Vampire of the Bloody Lake\n        Ｋｕｒｕｍｉ", {box = true}, "Nice to meet you."]
+"6.0"  = "I thought you were just a"
+"6.1"  = "small fry."
+"7.0"  = ["... ", {gaiji = 5}]
+"8.0"  = "Anyway, I'll show no mercy to"
+"8.1"  = "anyone who tries to pass"
+"8.2"  = ["through, whether they're", {box = true}, "a magician or not!!"]
+"9.0"  = "Yeah, yeah."
+"11.0" = "Really weak."
+"11.1" = "And you aren't even human."
+"12.0" = ["How frustrating...", {gaiji = 9}]

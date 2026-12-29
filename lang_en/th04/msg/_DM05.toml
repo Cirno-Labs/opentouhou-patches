@@ -1,37 +1,28 @@
 [lines]
-"0.0"  = "Reimu: Here I am!"
-"0.1"  = "       Give it up!!"
-"1.0"  = "Yuuka: Ahahahahaha"
-"2.0"  = "Reimu: What?"
-"3.0"  = "Yuuka: Humans really shouldn't"
-"3.1"  = "       come to a place\n       like this～"
-"4.0"  = "Reimu: Huh..."
-"5.0"  = "Reimu: W-what,\n       is something here?"
-"6.0"  = "Yuuka: In a few hours, this"
-"6.1"  = "       place turns into\n       an atomic mist"
-"7.0"  = "Reimu: Whaaat?!"
-"8.0"  = "Yuuka: ...is what"
-"9.0"  = "Reimu: Is what?"
-"10.0" = "Yuuka: I wish would happen"
-"10.1" = "       Just a thought."
-"11.0" = "Reimu: Hey!!"
-"12.0" = "Yuuka: Jokes aside..."
-"13.0" = "Yuuka: You did well\n       to make it here."
-"14.0" = "Reimu: Honestly? It\n       was a breeze."
-"15.0" = "Yuuka: Then I'll get serious"
-"16.0" = "Reimu: Obviously."
-"16.1" = "       Otherwise it's no fun."
-"17.0" = "Yuuka: But don't underestimate"
-"17.1" = "       me..."
-"18.0" = "Reimu: Here I come!!"
-"19.0" = "Yuuka: Let's begin!!"
-"20.0" = "Yuuka: Let's begin!!"
-
-[after]
-"1.0"  = [{gaiji = 6}]
-"2.0"  = [{gaiji = 9}]
-"3.1"  = [{gaiji = 6}]
-"6.1"  = [{gaiji = 6}]
-"10.0" = [{gaiji = 6}]
-"15.0" = [{gaiji = 6}]
-"17.1" = [{gaiji = 6}]
+"0.0"  = "I'm here!"
+"0.1"  = "Give it up already!!"
+"1.0"  = ["Ahahahahaha!", {gaiji = 6}]
+"2.0"  = ["What's so funny?", {gaiji = 4}]
+"3.0"  = ["Seeing a human show up here!", {gaiji = 6}]
+"3.1"  = ""
+"4.0"  = "Huh?"
+"5.0"  = "I-is there something here?"
+"6.0"  = "In a few hours, you'll become"
+"6.1"  = ["a mist of atoms.", {gaiji = 6}]
+"7.0"  = "What?!"
+"8.0"  = "And,"
+"9.0"  = "And?"
+"10.0" = "I thought it'd be neat if"
+"10.1" = ["that actually happened. ", {gaiji = 6}]
+"11.0" = "Hey!!"
+"12.0" = "Putting the jokes aside..."
+"13.0" = "Not bad, making it all the way\nhere."
+"14.0" = "To be honest, it was a piece\nof cake."
+"15.0" = ["Well then, I guess I'll start\nbeing serious.", {gaiji = 6}]
+"16.0" = "That's the way it should be."
+"16.1" = "It wouldn't be fun otherwise."
+"17.0" = "But if you take me lightly..."
+"17.1" = ["You'll see what happens.", {gaiji = 6}]
+"18.0" = "Here I come!!"
+"19.0" = "Let's begin!!"
+"20.0" = "Let's begin!!"

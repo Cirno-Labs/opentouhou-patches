@@ -1,26 +1,20 @@
 [lines]
-"1.0"  = "Yuuka: Uh-oh, I'm the one who"
-"1.1"  = "       underestimated YOU!"
-"2.0"  = "Yuuka: Retreat for now!!"
-"4.0"  = "Reimu: ?! Ngh,"
-"5.0"  = "Reimu: W-where did she go?"
-"6.0"  = "Yuuka: Hee hee hee"
-"7.0"  = "Yuuka: Bye-byeee～"
-"8.0"  = "Reimu: Argh, so frustrating!"
-"8.1"  = "       I can't give up now!!"
-"8.2"  = false
-"9.0"  = "Yuuka: Oh, just turn back"
-"9.1"  = "       already."
-"10.0" = "Reimu: Where are you?!"
-"11.0" = "Yuuka: With power that puny,"
-"11.1" = "       you're no match for me."
-"12.0" = "Reimu: Shut up!!"
-"13.0" = "Yuuka: You're the noisy one."
-"13.1" = "       Toodle-oo～"
-"14.0" = "Reimu: Eek!!"
-
-[after]
-"6.0"  = [{gaiji = 6}]
-"7.0"  = [{gaiji = 3}]
-"8.0"  = [{gaiji = 9}]
-"13.1" = [{gaiji = 3}]
+"1.0"  = "Whoops, looks like I"
+"1.1"  = "underestimated you!"
+"2.0"  = "I should retreat for now!!"
+"4.0"  = "!?"
+"5.0"  = "Wh-where'd she go?"
+"6.0"  = ["Hmhmhm. ", {gaiji = 6}]
+"7.0"  = ["Later!", {gaiji = 3}]
+"8.0"  = ["What a paaain!", {gaiji = 9}]
+"8.1"  = "But I can't give up here!!"
+"8.2"  = ""
+"9.0"  = "Oh, just hurry up and leave"
+"9.1"  = "already."
+"10.0" = "Where are you?!"
+"11.0" = "I won't fight anyone seriously"
+"11.1" = "with your level of power."
+"12.0" = "Shut up!!"
+"13.0" = "You're the one that needs to"
+"13.1" = ["shut up. Later! ", {gaiji = 3}]
+"14.0" = "Kyah!!"
