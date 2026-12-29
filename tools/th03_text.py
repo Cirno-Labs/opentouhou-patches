@@ -301,7 +301,7 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
     used: dict[str, set[str]] = {}
     section = None
     # A line edit's text, with the text of the block after it when that
-    # goes into the same span: where, room, text.
+    # goes into the same box: where, room, text.
     pending: tuple[str, int, str] | None = None
     for where, raw in pc98_legacy.lines(translation, keys):
         line = re.sub(r"(^|[ \t])#.*", "", raw).rstrip()
@@ -324,7 +324,10 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             problems += 1
         if line[0] in " \t":
             block_text = line.split(None, 1) + [""]
-            if pending and block_text[0] == "text":
+            if pending and block_text[0] == "box":
+                problems += check_rows(*pending)
+                pending = (pending[0], pending[1], "")
+            elif pending and block_text[0] == "text":
                 block_text = block_text[1].replace("\\s", " ")
                 if SCRIPT_SECTION.fullmatch(f"[{section}]"):
                     pending = (pending[0], pending[1], pending[2] + block_text)

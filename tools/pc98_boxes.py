@@ -57,14 +57,17 @@ def glyph_columns(char: str) -> int:
 
 def pieces(value: str | list) -> list[tuple[str, int]]:
     """Splits a line's value into glyphs and line breaks: (character,
-    columns), with a column count of 0 for a line break. Commands other
-    than gaiji draw nothing."""
+    columns), with a column count of 0 for a line break. A box command
+    ends the box as "\\f", also with 0 columns. Other commands than
+    gaiji draw nothing."""
     out: list[tuple[str, int]] = []
     for item in value if isinstance(value, list) else [value]:
         if isinstance(item, str):
             out += [(c, 0 if c == "\n" else glyph_columns(c)) for c in item]
         elif "gaiji" in item:
             out.append(("\0", 2))
+        elif item.get("box"):
+            out.append(("\f", 0))
         elif "text" in item:
             out += pieces(item["text"])
     return out
@@ -76,7 +79,7 @@ def is_word_part(char: str, columns: int) -> bool:
 
 def cutscene_rows(value: str | list) -> int:
     """The rows of a cutscene box that the line's glyphs reach, laid out
-    from the top of the box."""
+    from the top of the box; a box command starts the next box."""
     glyphs = pieces(value)
     x = CUTSCENE_LEFT
     row = 0
@@ -84,7 +87,7 @@ def cutscene_rows(value: str | list) -> int:
     for i, (char, columns) in enumerate(glyphs):
         if columns == 0:
             x = CUTSCENE_LEFT
-            row += 1
+            row = 0 if char == "\f" else row + 1
             continue
         reached = max(reached, row + 1)
         x += columns * COLUMN
