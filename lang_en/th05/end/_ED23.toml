@@ -1,24 +1,20 @@
 [lines]
-0  = "        ......And after that"
-1  = "Yuuka:  Ufufu～"
-2  = "Yuuka:  And then I'll steal that magic."
-3  = "Alice:  ...I made it back to Makai safely, but..."
-4  = "Alice:  Somehow I feel a really creepy stare."
-5  = "Yuuka:  Ufufu～"
-6  = "Alice:  (Shiver"
-7  = "Alice:  Did I catch a cold or something?"
-8  = "        I've got the chills."
-9  = "        But Alice hardly uses the ultimate magic daily..."
-10 = "        ---------------------------------------------"
-11 = "        EXTRA END 4"
-12 = "        Congratulations!!"
-13 = "        ---------------------------------------------"
+0  = "                       After that..."
+1  = ["   Yuuka: Hmhmhm, this time, let's follow this girl\n          around. ", {gaiji = 6}]
+2  = ["   Yuuka: And then, let's take away her magic.", {gaiji = 6}]
+3  = "   Alice: After that, I was able to safely return to\n          Makai, but..."
+4  = ["   Alice: Somehow, I get the unpleasant feeling\n          that I'm being watched... ", {gaiji = 9}]
+5  = ["   Yuuka: Hmhmhm... ", {gaiji = 6}]
+6  = ["   Alice: (Shiver ", {gaiji = 9}, ")"]
+7  = ["   Alice: I wonder if I caught a cold?", {gaiji = 9}]
+8  = ["          I'm getting the chills. ", {gaiji = 9}, {gaiji = 9}]
+9  = "          Not even Alice used the ultimate magic\n          on a daily basis..."
+10 = "　　　　============================================"
+11 = "　　　　　　　　ＥＸＴＲＡ　ＥＮＤＩＮＧ　＃４"
+12 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+13 = "　　　　============================================"
 
-[after]
-1 = [{gaiji = 6}, " This time I'll follow this girl～"]
-2 = [{gaiji = 6}]
-4 = [{gaiji = 9}]
-5 = [{gaiji = 6}]
-6 = [{gaiji = 9}, ")"]
-7 = [{gaiji = 9}]
-8 = [{gaiji = 9}, {gaiji = 9}]
+[before]
+3 = [{color = 11}]
+5 = [{color = 15}]
+6 = [{color = 11}]

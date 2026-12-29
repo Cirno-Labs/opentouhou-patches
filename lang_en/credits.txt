@@ -1,6 +1,6 @@
 th01, th02, th03, th04, th05: from opentouhou-patches.
 
-th01's text and HUD labels and the text of th02 to th04 follow
+th01's text and HUD labels and the text of th02 to th05 follow
 xJeePx's Complete English Patch Pack (2014-08-03,
 https://www.shrinemaiden.org/forum/index.php?topic=13903.0), translated
 by Nazerine, Arknarok, DarkSlime, Polaris, Zorak and N-Forza.

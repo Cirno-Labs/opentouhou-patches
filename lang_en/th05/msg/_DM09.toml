@@ -1,52 +1,41 @@
 [lines]
-"0.0.0" = "Yuki: You～!"
-"0.1.0" = "Yuki: ......"
-"0.2.0" = "Yuki: How dare you do that to\n      her!!"
-"0.3.0" = "Yuki: Now I'm getting\n      serious!!"
-"0.4.0" = "Reimu: Even two on one, you've\n       got a long way to go."
-"0.5.0" = "Yuki: This is sooo\n      frustrating..."
-"0.6.0" = "Reimu: Now then, how about you"
-"0.6.1" = "       show me the way ahead?"
-"0.7.0" = "Yuki: Waaah～"
-"1.0.0" = "Yuki: You～!"
-"1.1.0" = "Yuki: ......"
-"1.2.0" = "Yuki: How dare you do that to\n      her!!"
-"1.3.0" = "Yuki: Now I'm getting\n      serious!!"
-"1.4.0" = "Marisa: Don't keep me waiting"
-"1.4.1" = "        so much."
-"1.5.0" = "Yuki: Why're you so strong～"
-"1.5.1" = false
-"1.6.0" = "Marisa: Now, next stop's up\n        ahead, I guess～"
-"1.7.0" = "Yuki: Waaah～"
-"2.0.0" = "Yuki: You～!"
-"2.1.0" = "Yuki: ......"
-"2.2.0" = "Yuki: How dare you do that to\n      her!!"
-"2.3.0" = "Yuki: Now I'm getting\n      serious!!"
-"2.4.0" = "Mima: As promised, I'll guide"
-"2.4.1" = "      you to the afterlife."
-"2.5.0" = "Yuki: Have mercy～"
-"2.6.0" = "Mima: Your friend's already"
-"2.6.1" = "      waiting for you, after\n      all～"
-"2.7.0" = "Yuki: Waaah～"
-"3.0.0" = "Yuki: You～!"
-"3.1.0" = "Yuki: ......"
-"3.2.0" = "Yuki: How dare you do that to\n      her!!"
-"3.3.0" = "Yuki: Now I'm getting\n      serious!!"
-"3.4.0" = "Yuuka: Thanks."
-"3.4.1" = "       That was fun enough."
-"3.5.0" = "Yuki: Just who are you?"
-"3.6.0" = "Yuuka: I've come pretty deep"
-"3.6.1" = "       into Makai. I wonder if"
-"3.6.2" = "       there's more ahead..."
-"3.7.0" = "Yuki: Up ahead is..."
-
-[after]
-"0.5.0" = [{gaiji = 9}]
-"0.7.0" = [{gaiji = 9}]
-"1.5.0" = [{gaiji = 9}]
-"1.7.0" = [{gaiji = 9}]
-"2.5.0" = [{gaiji = 9}]
-"2.6.1" = [{gaiji = 6}]
-"2.7.0" = [{gaiji = 9}]
-"3.4.0" = [{gaiji = 6}]
-"3.5.0" = [{gaiji = 9}]
+"0.0.0" = "Why you little!!"
+"0.1.0" = "..."
+"0.2.0" = "Now you've done it!!"
+"0.3.0" = "I'm through playing around!!"
+"0.4.0" = "Two-on-one and you still\nfell short."
+"0.5.0" = ["How mortifying... ", {gaiji = 9}]
+"0.6.0" = "Now then, would you mind"
+"0.6.1" = "showing me the way?"
+"0.7.0" = ["Waaah!", {gaiji = 9}]
+"1.0.0" = "Why you little!!"
+"1.1.0" = "..."
+"1.2.0" = "Now you've done it!!"
+"1.3.0" = "I'm through playing around!!"
+"1.4.0" = "Don't take up so much of my"
+"1.4.1" = "time, please!"
+"1.5.0" = ["How did she get so strong?", {gaiji = 9}]
+"1.5.1" = ""
+"1.6.0" = "Now, onward and upward!"
+"1.7.0" = ["Waaah!", {gaiji = 9}]
+"2.0.0" = "Why you little!!"
+"2.1.0" = "..."
+"2.2.0" = "Now you've done it!!"
+"2.3.0" = "I'm through playing around!!"
+"2.4.0" = "I'll take you there, just like"
+"2.4.1" = "I promised."
+"2.5.0" = ["Please don't! ", {gaiji = 9}]
+"2.6.0" = "But that other girl is"
+"2.6.1" = ["waiting for you there.", {gaiji = 6}]
+"2.7.0" = ["Waaah!", {gaiji = 9}]
+"3.0.0" = "Why you little!!"
+"3.1.0" = "..."
+"3.2.0" = "Now you've done it!!"
+"3.3.0" = "I'm through playing around!!"
+"3.4.0" = ["Thanks. ", {gaiji = 6}]
+"3.4.1" = "That was kind of fun."
+"3.5.0" = ["Who are you?", {gaiji = 9}]
+"3.6.0" = "I've come pretty far, but"
+"3.6.1" = "I wonder how much further"
+"3.6.2" = "I have to go..."
+"3.7.0" = "Just ahead is..."

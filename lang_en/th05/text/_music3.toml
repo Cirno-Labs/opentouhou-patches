@@ -1,145 +1,173 @@
 [0]
 title  = "No.1 <Gensokyo ～ Lotus Land Story>"
-rows.4 = " Touhou Gensoukyou - Title theme"
+rows.1 = "     東方幻想郷    Title theme"
+rows.4 = ""
 
 [1]
 title  = "No.2 <Witching Dream>"
-rows.4 = " Touhou Gensoukyou -"
-rows.5 = " Reimu's Stage 1 theme"
+rows.1 = "     東方幻想郷  Reimu's Stage 1 theme"
+rows.4 = ""
+rows.5 = ""
 
 [2]
-title  = "No.3 <Selene's light>"
-rows.4 = " Touhou Gensoukyou -"
-rows.5 = " Marisa's Stage 1 theme"
+title  = "No.3       << Selene's Light >>"
+rows.1 = "     東方幻想郷 Marisa's Stage 1 theme"
+rows.4 = ""
+rows.5 = ""
 
 [3]
 title  = "No.4 <Decoration Battle>"
-rows.4 = " Touhou Gensoukyou -"
-rows.5 = " Stage 1 boss theme"
+rows.1 = "     東方幻想郷  Orange's theme"
+rows.4 = ""
+rows.5 = ""
 
 [4]
 title  = "No.5 <Break the Sabbath>"
-rows.4 = " Touhou Gensoukyou - Stage 2 theme"
+rows.1 = "     東方幻想郷  Stage 2 theme"
+rows.4 = ""
 
 [5]
 title  = "No.6 <Scarlet Phoneme>"
-rows.4 = " Touhou Gensoukyou - Kurumi's theme"
+rows.1 = "     東方幻想郷  Kurumi's theme"
+rows.4 = ""
 
 [6]
 title  = "No.7 <Bad Apple!!>"
-rows.4 = " Touhou Gensoukyou - Stage 3 theme"
+rows.1 = "     東方幻想郷  Stage 3 theme"
+rows.4 = ""
 
 [7]
-title  = "No.8 <Perdition crisis>"
-rows.4 = " Touhou Gensoukyou - Elly's theme"
+title  = "No.8  << 霊戦  ～ Perdition Crisis >>"
+rows.1 = "     東方幻想郷  Elly's theme"
+rows.4 = ""
 
 [8]
 title  = "No.9 <Alice Maestera>"
-rows.4 = " Touhou Gensoukyou - Stage 4 theme"
+rows.1 = "     東方幻想郷  Stage 4 theme"
+rows.4 = ""
 
 [9]
 title  = "No.10 <Maiden's Capriccio>"
-rows.4 = " Touhou Gensoukyou - Reimu's theme"
+rows.1 = "     東方幻想郷  Reimu's theme"
+rows.4 = ""
 
 [10]
 title  = "No.11 <Casket of Star>"
-rows.4 = " Touhou Gensoukyou - Marisa's theme"
+rows.1 = "     東方幻想郷  Marisa's theme"
+rows.4 = ""
 
 [11]
 title  = "No.12 <Lotus Love>"
-rows.4 = " Touhou Gensoukyou - Stage 5 theme"
+rows.1 = "     東方幻想郷  Stage 5 theme"
+rows.4 = ""
 
 [12]
 title  = "No.13 <Sleeping Terror>"
-rows.4 = " Touhou Gensoukyou - Yuuka's theme 1"
+rows.1 = "     東方幻想郷  Yuuka's 1st theme"
+rows.4 = ""
 
 [13]
 title  = "No.14 <Dream Land>"
-rows.4 = " Touhou Gensoukyou - Final stage theme"
+rows.1 = "     東方幻想郷  Final Stage theme"
+rows.4 = ""
 rows.5 = false
 
 [14]
 title  = "No.15 <Inanimate Dream>"
-rows.4 = " Touhou Gensoukyou - Yuuka's theme 2"
+rows.1 = "     東方幻想郷  Yuuka's 2nd theme"
+rows.4 = ""
 
 [15]
 title  = "No.16 <Inevitably Forbidden Game>"
-rows.3 = " Touhou Gensoukyou - Extra Stage theme"
-rows.4 = false
+rows.1 = "     東方幻想郷  Extra Stage theme"
+rows.3 = ""
+rows.4 = ""
 
 [16]
 title  = "No.17 <Icemilk Magic>"
-rows.4 = " Touhou Gensoukyou - Mugetsu's theme"
+rows.1 = "     東方幻想郷  Mugetsu's theme"
+rows.4 = ""
 
 [17]
 title  = "No.18 <Innocence>"
-rows.4 = " Touhou Gensoukyou - Gengetsu's theme"
+rows.1 = "     東方幻想郷  Gengetsu's theme"
+rows.4 = ""
 
 [18]
 title  = "No.19 <Days>"
-rows.4 = " Touhou Gensoukyou - Bad ending theme"
+rows.1 = "     東方幻想郷  Bad Ending theme"
+rows.4 = ""
 
 [19]
 title  = "No.20 <Peaceful>"
-rows.4 = " Touhou Gensoukyou - Good ending theme"
+rows.1 = "     東方幻想郷  Good Ending theme"
+rows.4 = ""
 rows.5 = false
 
 [20]
 title  = "No.21 <Arcadian Dream>"
-rows.4 = " Touhou Gensoukyou - Staff roll theme"
+rows.1 = "     東方幻想郷  Staff Roll theme"
+rows.4 = ""
 
 [21]
 title  = "No.22 <Dwellers in Fantasy>"
-rows.4 = " Touhou Gensoukyou -"
-rows.5 = " Name registration theme"
+rows.1 = "    東方幻想郷 Name Registration theme"
+rows.4 = ""
+rows.5 = ""
 
 [22]
 title  = "No.23 <Lotus Road>"
-rows.2 = " Touhou Gensoukyou - Unused tune 1"
-rows.3 = " I meant it for Stage 1. But I thought"
-rows.4 = " it might be a bit too light, so"
-rows.5 = " I couldn't use it..."
-rows.6 = false
+rows.1 = "     東方幻想郷  Unused music 1"
+rows.2 = ""
+rows.3 = "I was going to use this as the"
+rows.4 = "stage 1 theme. But, I thought"
+rows.5 = "it was a little too light, so"
+rows.6 = "I didn't use it..."
 
 [23]
-title  = "No.24 <Dreamy pilot>"
-rows.2 = " Touhou Gensoukyou - Unused tune 2"
-rows.3 = " I meant it for Stage 4. It felt kind"
-rows.4 = " of hazy, so it was scrapped. Still,"
-rows.5 = " it's not bad, is it?"
-rows.6 = false
-rows.7 = false
+title  = "No.24       << Dreamy Pilot >>"
+rows.1 = "     東方幻想郷  Unused music 2"
+rows.2 = ""
+rows.3 = "I was going to use this as the"
+rows.4 = "stage 4 theme. I thought it was"
+rows.5 = "kind of air-headed, though, so"
+rows.6 = "I threw it out. But, maybe it's"
+rows.7 = "not that bad?"
 
 [24]
 title  = "No.25 <Incomplete Plot>"
-rows.2 = " Touhou Gensoukyou - Unused tune 3"
-rows.3 = " I meant it for Stage 5. It got"
-rows.4 = " scrapped for no real reason (lol)"
-rows.5 = " Even though it sounds nice～"
-rows.6 = false
+rows.1 = "     東方幻想郷  Unused music 3"
+rows.2 = ""
+rows.3 = "I was going to use this as the"
+rows.4 = "stage 5 theme. But for some reason"
+rows.5 = "I threw it out. (lol)"
+rows.6 = "It's pretty nice, too..."
 
 [25]
 title  = "No.26 <Border Land>"
-rows.2 = " Touhou Gensoukyou - Unused tune 4"
-rows.3 = " I meant it for Stage 6. I thought the"
-rows.4 = " final stage should feel more subdued,"
-rows.5 = " so I scrapped it."
-rows.6 = false
+rows.1 = "     東方幻想郷  Unused music 4"
+rows.2 = ""
+rows.3 = "I was going to use this as the"
+rows.4 = "stage 6 theme. I thought the last"
+rows.5 = "stage theme should be a bit more"
+rows.6 = "mellow, though, so I threw it out."
 
 [26]
 title  = "No.27 <Magic Shop of Raspberry>"
-rows.2 = " Touhou Gensoukyou - Unused tune 5"
-rows.3 = " I meant it for the Extra Stage. I"
-rows.4 = " thought the Extra should be livelier,"
-rows.5 = " so I scrapped it in tears."
-rows.6 = false
-rows.7 = false
+rows.1 = "     東方幻想郷  Unused music 5"
+rows.2 = ""
+rows.3 = "I was going to use this as the"
+rows.4 = "extra stage theme, but I thought"
+rows.5 = "the extra stage song should be"
+rows.6 = "a little lighter, so I cried and"
+rows.7 = "cried and threw it out."
 
 [27]
 title  = "No.28 <Crescent Dream>"
-rows.2 = " Touhou Gensoukyou - Unused tune 6"
-rows.3 = " I meant it for the staff roll. It"
-rows.4 = " didn't sound like a shooter, so I"
-rows.5 = " scrapped it."
-rows.6 = false
-rows.7 = false
+rows.1 = "     東方幻想郷  Unused music 6"
+rows.2 = ""
+rows.3 = "I was going to use this for the"
+rows.4 = "staff roll."
+rows.5 = "It's not STG-esque, though, so I"
+rows.6 = "threw it out."
+rows.7 = ""

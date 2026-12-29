@@ -1,33 +1,34 @@
 [lines]
-0  = "Shinki: Heh heh heh..."
-1  = "        Did you really think that was enough to beat me?"
-2  = "Mima:   ......"
-3  = "Shinki: Long way to go yet. Come back when you're ready!!"
-4  = "        ......And after that"
-5  = "Mima:   Aah, I lost..."
-6  = "Mima:   I've still got a long way to go too..."
-7  = "Mima:   ......"
-8  = "Mima:   Well, I mean, she WAS a god～"
-9  = "        Hmmm."
-10 = "Mima:   Oh well. (Is that really okay?)"
-11 = "Mima:   For now, I guess I'll go pick on Reimu."
-12 = "Reimu:  What are you here for this time～"
-13 = "Mima:   Bored～ So I'll wreck this place (the shrine)."
-14 = "Reimu:  What crazy talk, in the middle of the night～"
-15 = "        Go home, go home."
-16 = "Mima:   I told you, I'm bored."
-17 = "Reimu:  What is with you～"
-18 = "        Mima (supposedly) won't rest till Shinki falls."
-19 = "        ---------------------------------------------"
-20 = "        BAD END 3"
-21 = "        Aim for a no-continue clear!"
-22 = "        ---------------------------------------------"
+0  = "  Shinki: Hmhmhm..."
+1  = "          Were you planning to defeat me with that\n          amount of power?"
+2  = "    Mima: ・・・・・・"
+3  = "  Shinki: You still have a long way to go.\n          Don't come again!!"
+4  = "                       After that..."
+5  = "    Mima: Aah, I lost..."
+6  = "    Mima: Looks like even I have a long way to go..."
+7  = "    Mima: ・・・・・・"
+8  = ["    Mima: Er, well, my opponent was a GOD, right? ", {gaiji = 9}, {gaiji = 9}]
+9  = "          Hmm."
+10 = ["    Mima: Well, whatever. ", {gaiji = 9}, {color = 14}, " (Is that really okay?) ", {color = 15}]
+11 = ["    Mima: For now, I'll just go pick on Reimu or someone. ", {gaiji = 6}]
+12 = ["   Reimu: What did you come to do this time?", {gaiji = 9}, {gaiji = 9}]
+13 = "    Mima: Well, I was bored and figured I could pass\n          the time by wrecking your shrine."
+14 = "   Reimu: What are you talking about in the middle"
+15 = ["          of the night? ", {gaiji = 9}, {gaiji = 9}, " Get lost already."]
+16 = ["    Mima: I told you I'm bored. ", {gaiji = 6}]
+17 = ["   Reimu: What the heck?", {gaiji = 9}]
+18 = "          Until Shinki was defeated, Mima would\n          not be satisfied (or so it should be)."
+19 = "　　　　============================================"
+20 = "　　　　　　　　ＢＡＤ　ＥＮＤＩＮＧ　＃３"
+21 = "       Try to clear the game without using continues!"
+22 = "　　　　============================================"
 
-[after]
-8  = [{gaiji = 9}, {gaiji = 9}]
-10 = [{gaiji = 9}]
-11 = [{gaiji = 6}]
-12 = [{gaiji = 9}, {gaiji = 9}]
-14 = [{gaiji = 9}, {gaiji = 9}]
-16 = [{gaiji = 6}]
-17 = [{gaiji = 9}]
+[before]
+0  = [{color = 11}]
+2  = [{color = 15}]
+3  = [{color = 11}]
+12 = [{color = 11}]
+13 = [{color = 15}]
+14 = [{color = 11}]
+16 = [{color = 15}]
+17 = [{color = 11}]

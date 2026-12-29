@@ -1,37 +1,37 @@
 [lines]
-0  = "Shinki: Heh heh heh..."
-1  = "        Did you really think that was enough to beat me?"
-2  = "Marisa: Ugh..."
-3  = "Shinki: Long way to go yet. Come back when you're ready!!"
-4  = "        ......And after that"
-5  = "Marisa: Ugh, that's so frustrating～"
-6  = "Marisa: ......"
-7  = "Marisa: Oh well, I'm not going back to Makai anyway."
-8  = "        I don't want to fight her again～"
-9  = "        Maybe I'll just live in peace again."
-10 = "Marisa: ......"
-11 = "Marisa: Grr, as if I could do that!"
-12 = "Marisa: Training! It's time for training!"
-13 = "        I can't lose to her!!"
-14 = "Marisa: Let's go, Reimu! Training time!!"
-15 = "Reimu:  Wait, why me too～"
-16 = "Marisa: Quit complaining and just follow me!"
-17 = "Reimu:  I told you, I hate training～"
-18 = "Marisa: Hush, hush!"
-19 = "        We're training until I can beat her!!"
-20 = "Reimu:  ...Wait, \"her\"? Who's \"her\"??"
-21 = "        So, somehow, Reimu got roped into training too."
-22 = "        ---------------------------------------------"
-23 = "        BAD END 2"
-24 = "        Aim for a no-continue clear!"
-25 = "        ---------------------------------------------"
+0  = "  Shinki: Hmhmhm..."
+1  = "          Were you planning to defeat me with that\n          amount of power?"
+2  = ["  Marisa: Ugh...", {gaiji = 9}]
+3  = "  Shinki: You still have a long way to go.\n          Don't come again!!"
+4  = "                       After that..."
+5  = ["  Marisa: Ugh, this sucks...", {gaiji = 9}]
+6  = "  Marisa: ・・・・・・"
+7  = ["  Marisa: But oh well, I won't be going back to Makai.", {gaiji = 6}]
+8  = ""
+9  = ["", {box = true}, "  Marisa: Since I don't want to fight with her...\n          So, why don't we get along peacefully?", {gaiji = 6}, {gaiji = 6}]
+10 = "  Marisa: ・・・・・・"
+11 = ["  Marisa: Heh, as if something like that would\n          ever happen!", {gaiji = 20}, {gaiji = 20}, {gaiji = 20}]
+12 = "  Marisa: I have to train, train!"
+13 = "          Losing to her is unforgivable!"
+14 = "  Marisa: Let's go, Reimu! Let's train!!"
+15 = ["   Reimu: Hey, why do I have to?", {gaiji = 9}]
+16 = ["  Marisa: Just stop complaining and come with me! ", {gaiji = 20}]
+17 = ["   Reimu: But I hate training, you know...", {gaiji = 9}, {gaiji = 9}]
+18 = "  Marisa: Shut up, shut up!"
+19 = "          We'll train until I'll be able to defeat her!!"
+20 = "   Reimu: Who is \"her\"?"
+21 = "          And thus, she somehow forced Reimu to\n          train together with her."
+22 = "　　　　============================================"
+23 = "　　　　　　　　ＢＡＤ　ＥＮＤＩＮＧ　＃２"
+24 = "       Try to clear the game without using continues!"
+25 = "　　　　============================================"
 
-[after]
-2  = [{gaiji = 9}]
-5  = [{gaiji = 9}]
-7  = [{gaiji = 6}]
-9  = [{gaiji = 6}, {gaiji = 6}]
-11 = [{gaiji = 20}, {gaiji = 20}]
-15 = [{gaiji = 9}]
-16 = [{gaiji = 20}]
-17 = [{gaiji = 9}, {gaiji = 9}]
+[before]
+0  = [{color = 11}]
+2  = [{color = 15}]
+3  = [{color = 11}]
+15 = [{color = 11}]
+16 = [{color = 15}]
+17 = [{color = 11}]
+18 = [{color = 15}]
+20 = [{color = 11}]

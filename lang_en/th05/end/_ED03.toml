@@ -1,29 +1,27 @@
 [lines]
-0  = "Shinki: Heh heh heh..."
-1  = "        Did you really think that was enough to beat me?"
-2  = "Yuuka:  Oh my."
-3  = "Shinki: Long way to go yet. Come back when you're ready!!"
-4  = "        ......And after that"
-5  = "Yuuka:  Huh?"
-6  = "Yuuka:  Now why did I lose...?"
-7  = "Yuuka:  ......Hmmm."
-8  = "Yuuka:  Hmm, I see."
-9  = "Yuuka:  You must have been tired today."
-10 = "        Probably."
-11 = "Yuuka:  I mean you, of course. (Talking to whom?"
-12 = "Yuuka:  I'll just go play there another day..."
-13 = "Yuuka:  Pick me when you're in better shape, okay?"
-14 = "        (I said, who are you talking to?"
-15 = "Yuuka:  Haah."
-16 = "        Anyway, off she went to Makai, no goal in mind."
-17 = "        ---------------------------------------------"
-18 = "        BAD END 4"
-19 = "        Aim for a no-continue clear!"
-20 = "        ---------------------------------------------"
+0  = "  Shinki: Hmhmhm..."
+1  = "          Were you planning to defeat me with that\n          amount of power?"
+2  = ["   Yuuka: Well... ", {gaiji = 9}, {gaiji = 9}]
+3  = "  Shinki: You still have a long way to go.\n          Don't come again!!"
+4  = "                       After that..."
+5  = "   Yuuka: Huh?"
+6  = "   Yuuka: How could I have lost...?"
+7  = "   Yuuka: Hmm..."
+8  = "   Yuuka: Hmm, I see."
+9  = "   Yuuka: Must have been tired today."
+10 = "          That's probably it."
+11 = ["   Yuuka: I'm talking about you, of course.\n          (Talking about who? ", {gaiji = 9}, {gaiji = 9}, ")"]
+12 = "   Yuuka: Maybe I'll visit her some other day..."
+13 = ["   Yuuka: And you, please select me when you feel better. ", {gaiji = 19}, "  (Seriously, who are you talking to? ", {gaiji = 9}, {gaiji = 9}, ")"]
+14 = ""
+15 = "   Yuuka: Aah..."
+16 = ["          At any rate, she aimed for Makai once more\n          with no goal in mind. ", {gaiji = 9}]
+17 = "　　　　============================================"
+18 = "　　　　　　　　ＢＡＤ　ＥＮＤＩＮＧ　＃４"
+19 = "       Try to clear the game without using continues!"
+20 = "　　　　============================================"
 
-[after]
-2  = [{gaiji = 9}, {gaiji = 9}]
-11 = [{gaiji = 9}, {gaiji = 9}, ")"]
-13 = [{gaiji = 19}]
-14 = [{gaiji = 9}, {gaiji = 9}, ")"]
-16 = [{gaiji = 9}]
+[before]
+0 = [{color = 11}]
+2 = [{color = 15}]
+3 = [{color = 11}]

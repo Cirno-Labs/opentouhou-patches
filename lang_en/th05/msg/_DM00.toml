@@ -1,104 +1,77 @@
 [lines]
-"0.0.0"  = "Reimu: Umm～ Is this the right"
-"0.0.1"  = "       spot?"
-"0.1.0"  = "Reimu: So how do you open the"
-"0.1.1"  = "       gate to Makai,\n       anyway?"
-"0.2.0"  = "??: Hold it right there!!"
-"0.3.0"  = "Reimu: ?!"
-"0.4.0"  = "Sara: Thinking of going to\n      Makai, are we?"
-"0.5.0"  = "Reimu: That's the plan..."
-"0.6.0"  = "Sara: Naturally, I won't let\n      you through."
-"0.7.0"  = "Reimu: Is that so."
-"0.8.0"  = "Sara: ..."
-"0.9.0"  = "Sara: Wait, are you ignoring\n      me?"
-"0.10.0" = "Reimu: No way～ I just have to"
-"0.10.1" = "       beat you, right?"
-"0.11.0" = "Sara: Who said anything like"
-"0.11.1" = "      that?!"
-"0.12.0" = "Sara: Well, you're my first"
-"0.12.1" = "      prey in quite a while..."
-"0.13.0" = "Reimu: You sure love this,\n       huh～"
-"0.14.0" = "Sara: Now then, shall we?"
-"0.15.0" = "Reimu: If I win, I really get"
-"0.15.1" = "       into Makai, right?"
-"0.16.0" = "Sara: Fighting was fun, but"
-"0.16.1" = "      losing is no fun at\n      all."
-"0.17.0" = "Reimu: Well, can't argue with\n       that."
-"1.0.0"  = "Marisa: I've always wanted to"
-"1.0.1"  = "        see Makai once～"
-"1.1.0"  = "Marisa: So, how do I get"
-"1.1.1"  = "        there?"
-"1.2.0"  = "??: Hold it right there!!"
-"1.3.0"  = "Marisa: ?!"
-"1.4.0"  = "Sara: I won't let you into\n      Makai!"
-"1.5.0"  = "Marisa: Oh, thank goodness～"
-"1.6.0"  = "Sara: ?!"
-"1.7.0"  = "Marisa: Someone who looks like"
-"1.7.1"  = "        she knows the way to\n        Makai!"
-"1.8.0"  = "Sara: You seem awfully"
-"1.8.1"  = "      relaxed. Looking for a\n      fight?"
-"1.9.0"  = "Marisa: Would you tell me even"
-"1.9.1"  = "        if we didn't fight?"
-"1.10.0" = "Sara: Not a chance."
-"1.11.0" = "Marisa: Then I won't hold\n        back."
-"1.12.0" = "Marisa: Well then, I'm off～"
-"1.13.0" = "Sara: Ugh～"
-"2.0.0"  = "Mima: Now, who could be hiding"
-"2.0.1"  = "      over there～"
-"2.1.0"  = "??: ?!"
-"2.2.0"  = "Sara: I won't let you into\n      Makai!"
-"2.3.0"  = "Mima: And?"
-"2.4.0"  = "Sara: ?!"
-"2.5.0"  = "Mima: I can get to Makai"
-"2.5.1"  = "      without you anyway. (A\n      lie)"
-"2.6.0"  = "Sara: Urk..."
-"2.7.0"  = "Sara: Anyway, I said you're"
-"2.7.1"  = "      not getting through!!"
-"2.8.0"  = "Mima: Anyway, you're in my\n      way."
-"2.9.0"  = "Sara: Pretty cocky, aren't\n      you?"
-"2.10.0" = "Mima: Sure am."
-"2.11.0" = "Sara: You'll regret this!!"
-"2.12.0" = "Mima: So, regret fighting me?"
-"2.13.0" = "Sara: Waaah～"
-"3.0.0"  = "Yuuka: I smell something weak"
-"3.0.1"  = "       around here～"
-"3.1.0"  = "??: What's that supposed to\n    mean?"
-"3.2.0"  = "Yuuka: See?"
-"3.3.0"  = "Sara: Are you making fun of\n      me?"
-"3.4.0"  = "Yuuka: Well..."
-"3.5.0"  = "Yuuka: By the way, you're in\n       my way."
-"3.6.0"  = "Sara: That's the point! I'm in\n      your way!!"
-"3.7.0"  = "Yuuka: You've got some nerve."
-"3.7.1"  = "       I'll finish you in an\n       instant."
-"3.8.0"  = "Sara: Try it!"
-"3.9.0"  = "Yuuka: Oops, that took longer"
-"3.9.1"  = "       than I thought."
-"3.10.0" = "Sara: At least it wasn't an"
-"3.10.1" = "      instant... *sniff sniff*"
-
-[after]
-"0.1.1"  = [{gaiji = 9}]
-"0.6.0"  = [{gaiji = 19}]
-"0.8.0"  = [{gaiji = 5}]
-"0.10.1" = [{gaiji = 3}]
-"0.11.1" = [{gaiji = 5}]
-"0.13.0" = [{gaiji = 9}]
-"0.15.1" = [{gaiji = 9}]
-"0.16.1" = [{gaiji = 9}]
-"1.0.1"  = [{gaiji = 6}]
-"1.1.1"  = [{gaiji = 9}]
-"1.5.0"  = [{gaiji = 6}]
-"1.9.1"  = [{gaiji = 3}]
-"1.11.0" = [{gaiji = 19}]
-"1.12.0" = [{gaiji = 6}]
-"1.13.0" = [{gaiji = 9}]
-"2.0.1"  = [{gaiji = 18}]
-"2.6.0"  = [{gaiji = 9}]
-"2.9.0"  = [{gaiji = 18}]
-"2.10.0" = [{gaiji = 3}]
-"2.13.0" = [{gaiji = 9}]
-"3.2.0"  = [{gaiji = 6}]
-"3.4.0"  = [{gaiji = 6}]
-"3.7.1"  = [{gaiji = 6}]
-"3.8.0"  = [{gaiji = 19}]
-"3.9.1"  = [{gaiji = 9}]
+"0.0.0"  = "Let's see..."
+"0.0.1"  = "I think it was around here."
+"0.1.0"  = "But how does one open the door"
+"0.1.1"  = ["to Makai? ", {gaiji = 4}]
+"0.2.0"  = "Hold it right there!!"
+"0.3.0"  = "!?"
+"0.4.0"  = "Trying to go to Makai,\nare you?"
+"0.5.0"  = "Yes, but..."
+"0.6.0"  = ["Of course, I won't let you. ", {gaiji = 19}, {box = true}, "      Gatekeeper of Makai\n            Ｓａｒａ"]
+"0.7.0"  = "Really, now."
+"0.8.0"  = ["... ", {gaiji = 5}]
+"0.9.0"  = "Are you ignoring me?"
+"0.10.0" = "Not at all! I just have to"
+"0.10.1" = ["beat you up.", {gaiji = 3}]
+"0.11.0" = "Who said anything about"
+"0.11.1" = ["that? ", {gaiji = 5}]
+"0.12.0" = "Well, you are the first prey"
+"0.12.1" = "I've had in a while..."
+"0.13.0" = ["You wanted to fight too!", {gaiji = 4}]
+"0.14.0" = "Now then, let's begin."
+"0.15.0" = "I wonder if I can actually get"
+"0.15.1" = ["to Makai just by winning. ", {gaiji = 4}, ""]
+"0.16.0" = "The battle was fun, but losing"
+"0.16.1" = ["wasn't! ", {gaiji = 9}]
+"0.17.0" = "Well, of course not."
+"1.0.0"  = "I've always wanted to visit"
+"1.0.1"  = ["Makai!", {gaiji = 6}]
+"1.1.0"  = "So, I wonder how do I get"
+"1.1.1"  = ["there.", {gaiji = 4}]
+"1.2.0"  = "Hold it right there!!"
+"1.3.0"  = "!?"
+"1.4.0"  = ["You cannot enter Makai!", {box = true}, "      Gatekeeper of Makai\n            Ｓａｒａ"]
+"1.5.0"  = ["Great timing! ", {gaiji = 6}]
+"1.6.0"  = "!?"
+"1.7.0"  = "You look like you can tell"
+"1.7.1"  = "me how to get into Makai."
+"1.8.0"  = "You're a cocky one,"
+"1.8.1"  = ["aren't you?", {box = true}, "I wonder if we'll have\nto fight."]
+"1.9.0"  = "I wonder if we could just skip"
+"1.9.1"  = ["all that and you just tell me\nwhat I want to know.", {gaiji = 3}]
+"1.10.0" = "Not likely."
+"1.11.0" = ["Then I'll help myself!", {gaiji = 19}]
+"1.12.0" = ["Okay, bye!", {gaiji = 6}]
+"1.13.0" = ["Aww...", {gaiji = 9}]
+"2.0.0"  = "Hm, I wonder who's over"
+"2.0.1"  = ["THERE!", {gaiji = 18}, ""]
+"2.1.0"  = "!?"
+"2.2.0"  = ["I won't let you enter Makai!", {box = true}, "      Gatekeeper of Makai\n            Ｓａｒａ"]
+"2.3.0"  = "And?"
+"2.4.0"  = "!?"
+"2.5.0"  = "I can get into Makai without"
+"2.5.1"  = "your help anyway. (lie)"
+"2.6.0"  = ["Uh... ", {gaiji = 4}]
+"2.7.0"  = "Anyway, I said I won't let"
+"2.7.1"  = "you enter!"
+"2.8.0"  = "You're in my way."
+"2.9.0"  = ["I'm no pushover.", {gaiji = 18}]
+"2.10.0" = ["Yes, you are. ", {gaiji = 3}]
+"2.11.0" = "You'll regret that!!"
+"2.12.0" = "Do you regret fighting me?"
+"2.13.0" = ["Waaah...", {gaiji = 9}]
+"3.0.0"  = "Hm, something smells weak!"
+"3.0.1"  = ""
+"3.1.0"  = "What's that supposed to mean?"
+"3.2.0"  = ["Told you! ", {gaiji = 6}]
+"3.3.0"  = ["Are you teasing me?", {box = true}, "      Gatekeeper of Makai\n            Ｓａｒａ"]
+"3.4.0"  = ["Maybe.", {gaiji = 6}]
+"3.5.0"  = "Anyway, you're in my way."
+"3.6.0"  = "That's because I'm supposed to\nbe!!"
+"3.7.0"  = ["You've certainly got guts.", {gaiji = 6}]
+"3.7.1"  = "I'll kill you instantly."
+"3.8.0"  = ["Go ahead and try! ", {gaiji = 19}]
+"3.9.0"  = "Oops, that ended up taking"
+"3.9.1"  = ["a long time.", {gaiji = 4}]
+"3.10.0" = "You didn't kill me"
+"3.10.1" = ["instantly...  (Sob) ", {gaiji = 9}]
