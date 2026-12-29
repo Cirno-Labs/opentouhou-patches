@@ -1,65 +1,57 @@
 [lines]
-0  = "        And then........"
-1  = "        Ahh, that was fun"
-2  = "        Nothing beats cutting loose with magic～"
-3  = "        Phew"
-4  = "        But what was this whole ruckus about, anyway..."
-5  = "        Those guys (the evil spirits), why did they come"
-6  = "        here (to the human world)..."
-7  = "        ...Could it be..."
-8  = "        Called up by a shady ritual of shady people,"
-9  = "        or they came to spread some shady religion,"
-10 = "        or to drive humans crazy with some shady virus,"
-11 = "        or something shady, shady, um..."
-12 = "        (...They were just bored, though...)"
-13 = "        ........."
-14 = "        Anyway, I'm bored again, so I'll drag Reimu out"
-15 = "        to have some fun."
-16 = "Marisa: Yooo"
-17 = "        Reimu, you home?"
-18 = "        ......"
-19 = "Marisa: Huh, nobody home～?"
-20 = "        ......"
-21 = "Marisa: Nobody home. I see～ Nobody home, huh."
-22 = "Marisa: Hmmm."
-23 = "Marisa: Guess I'll leave a bomb as a souvenir～"
-24 = "Reimu:  Hey, hey, hold it"
-25 = "Marisa: So you ARE here."
-26 = "Reimu:  I'm busy right now."
-27 = "Marisa: With what?"
-28 = "Reimu:  Work, work (sweeping the shrine grounds and such)."
-29 = "Marisa: Huh, work (exterminating evil spirits)..."
-30 = "Marisa: ..."
-31 = "Reimu:  ...What?"
-32 = "Marisa: Want me to help you out?"
-33 = "Reimu:  Eh?"
-34 = "Marisa: 'Cause it's fun～"
-35 = "Reimu:  R-really? All right."
-36 = "        Then go tidy up the archives"
-37 = "Marisa: Huh?"
-38 = "Marisa: Hmmm."
-39 = "Marisa: Oh well. I'm curious about the shrine's records."
-40 = "Marisa: I might pick up some Taoist power, too."
-41 = "Marisa: Huh..."
-42 = "Marisa: I see."
-43 = "        So she seals spirits instead of destroying them..."
-44 = "Reimu:  Marisaaa. Are you doing it properly?"
-45 = "Marisa: Yup."
-46 = "        Anyway, peaceful-world folks are sort of at peace."
-47 = "        Well, y'know......"
-48 = "        ---------------------------------------------"
-49 = "        GOOD END 4"
-50 = "        Congratulations!!"
-51 = "        ---------------------------------------------"
+0  = "                       After that..."
+1  = ["          Ah, that was fun!", {gaiji = 6}]
+2  = "          Man, cutting loose with my magic like that\n          sure feels great!"
+3  = ["          Whew...", {gaiji = 19}]
+4  = "          Still, I wonder what the ruckus was about\n          this time..."
+5  = "          Why did those evil spirits even"
+6  = "          come here to the human world?"
+7  = "          ...Could it be?"
+8  = "          Could it be that some suspicious people"
+9  = "          performed a suspicious ceremony to summon"
+10 = "          them here?"
+11 = ["", {box = true}, "          Could it be that someone was trying to spread\n          their suspicious religion?", {box = true}, "          Could it be that someone was trying to infect\n          the humans with a suspicious virus?", {box = true}, "          Strange, strange things indeed..."]
+12 = "          (We just had too much free time on our hands...)"
+13 = "　　　　・・・・・・・・・"
+14 = "          Anyway, now that they've been dealt with, let's"
+15 = "          see if I can get Reimu to come hang out with me\n          somewhere."
+16 = ["  Marisa: Yo!", {gaiji = 19}]
+17 = "          You there, Reimu?"
+18 = "　　　　・・・・・・"
+19 = "  Marisa: What, she isn't home?"
+20 = "　　　　・・・・・・"
+21 = "  Marisa: She's not here? She's not here, am I right?"
+22 = "  Marisa: Hmm..."
+23 = ["  Marisa: Let's leave her a bomb as a gift.", {gaiji = 19}]
+24 = ["   Reimu: Hey, you!", {gaiji = 9}]
+25 = "  Marisa: Oh, you ARE here."
+26 = "   Reimu: I'm busy at the moment."
+27 = "  Marisa: With what?"
+28 = "   Reimu: With my job, of course.\n          (Sweeping the shrine grounds and such.)"
+29 = "  Marisa: Hmm, the job...\n          (Exterminating the youkai.)"
+30 = ["  Marisa: ...", {gaiji = 6}]
+31 = "   Reimu: ...What?"
+32 = ["  Marisa: Can I help you?", {gaiji = 6}]
+33 = "   Reimu: Huh, why?"
+34 = ["  Marisa: Because it's fun.", {gaiji = 6}]
+35 = "   Reimu: Oh, okay, sure."
+36 = ["          Okay, you can sort the archive records.", {gaiji = 6}]
+37 = ["  Marisa: Huh?", {gaiji = 9}]
+38 = "  Marisa: Uhm..."
+39 = "  Marisa: Well, okay. Shrine materials can be interesting."
+40 = "  Marisa: Maybe I'll find the secret of immortality."
+41 = "  Marisa: Hmm..."
+42 = "  Marisa: Oh, I see."
+43 = "          So that's how Reimu can seal evil spirits\n          without defeating them..."
+44 = "   Reimu: Marisa, are you doing your job?"
+45 = "  Marisa: Yeah."
+46 = "          At any rate, for the residents of Gensokyo,"
+47 = "          this world is peaceful as always.\n          For the most part..."
+48 = "　　　　－－－－－－－－－－－－－－－－－－－－－－"
+49 = "　　　　　　　　ＧＯＯＤ　ＥＮＤＩＮＧ　＃４"
+50 = ["　　　　　　　Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ", {gaiji = 10}]
+51 = "　　　　－－－－－－－－－－－－－－－－－－－－－－"
 
-[after]
-1  = [{gaiji = 6}]
-3  = [{gaiji = 19}]
-16 = [{gaiji = 19}]
-23 = [{gaiji = 19}]
-24 = [{gaiji = 9}]
-30 = [{gaiji = 6}]
-32 = [{gaiji = 6}]
-33 = [{gaiji = 6}, " Why?"]
-36 = [{gaiji = 6}]
-37 = [{gaiji = 9}]
+[before]
+12 = [{color = 14}]
+13 = [{color = 15}]

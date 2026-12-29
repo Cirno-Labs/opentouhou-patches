@@ -1,68 +1,53 @@
 [lines]
-"0.0"  = "Reimu: Who'd ever live in"
-"0.1"  = "       a dump like this?"
-"0.2"  = "       Hmmm..."
-"1.0"  = "??: Who are you\n    calling a dump?!"
-"2.0"  = "Reimu: Oh, who's there?"
-"3.0"  = "??: Well, how do you do?"
-"4.0"  = "Mugetsu: I'm Mugetsu."
-"4.1"  = "         And this is my world."
-"5.0"  = "Mugetsu: Looks like you barged"
-"5.1"  = "         in here without"
-"5.2"  = "         asking, though..."
-"6.0"  = "Reimu: W-well, you see."
-"7.0"  = "Reimu: I can't just leave evil"
-"7.1"  = "       this strong alone."
-"7.2"  = "       I'm a shrine maiden..."
-"8.0"  = "Mugetsu: Evil?"
-"9.0"  = "Reimu: Must be rough"
-"9.1"  = "       for you～ All alone\n       in a dump like this."
-"10.0" = "Mugetsu: You called it\n         a dump again～"
-"11.0" = "Mugetsu: Besides, I'm not"
-"11.1" = "         alone. My twin\n         sister's here too."
-"12.0" = "Reimu: ...I've got\n       a bad feeling."
-"13.0" = "Reimu: A-anyway, I'm going to"
-"13.1" = "       beat you up!"
-"14.0" = "Mugetsu: What an odd human."
-"14.1" = "         Of all people,\n         you pick me?"
-"15.0" = "Reimu: Enough talk!!"
-"17.0" = "Reimu: You're not as\n       tough as you say."
-"18.0" = "Mugetsu: Ugh..."
-"19.0" = "Mugetsu: So, yeah,\n         I'll leave the rest"
-"19.1" = "         to my sister."
-"21.0" = "??: Hey, why'd you\n    go and lose?!"
-"22.0" = "Reimu: There's more of you?"
-"23.0" = "??: What a way\n    to greet someone!"
-"24.0" = "Gengetsu: Well, I'm Gengetsu.\n          Mugetsu's"
-"24.1" = "          big sister."
-"25.0" = "Gengetsu: Dunno, but Mugetsu"
-"25.1" = "          left you to me, so"
-"25.2" = "          I beat you, right?"
-"26.0" = "Reimu: What kind of logic\n       is that?"
-"27.0" = "Gengetsu: Don't sell us short."
-"27.1" = "          Together, we make"
-"27.2" = "          one grown-up, see?"
-"28.0" = "Reimu: Not worth bragging."
-"28.1" = "       Not worth bragging."
-"29.0" = "Gengetsu: Well then,\n          here I come."
-"31.0" = "Gengetsu: Waaah"
-"32.0" = "Reimu: Ehehe"
-"32.1" = "       I really am\n       the strongest."
-"33.0" = "Gengetsu: So what did you come"
-"33.1" = "          here for, anyway?"
-"34.0" = "Reimu: Well, um, you see..."
-
-[after]
-"0.1"  = [{gaiji = 9}]
-"3.0"  = [{gaiji = 6}]
-"12.0" = [{gaiji = 9}]
-"19.1" = [{gaiji = 9}]
-"21.0" = [{gaiji = 5}]
-"23.0" = [{gaiji = 5}]
-"26.0" = [{gaiji = 9}]
-"28.0" = [{gaiji = 9}]
-"28.1" = [{gaiji = 9}]
-"31.0" = [{gaiji = 9}, " Too strong."]
-"32.0" = [{gaiji = 6}]
-"32.1" = [{gaiji = 19}]
-"34.0" = [{gaiji = 9}]
+"0.0"  = "Why on earth am I here,"
+"0.1"  = ["exactly?", {gaiji = 4}]
+"0.2"  = ["", {box = true}, "Hmm..."]
+"1.0"  = "What are you doing over there?"
+"2.0"  = "Oh, who might you be?"
+"3.0"  = ["Well, pleased to meet you.", {gaiji = 6}]
+"4.0"  = "  Dreamlike Maid of Genmukai"
+"4.1"  = ["        Ｍｕｇｅｔｓｕ", {box = true}, "I'm Mugetsu.\nAnd this is my world."]
+"5.0"  = "It seems like you just barged"
+"5.1"  = "your way in, but..."
+"5.2"  = ""
+"6.0"  = "W-well, you know."
+"7.0"  = "I can't just ignore this evil"
+"7.1"  = "energy."
+"7.2"  = ["", {box = true}, "I'm a shrine maiden,\nafter all."]
+"8.0"  = "Evil?"
+"9.0"  = "You must have it rough too."
+"9.1"  = "All alone in a place like\nthis."
+"10.0" = "Stop talking about this place\nlike that!"
+"11.0" = "Besides, I'm not alone. My"
+"11.1" = "older twin sister is here too."
+"12.0" = ["I have a bad feeling about\nthis... ", {gaiji = 4}]
+"13.0" = "A-anyway, I'm here to defeat"
+"13.1" = "you!"
+"14.0" = "You're a strange human."
+"14.1" = "Why me, of all people?"
+"15.0" = "There's no point in arguing!!"
+"17.0" = "She wasn't as strong as she\nmade herself out to be."
+"18.0" = "Ugh..."
+"19.0" = "Since it's come to this, I'll"
+"19.1" = ["leave the rest to my sister.", {gaiji = 9}]
+"21.0" = ["Hey, what did you go and\nlose for?!", {gaiji = 5}]
+"22.0" = "Another one?"
+"23.0" = ["Isn't that a bit rude for our\nfirst meeting?", {gaiji = 5}]
+"24.0" = "     Demon of Illusions"
+"24.1" = ["      Ｇｅｎｇｅｔｓｕ", {box = true}, "Anyway, I'm Gengetsu,\nMugetsu's older sister."]
+"25.0" = "I don't really know what's"
+"25.1" = "going on, but,"
+"25.2" = ["", {box = true}, "since she left it to me,\nall I have to do is\nbeat you, right?"]
+"26.0" = ["What the heck?", {gaiji = 9}]
+"27.0" = "Don't underestimate me."
+"27.1" = "The two of us put together are"
+"27.2" = "actually a full-fledged adult!"
+"28.0" = "That's not something"
+"28.1" = ["to boast about. ", {gaiji = 4}, "\nReally, it's not! ", {gaiji = 9}]
+"29.0" = "Well, here I go."
+"31.0" = ["Waah... ", {gaiji = 9}, "\nYou're too strong!"]
+"32.0" = ["Hmhmhm. ", {gaiji = 6}]
+"32.1" = ["I'm the strongest!", {gaiji = 19}]
+"33.0" = "By the way, why did you come"
+"33.1" = "here?"
+"34.0" = ["Um, that is, well...", {gaiji = 4}]
