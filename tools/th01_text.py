@@ -29,7 +29,7 @@ SCREEN = (640, 400)
 # The pictures th01's translator patches (Translator_Apply in the port's
 # src/th01/assets/translator/apply.h); ST?.GRP stands for the stage
 # backgrounds.
-PICTURES = re.compile(r"(reiiden[23]|op_win|game_o|ed[1-5][a-e]|endb_[ab]|endm_a|st\d+)\.grp")
+PICTURES = re.compile(r"(reiiden[23]|op_win|game_o|clear3|ed[1-5][a-e]|endb_[ab]|endm_a|st\d+)\.grp")
 
 # Places wider or narrower than the default's own width, in half-width
 # columns: the ending's captions are centred on the screen, its result
