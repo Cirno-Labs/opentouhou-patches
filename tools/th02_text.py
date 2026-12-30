@@ -11,8 +11,9 @@
         Reports sections and keys the port lacks, missing keys, strings
         whose printf conversions differ from the defaults in STRINGS_H,
         dialogue lines past a box's width, a ~ (the font draws an
-        overline), a % outside [strings], characters other than ASCII and
-        \uff5e, and malformed image edits.
+        overline), a % outside [strings], and malformed image edits. It
+        also reports kana, kanji outside the credits' names, and any
+        character Shift-JIS lacks.
 
 Nothing here holds game text; it is all read from the user's files.
 """
@@ -39,12 +40,34 @@ MUSIC_LINE_BYTES = 40
 # The music room lists its tracks from x 16 and starts the comments at
 # x 312: 36 half-width columns leave one blank column between them.
 MUSIC_TRACK_BYTES = 36
-PICTURES = (".pi", ".bft", ".cdg")
+PICTURES = (".pi", ".bft", ".cdg", ".bmp")
 
 
 # Lines whose bytes 8 to 11 the game overwrites with full-width digits (the
 # continue count in Marisa's stage 3 talk): they keep two U+3000 there.
 DIGIT_SLOTS = {("stage3.txt", "42.0")}
+
+# Kana and kanji, left untranslated; the middle dot is punctuation.
+JAPANESE = re.compile(r"[\u3041-\u30fa\u30fc-\u30ff\u4e00-\u9fff]")
+
+
+def digit_slot_kept(line: str) -> bool:
+    """Whether a DIGIT_SLOTS line keeps the two U+3000 the digits replace."""
+    value = unescape(line.split(" ", 2)[2])
+    try:
+        return value.encode("cp932")[8:12] == "\u3000\u3000".encode("cp932")
+    except UnicodeEncodeError:
+        return False
+
+
+def foreign(line: str, names: bool) -> bool:
+    """Whether line holds untranslated Japanese or a character the font lacks."""
+    try:
+        line.encode("cp932")
+    except UnicodeEncodeError:
+        return True
+    return not names and JAPANESE.search(line) is not None
+
 
 def read_archive(path: pathlib.Path) -> dict[str, bytes]:
     """Reads a fixed-table PF archive (src/pc98/zun/pf.c) into name -> bytes."""
@@ -213,8 +236,12 @@ def check(translation: pathlib.Path, game: pathlib.Path, header: pathlib.Path) -
             continue
         words = line.split()
         slot = (section, words[1] if len(words) > 1 else "") in DIGIT_SLOTS
-        if not line.replace("\u3000", "" if slot else "\u3000").replace("\uff5e", "").isascii():
-            print(f"{where}: not printable ASCII")
+        names = section == "strings" and "credits_" in words[0].lower()
+        if slot and not digit_slot_kept(line):
+            print(f"{where}: bytes 8 to 11 must stay two U+3000 for the digits")
+            problems += 1
+        if foreign(line, names):
+            print(f"{where}: untranslated Japanese or a character Shift-JIS lacks")
             problems += 1
         if "~" in line:
             print(f"{where}: ~ draws as an overline: write \uff5e")
