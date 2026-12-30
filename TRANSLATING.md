@@ -80,11 +80,12 @@ original has them.
 ## Images
 
 Pictures with Japanese drawn into them (logos, select portraits, staff
-cards, HUD gaiji, handwriting in endings) get English patches: PNGs
-drawn by a script in tools/ (tools/th01_images.py to
-tools/th05_images.py), one PNG per data file. Not one pixel of a
-patch may come from an original picture, not even cropped or recoloured:
-draw the lettering and the background under it ourselves.
+cards, HUD gaiji, handwriting in endings) get English patches, one PNG
+per data file. tools/th02_images.py to tools/th05_images.py draw them;
+th01's are drawn by hand. A patch may keep the
+original art only in a plate, which paints the lettering out and
+changes no pixel farther than 2 pixels from it. Everything else is
+drawn by us.
 
 1. Find the pictures. The port's IMAGE_FILES.md lists every file with
    baked-in text. Decode each into the scratch directory and look at
@@ -116,6 +117,16 @@ draw the lettering and the background under it ourselves.
    a piece becomes #FF00FF where the file has transparency, so a CDG
    patch is an opaque box and a gaiji label clears the rest of its
    glyphs. An image of another size than the file is skipped.
+
+   A picture can also take a plate in the detext patch,
+   detext/GAME/images/PATH.png: the Japanese painted out, with the
+   background redrawn where it stood. lang_en needs detext, so the
+   port pastes the plate first and lang_en's image over it, both by the
+   rules above: a clear pixel of the overlay shows the plate and a
+   clear pixel of the plate shows the original. A plate paints only
+   where the Japanese was, and its overlay holds only the English.
+   Ports up to th01-th04 1.3.1 and th05 1.2.1 lay only the highest
+   patch's image.
 5. Composite-check. Paste every patch over the decoded original in the
    scratch directory, as the game would (nearest palette colour, alpha
    rules above), scale it up and look at it: no Japanese left showing,

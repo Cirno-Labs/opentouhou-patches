@@ -3,10 +3,12 @@
 Our own translations for the opentouhou ports, one folder per language:
 `lang_en/` holds the English text and pictures of th01-th05, each game
 under `lang_en/<game>/`, in the port's patch format (docs/TRANSLATIONS.md
-in the port).
+in the port). `detext/` is a patch that lang_en needs: pictures with
+their Japanese painted out, which a translation letters over.
 
-The text and pictures here are our own: no picture holds pixels taken
-from an original game.
+The text and pictures here are our own or come from the fan translations
+that lang_en/credits.txt names. A picture keeps the original art only
+under its lettering, as TRANSLATING.md describes.
 
 ## Serving
 
