@@ -2,7 +2,7 @@
 
 Reads the user's PC-98 hard disk image (Anex86 .hdi) read only and finds the
 game folders on it. Every picture of a game is written into OUT/<game>/,
-scaled 2x, as KEY.1-original.png. A picture with a plate under
+at its own size, as KEY.1-original.png. A picture with a plate under
 detext/<game>/images/ also gets KEY.2-detext.png, with the plate applied. One
 with an overlay under lang_en/<game>/images/ also gets KEY.3-en.png, with the
 overlay on top. Keys match the patch files case-insensitively; a "/" in a
@@ -523,7 +523,7 @@ def save(path: pathlib.Path, picture: Picture) -> None:
             for i, p in enumerate(picture.pixels)
         ]
     )
-    image.resize((w * 2, h * 2), Image.NEAREST).save(path)
+    image.save(path)
 
 
 def layer(png: pathlib.Path, picture: Picture, problems: list[str]) -> Picture:
