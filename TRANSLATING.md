@@ -82,10 +82,10 @@ original has them.
 Pictures with Japanese drawn into them (logos, select portraits, staff
 cards, HUD gaiji, handwriting in endings) get English patches, one PNG
 per data file. tools/th02_images.py to tools/th05_images.py draw them;
-th01's are drawn by hand. A patch may keep the
-original art only in a plate, which paints the lettering out and
-changes no pixel farther than 2 pixels from it. Everything else is
-drawn by us.
+th01's are drawn by hand. A patch may keep the original art in two ways
+only: a plate, which paints the lettering out and changes no pixel
+farther than 2 pixels from it, and pixels taken from a fan translation
+named in lang_en/credits.txt. Everything else is drawn by us.
 
 1. Find the pictures. The port's IMAGE_FILES.md lists every file with
    baked-in text. Decode each into the scratch directory and look at
