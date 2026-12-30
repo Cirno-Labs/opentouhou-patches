@@ -1,4 +1,5 @@
-th01: from opentouhou-patches.
+th01, th02: from opentouhou-patches.
 
-The title, stage-clear and ending pictures and the HUD labels of th01
-with their Japanese painted out, for a translation to letter over.
+The title, stage-clear and ending pictures and the HUD labels of th01,
+and the title and ending pictures of th02, with their Japanese painted
+out, for a translation to letter over.
