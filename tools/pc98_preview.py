@@ -450,11 +450,32 @@ def decode_gaiji(com: bytes) -> Picture:
     return Picture("sheet", 16 * 256, 16, sheet, GREY, True)
 
 
+def decode_point_digits(exe: bytes) -> Picture:
+    """MAIN.EXE's 12 point number glyphs, 8x8 each, side by side."""
+    # Each glyph is 8 copies, shifted 0-7 pixels, of 8 rows of 16 pixels.
+    # The unshifted row is the low byte of each word; the zero glyph finds them.
+    rows = (0x00, 0x38, 0x44, 0x82, 0x82, 0x82, 0x44, 0x38)
+    zero = bytes(b for row in rows for b in (row, 0))
+    at = exe.find(zero)
+    if at < 0:
+        raise ValueError("no point digits in MAIN.EXE")
+    sheet: list[Pixel] = [None] * (12 * 8 * 8)
+    for glyph in range(12):
+        for y in range(8):
+            row = exe[at + glyph * 128 + y * 2]
+            for x in range(8):
+                if (row >> (7 - x)) & 1:
+                    sheet[y * 96 + glyph * 8 + x] = (255, 255, 255)
+    return Picture("sheet", 96, 8, sheet, GREY, True)
+
+
 def original(
     hdi: Hdi, game: str, folder: str, packs: dict[str, dict[str, bytes]], key: str
 ) -> Picture:
     prefix, _, base = key.rpartition("/")
     low = key.lower()
+    if low == "pointnum.bmp":
+        return decode_point_digits(hdi.read(folder + "main.exe"))
     if low == "zun.com" or game == "th01":
         data = hdi.read(folder + low)
     else:
@@ -591,6 +612,9 @@ def main() -> None:
         # The gaiji sheet decodes only in the games that patch it.
         if any("zun.com" in tree for tree in trees.values()):
             keys.append("zun.com")
+        # So do the point digits, which live in MAIN.EXE.
+        if any("pointnum.bmp" in tree for tree in trees.values()):
+            keys.append("pointnum.bmp")
         for missing in sorted(set().union(*trees.values()) - set(keys)):
             print(f"{game} {missing}: FAILED, patched but not in the game data")
             failed += 1
