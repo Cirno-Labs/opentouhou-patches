@@ -1,0 +1,2 @@
+GeneralUser GS 2.0.3, the SoundFont by S. Christian Collins, under its
+License v2.0 in LICENSE.txt. https://www.schristiancollins.com

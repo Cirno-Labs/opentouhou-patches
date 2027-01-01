@@ -6,6 +6,12 @@ under `lang_en/<game>/`, in the port's patch format (docs/TRANSLATIONS.md
 in the port). `detext/` is a patch that lang_en needs: pictures with
 their Japanese painted out, which a translation letters over.
 
+`gugs/` is the default SoundFont of the ports' MIDI music, which
+`othpatch gugs` installs: GeneralUser GS 2.0.3 by S. Christian Collins,
+under the licence in gugs/LICENSE.txt, taken unchanged from
+https://github.com/mrbumpy409/GeneralUser-GS. The file is in th01/ once;
+the other games' folders link to it.
+
 The text and pictures here are our own or come from the fan translations
 that lang_en/credits.txt names. A picture keeps the original art only
 under its lettering, as TRANSLATING.md describes.
